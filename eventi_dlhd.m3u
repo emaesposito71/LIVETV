@@ -2,6 +2,15 @@
 #EXTINF:-1 tvg-name="DADDYLIVE" group-title="Eventi Live DLHD",DADDYLIVE
 https://example.com.m3u8
 
+#EXTINF:-1 tvg-id="2026snowbirdoutlawnationalsatbradentonmotorsportspark" x-event-date="2026-12-04" tvg-name="PPV Events | 🏁 2026 Snowbird Outlaw Nationals at Bradenton Motorsports Park (15:00)" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/evento_2026_Snowbird_Outlaw_Nationals_at_Bradenton_Motorsports_Park.png" group-title="Eventi Live DLHD",PPV Events | 🏁 2026 Snowbird Outlaw Nationals at Bradenton Motorsports Park (15:00)
+https://thedaddy.li/watch.php?id=168
+
+#EXTINF:-1 tvg-id="2026snowballderbyatfiveflagsspeedway" x-event-date="2026-12-04" tvg-name="PPV Events | 🏁 2026 Snowball Derby at Five Flags Speedway (15:30)" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/evento_2026_Snowball_Derby_at_Five_Flags_Speedway.png" group-title="Eventi Live DLHD",PPV Events | 🏁 2026 Snowball Derby at Five Flags Speedway (15:30)
+https://thedaddy.li/watch.php?id=169
+
+#EXTINF:-1 tvg-id="2026eibachgatewaydirtnationals" x-event-date="2026-12-04" tvg-name="PPV Events | 🏁 2026 Eibach Gateway Dirt Nationals (20:00)" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/evento_2026_Eibach_Gateway_Dirt_Nationals.png" group-title="Eventi Live DLHD",PPV Events | 🏁 2026 Eibach Gateway Dirt Nationals (20:00)
+https://thedaddy.li/watch.php?id=170
+
 #EXTINF:-1 tvg-id="indiansuperleaguedelhidynamosvsbengaluru" x-event-date="2026-12-04" tvg-name="All Soccer Events ⚽ | ⚽ Indian Super League : Delhi Dynamos 🇮🇳 vs Bengaluru 🇮🇳 (11:30)" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/Delhi_Dynamos_vs_Bengaluru.png" group-title="Eventi Live DLHD",All Soccer Events ⚽ | ⚽ Indian Super League : Delhi Dynamos 🇮🇳 vs Bengaluru 🇮🇳 (11:30)
 https://thedaddy.li/watch.php?id=886
 
@@ -123,13 +132,25 @@ https://thedaddy.li/watch.php?id=153
 https://thedaddy.li/watch.php?id=573
 
 #EXTINF:-1 tvg-id="russianpremierleaguedynamomakhachkalavskrylyasovetov" x-event-date="2026-12-04" tvg-name="All Soccer Events ⚽ | ⚽ Russian Premier League : Dynamo Makhachkala 🇷🇺 vs Krylya Sovetov 🇷🇺 (16:30)" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/Dynamo_Makhachkala_vs_Krylya_Sovetov.png" group-title="Eventi Live DLHD",All Soccer Events ⚽ | ⚽ Russian Premier League : Dynamo Makhachkala 🇷🇺 vs Krylya Sovetov 🇷🇺 (16:30)
+https://thedaddy.li/watch.php?id=1203
+
+#EXTINF:-1 tvg-id="russianpremierleaguedynamomakhachkalavskrylyasovetov" x-event-date="2026-12-04" tvg-name="All Soccer Events ⚽ | ⚽ Russian Premier League : Dynamo Makhachkala 🇷🇺 vs Krylya Sovetov 🇷🇺 (16:30)" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/Dynamo_Makhachkala_vs_Krylya_Sovetov.png" group-title="Eventi Live DLHD",All Soccer Events ⚽ | ⚽ Russian Premier League : Dynamo Makhachkala 🇷🇺 vs Krylya Sovetov 🇷🇺 (16:30)
 https://thedaddy.li/watch.php?id=612
 
 #EXTINF:-1 tvg-id="kuwaitpremierleaguealqadsiavskazma" x-event-date="2026-12-04" tvg-name="All Soccer Events ⚽ | ⚽ Kuwait Premier League : Al Qadsia 🇰🇼 vs Kazma 🇰🇼 (16:35)" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/Al_Qadsia_vs_Kazma.png" group-title="Eventi Live DLHD",All Soccer Events ⚽ | ⚽ Kuwait Premier League : Al Qadsia 🇰🇼 vs Kazma 🇰🇼 (16:35)
 https://thedaddy.li/watch.php?id=4
 
+#EXTINF:-1 tvg-id="cyprus2ndleaguekitiouvsdoxa" x-event-date="2026-12-04" tvg-name="All Soccer Events ⚽ | ⚽ Cyprus 2nd League : Kitiou vs Doxa (17:00)" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/Kitiou_vs_Doxa.png" group-title="Eventi Live DLHD",All Soccer Events ⚽ | ⚽ Cyprus 2nd League : Kitiou vs Doxa (17:00)
+https://thedaddy.li/watch.php?id=1209
+
+#EXTINF:-1 tvg-id="polanddivision1pogonsiedlcevslegnica" x-event-date="2026-12-04" tvg-name="All Soccer Events ⚽ | ⚽ Poland Division 1 : Pogon Siedlce vs Legnica (17:00)" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/Pogon_Siedlce_vs_Legnica.png" group-title="Eventi Live DLHD",All Soccer Events ⚽ | ⚽ Poland Division 1 : Pogon Siedlce vs Legnica (17:00)
+https://thedaddy.li/watch.php?id=1208
+
 #EXTINF:-1 tvg-id="polandekstraklasawieczystakrakówvskoronakielce" x-event-date="2026-12-04" tvg-name="All Soccer Events ⚽ | ⚽ Poland Ekstraklasa : Wieczysta Kraków 🇵🇱 vs Korona Kielce 🇵🇱 (17:00)" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/Wieczysta_Krakow_vs_Korona_Kielce.png" group-title="Eventi Live DLHD",All Soccer Events ⚽ | ⚽ Poland Ekstraklasa : Wieczysta Kraków 🇵🇱 vs Korona Kielce 🇵🇱 (17:00)
 https://thedaddy.li/watch.php?id=259
+
+#EXTINF:-1 tvg-id="polandekstraklasawieczystakrakówvskoronakielce" x-event-date="2026-12-04" tvg-name="All Soccer Events ⚽ | ⚽ Poland Ekstraklasa : Wieczysta Kraków 🇵🇱 vs Korona Kielce 🇵🇱 (17:00)" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/Wieczysta_Krakow_vs_Korona_Kielce.png" group-title="Eventi Live DLHD",All Soccer Events ⚽ | ⚽ Poland Ekstraklasa : Wieczysta Kraków 🇵🇱 vs Korona Kielce 🇵🇱 (17:00)
+https://thedaddy.li/watch.php?id=1207
 
 #EXTINF:-1 tvg-id="polandekstraklasawieczystakrakówvskoronakielce" x-event-date="2026-12-04" tvg-name="All Soccer Events ⚽ | ⚽ Poland Ekstraklasa : Wieczysta Kraków 🇵🇱 vs Korona Kielce 🇵🇱 (17:00)" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/Wieczysta_Krakow_vs_Korona_Kielce.png" group-title="Eventi Live DLHD",All Soccer Events ⚽ | ⚽ Poland Ekstraklasa : Wieczysta Kraków 🇵🇱 vs Korona Kielce 🇵🇱 (17:00)
 https://thedaddy.li/watch.php?id=434
@@ -139,6 +160,9 @@ https://thedaddy.li/watch.php?id=100
 
 #EXTINF:-1 tvg-id="turkishsüperliggalatasarayvsrizespor" x-event-date="2026-12-04" tvg-name="All Soccer Events ⚽ | ⚽ Turkish Süper Lig : Galatasaray 🇹🇷 vs Rizespor 🇹🇷 (17:00)" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/Galatasaray_vs_Rizespor.png" group-title="Eventi Live DLHD",All Soccer Events ⚽ | ⚽ Turkish Süper Lig : Galatasaray 🇹🇷 vs Rizespor 🇹🇷 (17:00)
 https://thedaddy.li/watch.php?id=62
+
+#EXTINF:-1 tvg-id="turkishsüperliggalatasarayvsrizespor" x-event-date="2026-12-04" tvg-name="All Soccer Events ⚽ | ⚽ Turkish Süper Lig : Galatasaray 🇹🇷 vs Rizespor 🇹🇷 (17:00)" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/Galatasaray_vs_Rizespor.png" group-title="Eventi Live DLHD",All Soccer Events ⚽ | ⚽ Turkish Süper Lig : Galatasaray 🇹🇷 vs Rizespor 🇹🇷 (17:00)
+https://thedaddy.li/watch.php?id=1206
 
 #EXTINF:-1 tvg-id="turkishsüperliggalatasarayvsrizespor" x-event-date="2026-12-04" tvg-name="All Soccer Events ⚽ | ⚽ Turkish Süper Lig : Galatasaray 🇹🇷 vs Rizespor 🇹🇷 (17:00)" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/Galatasaray_vs_Rizespor.png" group-title="Eventi Live DLHD",All Soccer Events ⚽ | ⚽ Turkish Süper Lig : Galatasaray 🇹🇷 vs Rizespor 🇹🇷 (17:00)
 https://thedaddy.li/watch.php?id=425
@@ -1044,6 +1068,12 @@ https://thedaddy.li/watch.php?id=1025
 https://thedaddy.li/watch.php?id=105
 
 #EXTINF:-1 tvg-id="zuffaboxing14aaronmckennavsjevgenijsaleksejevs" x-event-date="2026-12-04" tvg-name="Boxing 🥊 | 🥊 Zuffa Boxing 14 : Aaron McKenna 🇮🇪 vs Jevgenijs Aleksejevs 🇱🇻 (14:00)" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/Aaron_McKenna_vs_Jevgenijs_Aleksejevs.png" group-title="Eventi Live DLHD",Boxing 🥊 | 🥊 Zuffa Boxing 14 : Aaron McKenna 🇮🇪 vs Jevgenijs Aleksejevs 🇱🇻 (14:00)
+https://thedaddy.li/watch.php?id=1201
+
+#EXTINF:-1 tvg-id="zuffaboxing14aaronmckennavsjevgenijsaleksejevs" x-event-date="2026-12-04" tvg-name="Boxing 🥊 | 🥊 Zuffa Boxing 14 : Aaron McKenna 🇮🇪 vs Jevgenijs Aleksejevs 🇱🇻 (14:00)" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/Aaron_McKenna_vs_Jevgenijs_Aleksejevs.png" group-title="Eventi Live DLHD",Boxing 🥊 | 🥊 Zuffa Boxing 14 : Aaron McKenna 🇮🇪 vs Jevgenijs Aleksejevs 🇱🇻 (14:00)
+https://thedaddy.li/watch.php?id=1202
+
+#EXTINF:-1 tvg-id="zuffaboxing14aaronmckennavsjevgenijsaleksejevs" x-event-date="2026-12-04" tvg-name="Boxing 🥊 | 🥊 Zuffa Boxing 14 : Aaron McKenna 🇮🇪 vs Jevgenijs Aleksejevs 🇱🇻 (14:00)" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/Aaron_McKenna_vs_Jevgenijs_Aleksejevs.png" group-title="Eventi Live DLHD",Boxing 🥊 | 🥊 Zuffa Boxing 14 : Aaron McKenna 🇮🇪 vs Jevgenijs Aleksejevs 🇱🇻 (14:00)
 https://thedaddy.li/watch.php?id=38
 
 #EXTINF:-1 tvg-id="zuffaboxing14aaronmckennavsjevgenijsaleksejevs" x-event-date="2026-12-04" tvg-name="Boxing 🥊 | 🥊 Zuffa Boxing 14 : Aaron McKenna 🇮🇪 vs Jevgenijs Aleksejevs 🇱🇻 (14:00)" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/Aaron_McKenna_vs_Jevgenijs_Aleksejevs.png" group-title="Eventi Live DLHD",Boxing 🥊 | 🥊 Zuffa Boxing 14 : Aaron McKenna 🇮🇪 vs Jevgenijs Aleksejevs 🇱🇻 (14:00)
@@ -1078,6 +1108,9 @@ https://thedaddy.li/watch.php?id=757
 
 #EXTINF:-1 tvg-id="boxingdanielgarridogarciavsjosegarciarodriguez" x-event-date="2026-12-05" tvg-name="Boxing 🥊 | 🥊 Boxing : Daniel Garrido Garcia 🇪🇸 vs Jose Garcia Rodriguez 🇪🇸 (02:00)" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/Daniel_Garrido_Garcia_vs_Jose_Garcia_Rodriguez.png" group-title="Eventi Live DLHD",Boxing 🥊 | 🥊 Boxing : Daniel Garrido Garcia 🇪🇸 vs Jose Garcia Rodriguez 🇪🇸 (02:00)
 https://thedaddy.li/watch.php?id=85
+
+#EXTINF:-1 tvg-id="aca210esengulovvsshamilov" x-event-date="2026-12-04" tvg-name="MMA 🥊👊 | 🥋 ACA 210 : Esengulov vs Shamilov (11:30)" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/Esengulov_vs_Shamilov.png" group-title="Eventi Live DLHD",MMA 🥊👊 | 🥋 ACA 210 : Esengulov vs Shamilov (11:30)
+https://thedaddy.li/watch.php?id=167
 
 #EXTINF:-1 tvg-id="aca210esengulovvsshamilov" x-event-date="2026-12-04" tvg-name="MMA 🥊👊 | 🥋 ACA 210 : Esengulov vs Shamilov (11:30)" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/Esengulov_vs_Shamilov.png" group-title="Eventi Live DLHD",MMA 🥊👊 | 🥋 ACA 210 : Esengulov vs Shamilov (11:30)
 https://thedaddy.li/watch.php?id=395
@@ -1252,6 +1285,9 @@ https://thedaddy.li/watch.php?id=45
 
 #EXTINF:-1 tvg-id="pgatourheroworldchallenge" x-event-date="2026-12-04" tvg-name="Golf ⛳ | ⛳ PGA Tour Hero World Challenge 🇧🇸 (17:30)" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/evento_PGA_Tour_Hero_World_Challenge.png" group-title="Eventi Live DLHD",Golf ⛳ | ⛳ PGA Tour Hero World Challenge 🇧🇸 (17:30)
 https://thedaddy.li/watch.php?id=318
+
+#EXTINF:-1 tvg-id="pgatourheroworldchallenge" x-event-date="2026-12-04" tvg-name="Golf ⛳ | ⛳ PGA Tour Hero World Challenge 🇧🇸 (17:30)" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/evento_PGA_Tour_Hero_World_Challenge.png" group-title="Eventi Live DLHD",Golf ⛳ | ⛳ PGA Tour Hero World Challenge 🇧🇸 (17:30)
+https://thedaddy.li/watch.php?id=1212
 
 #EXTINF:-1 tvg-id="pgatourheroworldchallenge" x-event-date="2026-12-04" tvg-name="Golf ⛳ | ⛳ PGA Tour Hero World Challenge 🇧🇸 (17:30)" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/evento_PGA_Tour_Hero_World_Challenge.png" group-title="Eventi Live DLHD",Golf ⛳ | ⛳ PGA Tour Hero World Challenge 🇧🇸 (17:30)
 https://thedaddy.li/watch.php?id=70
@@ -1519,6 +1555,9 @@ https://thedaddy.li/watch.php?id=765
 
 #EXTINF:-1 tvg-id="euroleaguebesiktasvspanathinaikos" x-event-date="2026-12-04" tvg-name="Euroleague Basketball 🏀 | 🏀 Euroleague : Besiktas 🇹🇷 vs Panathinaikos 🇬🇷 (17:00)" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/Besiktas_vs_Panathinaikos.png" group-title="Eventi Live DLHD",Euroleague Basketball 🏀 | 🏀 Euroleague : Besiktas 🇹🇷 vs Panathinaikos 🇬🇷 (17:00)
 https://thedaddy.li/watch.php?id=21
+
+#EXTINF:-1 tvg-id="euroleaguebesiktasvspanathinaikos" x-event-date="2026-12-04" tvg-name="Euroleague Basketball 🏀 | 🏀 Euroleague : Besiktas 🇹🇷 vs Panathinaikos 🇬🇷 (17:00)" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/Besiktas_vs_Panathinaikos.png" group-title="Eventi Live DLHD",Euroleague Basketball 🏀 | 🏀 Euroleague : Besiktas 🇹🇷 vs Panathinaikos 🇬🇷 (17:00)
+https://thedaddy.li/watch.php?id=1205
 
 #EXTINF:-1 tvg-id="euroleaguebesiktasvspanathinaikos" x-event-date="2026-12-04" tvg-name="Euroleague Basketball 🏀 | 🏀 Euroleague : Besiktas 🇹🇷 vs Panathinaikos 🇬🇷 (17:00)" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/Besiktas_vs_Panathinaikos.png" group-title="Eventi Live DLHD",Euroleague Basketball 🏀 | 🏀 Euroleague : Besiktas 🇹🇷 vs Panathinaikos 🇬🇷 (17:00)
 https://thedaddy.li/watch.php?id=106
@@ -1851,6 +1890,9 @@ https://thedaddy.li/watch.php?id=142
 https://thedaddy.li/watch.php?id=265
 
 #EXTINF:-1 tvg-id="europeanchampionshipwomenswedenwvsgermanyw" x-event-date="2026-12-04" tvg-name="European Handball 🤾 | 🤾 European Championship Women : Sweden W 🇸🇪 vs Germany W 🇩🇪 (17:00)" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/Sweden_W_vs_Germany_W.png" group-title="Eventi Live DLHD",European Handball 🤾 | 🤾 European Championship Women : Sweden W 🇸🇪 vs Germany W 🇩🇪 (17:00)
+https://thedaddy.li/watch.php?id=1210
+
+#EXTINF:-1 tvg-id="europeanchampionshipwomenswedenwvsgermanyw" x-event-date="2026-12-04" tvg-name="European Handball 🤾 | 🤾 European Championship Women : Sweden W 🇸🇪 vs Germany W 🇩🇪 (17:00)" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/Sweden_W_vs_Germany_W.png" group-title="Eventi Live DLHD",European Handball 🤾 | 🤾 European Championship Women : Sweden W 🇸🇪 vs Germany W 🇩🇪 (17:00)
 https://thedaddy.li/watch.php?id=118
 
 #EXTINF:-1 tvg-id="europeanchampionshipwomenswedenwvsgermanyw" x-event-date="2026-12-04" tvg-name="European Handball 🤾 | 🤾 European Championship Women : Sweden W 🇸🇪 vs Germany W 🇩🇪 (17:00)" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/Sweden_W_vs_Germany_W.png" group-title="Eventi Live DLHD",European Handball 🤾 | 🤾 European Championship Women : Sweden W 🇸🇪 vs Germany W 🇩🇪 (17:00)
@@ -1867,6 +1909,9 @@ https://thedaddy.li/watch.php?id=383
 
 #EXTINF:-1 tvg-id="europeanchampionshipwomenaustriawvscroatiaw" x-event-date="2026-12-04" tvg-name="European Handball 🤾 | 🤾 European Championship Women : Austria W 🇦🇹 vs Croatia W 🇭🇷 (17:00)" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/Austria_W_vs_Croatia_W.png" group-title="Eventi Live DLHD",European Handball 🤾 | 🤾 European Championship Women : Austria W 🇦🇹 vs Croatia W 🇭🇷 (17:00)
 https://thedaddy.li/watch.php?id=808
+
+#EXTINF:-1 tvg-id="europeanchampionshipwomenaustriawvscroatiaw" x-event-date="2026-12-04" tvg-name="European Handball 🤾 | 🤾 European Championship Women : Austria W 🇦🇹 vs Croatia W 🇭🇷 (17:00)" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/Austria_W_vs_Croatia_W.png" group-title="Eventi Live DLHD",European Handball 🤾 | 🤾 European Championship Women : Austria W 🇦🇹 vs Croatia W 🇭🇷 (17:00)
+https://thedaddy.li/watch.php?id=1211
 
 #EXTINF:-1 tvg-id="europeanchampionshipwomenaustriawvscroatiaw" x-event-date="2026-12-04" tvg-name="European Handball 🤾 | 🤾 European Championship Women : Austria W 🇦🇹 vs Croatia W 🇭🇷 (17:00)" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/Austria_W_vs_Croatia_W.png" group-title="Eventi Live DLHD",European Handball 🤾 | 🤾 European Championship Women : Austria W 🇦🇹 vs Croatia W 🇭🇷 (17:00)
 https://thedaddy.li/watch.php?id=433
@@ -1931,6 +1976,9 @@ https://thedaddy.li/watch.php?id=102
 #EXTINF:-1 tvg-id="starliguelimogesvstremblay" x-event-date="2026-12-04" tvg-name="Handball 🤾 | 🤾 Starligue : Limoges 🇫🇷 vs Tremblay 🇫🇷 (19:00)" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/Limoges_vs_Tremblay.png" group-title="Eventi Live DLHD",Handball 🤾 | 🤾 Starligue : Limoges 🇫🇷 vs Tremblay 🇫🇷 (19:00)
 https://thedaddy.li/watch.php?id=500
 
+#EXTINF:-1 tvg-id="handballehfeurowomenswitzerlandwvsnorthmacedoniaw" x-event-date="2026-12-04" tvg-name="Bundesliga Handball 🤾 | 🤾 Handball EHF Euro Women : Switzerland W vs North Macedonia W (16:30)" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/Switzerland_W_vs_North_Macedonia_W.png" group-title="Eventi Live DLHD",Bundesliga Handball 🤾 | 🤾 Handball EHF Euro Women : Switzerland W vs North Macedonia W (16:30)
+https://thedaddy.li/watch.php?id=1204
+
 #EXTINF:-1 tvg-id="handballbundesligabietigheimmetterzimmernvsgummersbach" x-event-date="2026-12-04" tvg-name="Bundesliga Handball 🤾 | 🤾 Handball-Bundesliga : Bietigheim-Metterzimmern 🇩🇪 vs Gummersbach 🇩🇪 (18:00)" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/Bietigheim_Metterzimmern_vs_Gummersbach.png" group-title="Eventi Live DLHD",Bundesliga Handball 🤾 | 🤾 Handball-Bundesliga : Bietigheim-Metterzimmern 🇩🇪 vs Gummersbach 🇩🇪 (18:00)
 https://thedaddy.li/watch.php?id=109
 
@@ -1958,10 +2006,10 @@ https://thedaddy.li/watch.php?id=555
 #EXTINF:-1 tvg-id="americasdayattheraces" x-event-date="2026-12-04" tvg-name="Horse Racing 🏇 | 🏇 America's Day at the Races (17:00)" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/evento_America_s_Day_at_the_Races.png" group-title="Eventi Live DLHD",Horse Racing 🏇 | 🏇 America's Day at the Races (17:00)
 https://thedaddy.li/watch.php?id=758
 
-#EXTINF:-1 tvg-id="russiakhlmhlkhltv" x-event-date="2026-12-04" tvg-name="KHL/MHL Ice Hockey 🏒 | Russia KHL/MHL - KHL TV (06:50)" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/evento_Russia_KHL_MHL_KHL_TV.png" group-title="Eventi Live DLHD",KHL/MHL Ice Hockey 🏒 | Russia KHL/MHL - KHL TV (06:50)
+#EXTINF:-1 tvg-id="russiakhlmhlkhltv" x-event-date="2026-12-04" tvg-name="KHL/MHL Ice Hockey 🏒 | Russia KHL/MHL - KHL TV (16:35)" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/evento_Russia_KHL_MHL_KHL_TV.png" group-title="Eventi Live DLHD",KHL/MHL Ice Hockey 🏒 | Russia KHL/MHL - KHL TV (16:35)
 https://thedaddy.li/watch.php?id=938
 
-#EXTINF:-1 tvg-id="russiakhlmhlkhlprime" x-event-date="2026-12-04" tvg-name="KHL/MHL Ice Hockey 🏒 | Russia KHL/MHL - KHL Prime (06:50)" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/evento_Russia_KHL_MHL_KHL_Prime.png" group-title="Eventi Live DLHD",KHL/MHL Ice Hockey 🏒 | Russia KHL/MHL - KHL Prime (06:50)
+#EXTINF:-1 tvg-id="russiakhlmhlkhlprime" x-event-date="2026-12-04" tvg-name="KHL/MHL Ice Hockey 🏒 | Russia KHL/MHL - KHL Prime (16:35)" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/evento_Russia_KHL_MHL_KHL_Prime.png" group-title="Eventi Live DLHD",KHL/MHL Ice Hockey 🏒 | Russia KHL/MHL - KHL Prime (16:35)
 https://thedaddy.li/watch.php?id=939
 
 #EXTINF:-1 tvg-id="slovakiatipsportligahkpopradvshknitra" x-event-date="2026-12-04" tvg-name="Ice Hockey 🏒 | 🏒 Slovakia Tipsport Liga : HK Poprad 🇸🇰 vs HK Nitra 🇸🇰 (16:30)" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/HK_Poprad_vs_HK_Nitra.png" group-title="Eventi Live DLHD",Ice Hockey 🏒 | 🏒 Slovakia Tipsport Liga : HK Poprad 🇸🇰 vs HK Nitra 🇸🇰 (16:30)
