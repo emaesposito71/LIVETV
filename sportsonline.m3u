@@ -1,7 +1,13 @@
 #EXTM3U
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/Cagliari_vs_Venezia.png" group-title="Eventi Live SPORTSONLINE",Cagliari vs Venezia 15:00
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/Lazio_vs_Roma.png" group-title="Eventi Live SPORTSONLINE",Lazio vs Roma 12:30
 https://sportsonliinne.click/channels/hd/hd7.php
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/Lecce_vs_Sassuolo.png" group-title="Eventi Live SPORTSONLINE",Lecce vs Sassuolo 18:00
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/Internazionale_vs_Torino.png" group-title="Eventi Live SPORTSONLINE",Internazionale vs Torino 15:00
 https://sportsonliinne.click/channels/hd/hd7.php
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/Como_vs_Bologna.png" group-title="Eventi Live SPORTSONLINE",Como vs Bologna 20:45
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/Atromitos_vs_Olympiakos_Piraeus.png" group-title="Eventi Live SPORTSONLINE",Atromitos vs Olympiakos Piraeus 16:00
+https://sportsonliinne.click/channels/hd/hd8.php
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/Parma_vs_Fiorentina.png" group-title="Eventi Live SPORTSONLINE",Parma vs Fiorentina 18:00
+https://sportsonliinne.click/channels/hd/hd8.php
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/Napoli_vs_Milan.png" group-title="Eventi Live SPORTSONLINE",Napoli vs Milan 20:45
 https://sportsonliinne.click/channels/hd/hd7.php
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/Santa_Fe_vs_Atletico_Bucaramanga.png" group-title="Eventi Live SPORTSONLINE",Santa Fe vs Atlético Bucaramanga 00:30
+https://sportsonliinne.click/channels/hd/hd8.php
