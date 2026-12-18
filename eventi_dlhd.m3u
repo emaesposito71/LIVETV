@@ -2,8 +2,17 @@
 #EXTINF:-1 tvg-name="DADDYLIVE" group-title="Eventi Live DLHD",DADDYLIVE
 https://example.com.m3u8
 
+#EXTINF:-1 tvg-id="2026snocrossnationalatmtzion" x-event-date="2026-12-18" tvg-name="PPV Events | 2026 Snocross National at Mt. Zion (20:00)" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/evento_2026_Snocross_National_at_Mt_Zion.png" group-title="Eventi Live DLHD",PPV Events | 2026 Snocross National at Mt. Zion (20:00)
+https://thedaddy.li/watch.php?id=180
+
 #EXTINF:-1 tvg-id="englandleagueonecambridgeunitedvsstevenage" x-event-date="2026-12-18" tvg-name="England - League One ⚽ | ⚽ England - League One : Cambridge United 🏴󠁧󠁢󠁥󠁮󠁧󠁿 vs Stevenage 🏴󠁧󠁢󠁥󠁮󠁧󠁿 (19:45)" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/Cambridge_United_vs_Stevenage.png" group-title="Eventi Live DLHD",England - League One ⚽ | ⚽ England - League One : Cambridge United 🏴󠁧󠁢󠁥󠁮󠁧󠁿 vs Stevenage 🏴󠁧󠁢󠁥󠁮󠁧󠁿 (19:45)
 https://thedaddy.li/watch.php?id=152
+
+#EXTINF:-1 tvg-id="englandleagueonecambridgeunitedvsstevenage" x-event-date="2026-12-18" tvg-name="England - League One ⚽ | ⚽ England - League One : Cambridge United 🏴󠁧󠁢󠁥󠁮󠁧󠁿 vs Stevenage 🏴󠁧󠁢󠁥󠁮󠁧󠁿 (19:45)" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/Cambridge_United_vs_Stevenage.png" group-title="Eventi Live DLHD",England - League One ⚽ | ⚽ England - League One : Cambridge United 🏴󠁧󠁢󠁥󠁮󠁧󠁿 vs Stevenage 🏴󠁧󠁢󠁥󠁮󠁧󠁿 (19:45)
+https://thedaddy.li/watch.php?id=1210
+
+#EXTINF:-1 tvg-id="englishnationalleagueafcfyldevssouthend" x-event-date="2026-12-18" tvg-name="English National League ⚽ | ⚽ English National League : AFC Fylde vs Southend (19:45)" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/AFC_Fylde_vs_Southend.png" group-title="Eventi Live DLHD",English National League ⚽ | ⚽ English National League : AFC Fylde vs Southend (19:45)
+https://thedaddy.li/watch.php?id=1211
 
 #EXTINF:-1 tvg-id="indonesiasuperleaguepssslemanvspersijap" x-event-date="2026-12-18" tvg-name="All Soccer Events ⚽ | ⚽ Indonesia Super League : PSS Sleman 🇮🇩 vs Persijap 🇮🇩 (08:30)" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/PSS_Sleman_vs_Persijap.png" group-title="Eventi Live DLHD",All Soccer Events ⚽ | ⚽ Indonesia Super League : PSS Sleman 🇮🇩 vs Persijap 🇮🇩 (08:30)
 https://thedaddy.li/watch.php?id=5
@@ -72,6 +81,9 @@ https://thedaddy.li/watch.php?id=580
 https://thedaddy.li/watch.php?id=400
 
 #EXTINF:-1 tvg-id="romanialigaicfrclujvscorvinulhunedoara" x-event-date="2026-12-18" tvg-name="All Soccer Events ⚽ | ⚽ Romania - Liga I : CFR Cluj 🇷🇴 vs Corvinul Hunedoara 🇷🇴 (18:00)" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/CFR_Cluj_vs_Corvinul_Hunedoara.png" group-title="Eventi Live DLHD",All Soccer Events ⚽ | ⚽ Romania - Liga I : CFR Cluj 🇷🇴 vs Corvinul Hunedoara 🇷🇴 (18:00)
+https://thedaddy.li/watch.php?id=1221
+
+#EXTINF:-1 tvg-id="romanialigaicfrclujvscorvinulhunedoara" x-event-date="2026-12-18" tvg-name="All Soccer Events ⚽ | ⚽ Romania - Liga I : CFR Cluj 🇷🇴 vs Corvinul Hunedoara 🇷🇴 (18:00)" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/CFR_Cluj_vs_Corvinul_Hunedoara.png" group-title="Eventi Live DLHD",All Soccer Events ⚽ | ⚽ Romania - Liga I : CFR Cluj 🇷🇴 vs Corvinul Hunedoara 🇷🇴 (18:00)
 https://thedaddy.li/watch.php?id=583
 
 #EXTINF:-1 tvg-id="uaeqatarsupercupalainvsalsadd" x-event-date="2026-12-18" tvg-name="All Soccer Events ⚽ | ⚽ UAE / Qatar - Super Cup : Al Ain 🇦🇪 vs Al Sadd 🇶🇦 (16:00)" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/Al_Ain_vs_Al_Sadd.png" group-title="Eventi Live DLHD",All Soccer Events ⚽ | ⚽ UAE / Qatar - Super Cup : Al Ain 🇦🇪 vs Al Sadd 🇶🇦 (16:00)
@@ -99,7 +111,10 @@ https://thedaddy.li/watch.php?id=145
 https://thedaddy.li/watch.php?id=3
 
 #EXTINF:-1 tvg-id="coupedefrancenicevstoulouse" x-event-date="2026-12-18" tvg-name="All Soccer Events ⚽ | ⚽ Coupe de France : Nice 🇫🇷 vs Toulouse 🇫🇷 (17:00)" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/Nice_vs_Toulouse.png" group-title="Eventi Live DLHD",All Soccer Events ⚽ | ⚽ Coupe de France : Nice 🇫🇷 vs Toulouse 🇫🇷 (17:00)
-https://thedaddy.li/watch.php?id=117
+https://thedaddy.li/watch.php?id=116
+
+#EXTINF:-1 tvg-id="coupedefrancenicevstoulouse" x-event-date="2026-12-18" tvg-name="All Soccer Events ⚽ | ⚽ Coupe de France : Nice 🇫🇷 vs Toulouse 🇫🇷 (17:00)" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/Nice_vs_Toulouse.png" group-title="Eventi Live DLHD",All Soccer Events ⚽ | ⚽ Coupe de France : Nice 🇫🇷 vs Toulouse 🇫🇷 (17:00)
+https://thedaddy.li/watch.php?id=1215
 
 #EXTINF:-1 tvg-id="coupedefrancenicevstoulouse" x-event-date="2026-12-18" tvg-name="All Soccer Events ⚽ | ⚽ Coupe de France : Nice 🇫🇷 vs Toulouse 🇫🇷 (17:00)" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/Nice_vs_Toulouse.png" group-title="Eventi Live DLHD",All Soccer Events ⚽ | ⚽ Coupe de France : Nice 🇫🇷 vs Toulouse 🇫🇷 (17:00)
 https://thedaddy.li/watch.php?id=571
@@ -110,17 +125,35 @@ https://thedaddy.li/watch.php?id=100
 #EXTINF:-1 tvg-id="coupedefrancenicevstoulouse" x-event-date="2026-12-18" tvg-name="All Soccer Events ⚽ | ⚽ Coupe de France : Nice 🇫🇷 vs Toulouse 🇫🇷 (17:00)" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/Nice_vs_Toulouse.png" group-title="Eventi Live DLHD",All Soccer Events ⚽ | ⚽ Coupe de France : Nice 🇫🇷 vs Toulouse 🇫🇷 (17:00)
 https://thedaddy.li/watch.php?id=92
 
+#EXTINF:-1 tvg-id="coupedefrancenicevstoulouse" x-event-date="2026-12-18" tvg-name="All Soccer Events ⚽ | ⚽ Coupe de France : Nice 🇫🇷 vs Toulouse 🇫🇷 (17:00)" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/Nice_vs_Toulouse.png" group-title="Eventi Live DLHD",All Soccer Events ⚽ | ⚽ Coupe de France : Nice 🇫🇷 vs Toulouse 🇫🇷 (17:00)
+https://thedaddy.li/watch.php?id=3052
+
 #EXTINF:-1 tvg-id="coupedefrancenîmesvscannes" x-event-date="2026-12-18" tvg-name="All Soccer Events ⚽ | ⚽ Coupe de France : Nîmes 🇫🇷 vs Cannes 🇫🇷 (17:00)" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/Nimes_vs_Cannes.png" group-title="Eventi Live DLHD",All Soccer Events ⚽ | ⚽ Coupe de France : Nîmes 🇫🇷 vs Cannes 🇫🇷 (17:00)
+https://thedaddy.li/watch.php?id=496
+
+#EXTINF:-1 tvg-id="coupedefrancenîmesvscannes" x-event-date="2026-12-18" tvg-name="All Soccer Events ⚽ | ⚽ Coupe de France : Nîmes 🇫🇷 vs Cannes 🇫🇷 (17:00)" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/Nimes_vs_Cannes.png" group-title="Eventi Live DLHD",All Soccer Events ⚽ | ⚽ Coupe de France : Nîmes 🇫🇷 vs Cannes 🇫🇷 (17:00)
+https://thedaddy.li/watch.php?id=1214
+
+#EXTINF:-1 tvg-id="coupedefrancereimsvsrouen" x-event-date="2026-12-18" tvg-name="All Soccer Events ⚽ | ⚽ Coupe de France : Reims 🇫🇷 vs Rouen 🇫🇷 (17:00)" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/Reims_vs_Rouen.png" group-title="Eventi Live DLHD",All Soccer Events ⚽ | ⚽ Coupe de France : Reims 🇫🇷 vs Rouen 🇫🇷 (17:00)
 https://thedaddy.li/watch.php?id=497
 
 #EXTINF:-1 tvg-id="coupedefrancereimsvsrouen" x-event-date="2026-12-18" tvg-name="All Soccer Events ⚽ | ⚽ Coupe de France : Reims 🇫🇷 vs Rouen 🇫🇷 (17:00)" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/Reims_vs_Rouen.png" group-title="Eventi Live DLHD",All Soccer Events ⚽ | ⚽ Coupe de France : Reims 🇫🇷 vs Rouen 🇫🇷 (17:00)
-https://thedaddy.li/watch.php?id=498
+https://thedaddy.li/watch.php?id=1213
 
 #EXTINF:-1 tvg-id="turkeysuperligamedskvsgöztepe" x-event-date="2026-12-18" tvg-name="All Soccer Events ⚽ | ⚽ Turkey - Super Lig : Amed SK 🇹🇷 vs Göztepe 🇹🇷 (17:00)" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/Amed_SK_vs_Goztepe.png" group-title="Eventi Live DLHD",All Soccer Events ⚽ | ⚽ Turkey - Super Lig : Amed SK 🇹🇷 vs Göztepe 🇹🇷 (17:00)
 https://thedaddy.li/watch.php?id=63
 
+#EXTINF:-1 tvg-id="turkeysuperligamedskvsgöztepe" x-event-date="2026-12-18" tvg-name="All Soccer Events ⚽ | ⚽ Turkey - Super Lig : Amed SK 🇹🇷 vs Göztepe 🇹🇷 (17:00)" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/Amed_SK_vs_Goztepe.png" group-title="Eventi Live DLHD",All Soccer Events ⚽ | ⚽ Turkey - Super Lig : Amed SK 🇹🇷 vs Göztepe 🇹🇷 (17:00)
+https://thedaddy.li/watch.php?id=1209
+
+#EXTINF:-1 tvg-id="turkeysuperligamedskvsgöztepe" x-event-date="2026-12-18" tvg-name="All Soccer Events ⚽ | ⚽ Turkey - Super Lig : Amed SK 🇹🇷 vs Göztepe 🇹🇷 (17:00)" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/Amed_SK_vs_Goztepe.png" group-title="Eventi Live DLHD",All Soccer Events ⚽ | ⚽ Turkey - Super Lig : Amed SK 🇹🇷 vs Göztepe 🇹🇷 (17:00)
+https://thedaddy.li/watch.php?id=3092
+
 #EXTINF:-1 tvg-id="turkeysuperligkasmpaavsfenerbahçe" x-event-date="2026-12-18" tvg-name="All Soccer Events ⚽ | ⚽ Turkey - Super Lig : Kasımpaşa 🇹🇷 vs Fenerbahçe 🇹🇷 (17:00)" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/Kas_mpasa_vs_Fenerbahce.png" group-title="Eventi Live DLHD",All Soccer Events ⚽ | ⚽ Turkey - Super Lig : Kasımpaşa 🇹🇷 vs Fenerbahçe 🇹🇷 (17:00)
 https://thedaddy.li/watch.php?id=62
+
+#EXTINF:-1 tvg-id="turkeysuperligkasmpaavsfenerbahçe" x-event-date="2026-12-18" tvg-name="All Soccer Events ⚽ | ⚽ Turkey - Super Lig : Kasımpaşa 🇹🇷 vs Fenerbahçe 🇹🇷 (17:00)" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/Kas_mpasa_vs_Fenerbahce.png" group-title="Eventi Live DLHD",All Soccer Events ⚽ | ⚽ Turkey - Super Lig : Kasımpaşa 🇹🇷 vs Fenerbahçe 🇹🇷 (17:00)
+https://thedaddy.li/watch.php?id=1208
 
 #EXTINF:-1 tvg-id="turkeysuperligkasmpaavsfenerbahçe" x-event-date="2026-12-18" tvg-name="All Soccer Events ⚽ | ⚽ Turkey - Super Lig : Kasımpaşa 🇹🇷 vs Fenerbahçe 🇹🇷 (17:00)" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/Kas_mpasa_vs_Fenerbahce.png" group-title="Eventi Live DLHD",All Soccer Events ⚽ | ⚽ Turkey - Super Lig : Kasımpaşa 🇹🇷 vs Fenerbahçe 🇹🇷 (17:00)
 https://thedaddy.li/watch.php?id=712
@@ -130,6 +163,9 @@ https://thedaddy.li/watch.php?id=425
 
 #EXTINF:-1 tvg-id="turkeysuperligkasmpaavsfenerbahçe" x-event-date="2026-12-18" tvg-name="All Soccer Events ⚽ | ⚽ Turkey - Super Lig : Kasımpaşa 🇹🇷 vs Fenerbahçe 🇹🇷 (17:00)" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/Kas_mpasa_vs_Fenerbahce.png" group-title="Eventi Live DLHD",All Soccer Events ⚽ | ⚽ Turkey - Super Lig : Kasımpaşa 🇹🇷 vs Fenerbahçe 🇹🇷 (17:00)
 https://thedaddy.li/watch.php?id=372
+
+#EXTINF:-1 tvg-id="turkeysuperligkasmpaavsfenerbahçe" x-event-date="2026-12-18" tvg-name="All Soccer Events ⚽ | ⚽ Turkey - Super Lig : Kasımpaşa 🇹🇷 vs Fenerbahçe 🇹🇷 (17:00)" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/Kas_mpasa_vs_Fenerbahce.png" group-title="Eventi Live DLHD",All Soccer Events ⚽ | ⚽ Turkey - Super Lig : Kasımpaşa 🇹🇷 vs Fenerbahçe 🇹🇷 (17:00)
+https://thedaddy.li/watch.php?id=117
 
 #EXTINF:-1 tvg-id="turkeysuperligkasmpaavsfenerbahçe" x-event-date="2026-12-18" tvg-name="All Soccer Events ⚽ | ⚽ Turkey - Super Lig : Kasımpaşa 🇹🇷 vs Fenerbahçe 🇹🇷 (17:00)" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/Kas_mpasa_vs_Fenerbahce.png" group-title="Eventi Live DLHD",All Soccer Events ⚽ | ⚽ Turkey - Super Lig : Kasımpaşa 🇹🇷 vs Fenerbahçe 🇹🇷 (17:00)
 https://thedaddy.li/watch.php?id=494
@@ -158,11 +194,23 @@ https://thedaddy.li/watch.php?id=93
 #EXTINF:-1 tvg-id="turkeysuperligkasmpaavsfenerbahçe" x-event-date="2026-12-18" tvg-name="All Soccer Events ⚽ | ⚽ Turkey - Super Lig : Kasımpaşa 🇹🇷 vs Fenerbahçe 🇹🇷 (17:00)" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/Kas_mpasa_vs_Fenerbahce.png" group-title="Eventi Live DLHD",All Soccer Events ⚽ | ⚽ Turkey - Super Lig : Kasımpaşa 🇹🇷 vs Fenerbahçe 🇹🇷 (17:00)
 https://thedaddy.li/watch.php?id=141
 
+#EXTINF:-1 tvg-id="turkeysuperligkasmpaavsfenerbahçe" x-event-date="2026-12-18" tvg-name="All Soccer Events ⚽ | ⚽ Turkey - Super Lig : Kasımpaşa 🇹🇷 vs Fenerbahçe 🇹🇷 (17:00)" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/Kas_mpasa_vs_Fenerbahce.png" group-title="Eventi Live DLHD",All Soccer Events ⚽ | ⚽ Turkey - Super Lig : Kasımpaşa 🇹🇷 vs Fenerbahçe 🇹🇷 (17:00)
+https://thedaddy.li/watch.php?id=3091
+
 #EXTINF:-1 tvg-id="croatia1hnlistra1961vsosijek" x-event-date="2026-12-18" tvg-name="All Soccer Events ⚽ | ⚽ Croatia - 1. HNL : Istra 1961 🇭🇷 vs Osijek 🇭🇷 (17:00)" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/Istra_1961_vs_Osijek.png" group-title="Eventi Live DLHD",All Soccer Events ⚽ | ⚽ Croatia - 1. HNL : Istra 1961 🇭🇷 vs Osijek 🇭🇷 (17:00)
 https://thedaddy.li/watch.php?id=779
 
+#EXTINF:-1 tvg-id="croatia1hnlistra1961vsosijek" x-event-date="2026-12-18" tvg-name="All Soccer Events ⚽ | ⚽ Croatia - 1. HNL : Istra 1961 🇭🇷 vs Osijek 🇭🇷 (17:00)" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/Istra_1961_vs_Osijek.png" group-title="Eventi Live DLHD",All Soccer Events ⚽ | ⚽ Croatia - 1. HNL : Istra 1961 🇭🇷 vs Osijek 🇭🇷 (17:00)
+https://thedaddy.li/watch.php?id=1212
+
+#EXTINF:-1 tvg-id="croatia1hnlistra1961vsosijek" x-event-date="2026-12-18" tvg-name="All Soccer Events ⚽ | ⚽ Croatia - 1. HNL : Istra 1961 🇭🇷 vs Osijek 🇭🇷 (17:00)" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/Istra_1961_vs_Osijek.png" group-title="Eventi Live DLHD",All Soccer Events ⚽ | ⚽ Croatia - 1. HNL : Istra 1961 🇭🇷 vs Osijek 🇭🇷 (17:00)
+https://thedaddy.li/watch.php?id=3070
+
 #EXTINF:-1 tvg-id="turkey1ligbursasporvsümranyespor" x-event-date="2026-12-18" tvg-name="All Soccer Events ⚽ | ⚽ Turkey - 1. Lig : Bursaspor 🇹🇷 vs Ümranıyespor 🇹🇷 (17:00)" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/Bursaspor_vs_Umran_yespor.png" group-title="Eventi Live DLHD",All Soccer Events ⚽ | ⚽ Turkey - 1. Lig : Bursaspor 🇹🇷 vs Ümranıyespor 🇹🇷 (17:00)
 https://thedaddy.li/watch.php?id=889
+
+#EXTINF:-1 tvg-id="turkey1ligbursasporvsümranyespor" x-event-date="2026-12-18" tvg-name="All Soccer Events ⚽ | ⚽ Turkey - 1. Lig : Bursaspor 🇹🇷 vs Ümranıyespor 🇹🇷 (17:00)" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/Bursaspor_vs_Umran_yespor.png" group-title="Eventi Live DLHD",All Soccer Events ⚽ | ⚽ Turkey - 1. Lig : Bursaspor 🇹🇷 vs Ümranıyespor 🇹🇷 (17:00)
+https://thedaddy.li/watch.php?id=1210
 
 #EXTINF:-1 tvg-id="saudiarabiaproleaguealtaawonvsalfaisaly" x-event-date="2026-12-18" tvg-name="All Soccer Events ⚽ | ⚽ Saudi Arabia - Pro League : Al Taawon 🇸🇦 vs Al Faisaly 🇸🇦 (17:30)" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/Al_Taawon_vs_Al_Faisaly.png" group-title="Eventi Live DLHD",All Soccer Events ⚽ | ⚽ Saudi Arabia - Pro League : Al Taawon 🇸🇦 vs Al Faisaly 🇸🇦 (17:30)
 https://thedaddy.li/watch.php?id=2
@@ -172,6 +220,9 @@ https://thedaddy.li/watch.php?id=1202
 
 #EXTINF:-1 tvg-id="italyserieafrosinonevslazio" x-event-date="2026-12-18" tvg-name="All Soccer Events ⚽ | ⚽ Italy - Serie A : Frosinone 🇮🇹 vs Lazio 🇮🇹 (17:30)" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/Frosinone_vs_Lazio.png" group-title="Eventi Live DLHD",All Soccer Events ⚽ | ⚽ Italy - Serie A : Frosinone 🇮🇹 vs Lazio 🇮🇹 (17:30)
 https://thedaddy.li/watch.php?id=55
+
+#EXTINF:-1 tvg-id="italyserieafrosinonevslazio" x-event-date="2026-12-18" tvg-name="All Soccer Events ⚽ | ⚽ Italy - Serie A : Frosinone 🇮🇹 vs Lazio 🇮🇹 (17:30)" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/Frosinone_vs_Lazio.png" group-title="Eventi Live DLHD",All Soccer Events ⚽ | ⚽ Italy - Serie A : Frosinone 🇮🇹 vs Lazio 🇮🇹 (17:30)
+https://thedaddy.li/watch.php?id=1216
 
 #EXTINF:-1 tvg-id="italyserieafrosinonevslazio" x-event-date="2026-12-18" tvg-name="All Soccer Events ⚽ | ⚽ Italy - Serie A : Frosinone 🇮🇹 vs Lazio 🇮🇹 (17:30)" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/Frosinone_vs_Lazio.png" group-title="Eventi Live DLHD",All Soccer Events ⚽ | ⚽ Italy - Serie A : Frosinone 🇮🇹 vs Lazio 🇮🇹 (17:30)
 https://thedaddy.li/watch.php?id=871
@@ -245,11 +296,23 @@ https://thedaddy.li/watch.php?id=401
 #EXTINF:-1 tvg-id="italyserieafrosinonevslazio" x-event-date="2026-12-18" tvg-name="All Soccer Events ⚽ | ⚽ Italy - Serie A : Frosinone 🇮🇹 vs Lazio 🇮🇹 (17:30)" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/Frosinone_vs_Lazio.png" group-title="Eventi Live DLHD",All Soccer Events ⚽ | ⚽ Italy - Serie A : Frosinone 🇮🇹 vs Lazio 🇮🇹 (17:30)
 https://thedaddy.li/watch.php?id=56
 
+#EXTINF:-1 tvg-id="italyserieafrosinonevslazio" x-event-date="2026-12-18" tvg-name="All Soccer Events ⚽ | ⚽ Italy - Serie A : Frosinone 🇮🇹 vs Lazio 🇮🇹 (17:30)" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/Frosinone_vs_Lazio.png" group-title="Eventi Live DLHD",All Soccer Events ⚽ | ⚽ Italy - Serie A : Frosinone 🇮🇹 vs Lazio 🇮🇹 (17:30)
+https://thedaddy.li/watch.php?id=3047
+
+#EXTINF:-1 tvg-id="italyserieafrosinonevslazio" x-event-date="2026-12-18" tvg-name="All Soccer Events ⚽ | ⚽ Italy - Serie A : Frosinone 🇮🇹 vs Lazio 🇮🇹 (17:30)" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/Frosinone_vs_Lazio.png" group-title="Eventi Live DLHD",All Soccer Events ⚽ | ⚽ Italy - Serie A : Frosinone 🇮🇹 vs Lazio 🇮🇹 (17:30)
+https://thedaddy.li/watch.php?id=5011
+
 #EXTINF:-1 tvg-id="germanyfrauenbundesligaeintrachtfrankfurtwvsfreiburgw" x-event-date="2026-12-18" tvg-name="All Soccer Events ⚽ | ⚽ Germany - Frauen-Bundesliga : Eintracht Frankfurt W 🇩🇪 vs Freiburg W 🇩🇪 (17:30)" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/Eintracht_Frankfurt_W_vs_Freiburg_W.png" group-title="Eventi Live DLHD",All Soccer Events ⚽ | ⚽ Germany - Frauen-Bundesliga : Eintracht Frankfurt W 🇩🇪 vs Freiburg W 🇩🇪 (17:30)
 https://thedaddy.li/watch.php?id=4
 
+#EXTINF:-1 tvg-id="germanyfrauenbundesligaeintrachtfrankfurtwvsfreiburgw" x-event-date="2026-12-18" tvg-name="All Soccer Events ⚽ | ⚽ Germany - Frauen-Bundesliga : Eintracht Frankfurt W 🇩🇪 vs Freiburg W 🇩🇪 (17:30)" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/Eintracht_Frankfurt_W_vs_Freiburg_W.png" group-title="Eventi Live DLHD",All Soccer Events ⚽ | ⚽ Germany - Frauen-Bundesliga : Eintracht Frankfurt W 🇩🇪 vs Freiburg W 🇩🇪 (17:30)
+https://thedaddy.li/watch.php?id=1220
+
 #EXTINF:-1 tvg-id="germany3ligaviktoriakölnvswaldhofmannheim" x-event-date="2026-12-18" tvg-name="All Soccer Events ⚽ | ⚽ Germany - 3. Liga : Viktoria Köln 🇩🇪 vs Waldhof Mannheim 🇩🇪 (18:00)" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/Viktoria_Koln_vs_Waldhof_Mannheim.png" group-title="Eventi Live DLHD",All Soccer Events ⚽ | ⚽ Germany - 3. Liga : Viktoria Köln 🇩🇪 vs Waldhof Mannheim 🇩🇪 (18:00)
 https://thedaddy.li/watch.php?id=5
+
+#EXTINF:-1 tvg-id="germany3ligaviktoriakölnvswaldhofmannheim" x-event-date="2026-12-18" tvg-name="All Soccer Events ⚽ | ⚽ Germany - 3. Liga : Viktoria Köln 🇩🇪 vs Waldhof Mannheim 🇩🇪 (18:00)" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/Viktoria_Koln_vs_Waldhof_Mannheim.png" group-title="Eventi Live DLHD",All Soccer Events ⚽ | ⚽ Germany - 3. Liga : Viktoria Köln 🇩🇪 vs Waldhof Mannheim 🇩🇪 (18:00)
+https://thedaddy.li/watch.php?id=1224
 
 #EXTINF:-1 tvg-id="germany3ligaviktoriakölnvswaldhofmannheim" x-event-date="2026-12-18" tvg-name="All Soccer Events ⚽ | ⚽ Germany - 3. Liga : Viktoria Köln 🇩🇪 vs Waldhof Mannheim 🇩🇪 (18:00)" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/Viktoria_Koln_vs_Waldhof_Mannheim.png" group-title="Eventi Live DLHD",All Soccer Events ⚽ | ⚽ Germany - 3. Liga : Viktoria Köln 🇩🇪 vs Waldhof Mannheim 🇩🇪 (18:00)
 https://thedaddy.li/watch.php?id=167
@@ -265,6 +328,9 @@ https://thedaddy.li/watch.php?id=946
 
 #EXTINF:-1 tvg-id="germanybundesliga2energiecottbusvsholsteinkiel" x-event-date="2026-12-18" tvg-name="All Soccer Events ⚽ | ⚽ Germany - Bundesliga 2 : Energie Cottbus 🇩🇪 vs Holstein Kiel 🇩🇪 (17:30)" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/Energie_Cottbus_vs_Holstein_Kiel.png" group-title="Eventi Live DLHD",All Soccer Events ⚽ | ⚽ Germany - Bundesliga 2 : Energie Cottbus 🇩🇪 vs Holstein Kiel 🇩🇪 (17:30)
 https://thedaddy.li/watch.php?id=948
+
+#EXTINF:-1 tvg-id="germanybundesliga2energiecottbusvsholsteinkiel" x-event-date="2026-12-18" tvg-name="All Soccer Events ⚽ | ⚽ Germany - Bundesliga 2 : Energie Cottbus 🇩🇪 vs Holstein Kiel 🇩🇪 (17:30)" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/Energie_Cottbus_vs_Holstein_Kiel.png" group-title="Eventi Live DLHD",All Soccer Events ⚽ | ⚽ Germany - Bundesliga 2 : Energie Cottbus 🇩🇪 vs Holstein Kiel 🇩🇪 (17:30)
+https://thedaddy.li/watch.php?id=1218
 
 #EXTINF:-1 tvg-id="germanybundesliga2energiecottbusvsholsteinkiel" x-event-date="2026-12-18" tvg-name="All Soccer Events ⚽ | ⚽ Germany - Bundesliga 2 : Energie Cottbus 🇩🇪 vs Holstein Kiel 🇩🇪 (17:30)" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/Energie_Cottbus_vs_Holstein_Kiel.png" group-title="Eventi Live DLHD",All Soccer Events ⚽ | ⚽ Germany - Bundesliga 2 : Energie Cottbus 🇩🇪 vs Holstein Kiel 🇩🇪 (17:30)
 https://thedaddy.li/watch.php?id=455
@@ -290,8 +356,14 @@ https://thedaddy.li/watch.php?id=468
 #EXTINF:-1 tvg-id="germanybundesliga2energiecottbusvsholsteinkiel" x-event-date="2026-12-18" tvg-name="All Soccer Events ⚽ | ⚽ Germany - Bundesliga 2 : Energie Cottbus 🇩🇪 vs Holstein Kiel 🇩🇪 (17:30)" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/Energie_Cottbus_vs_Holstein_Kiel.png" group-title="Eventi Live DLHD",All Soccer Events ⚽ | ⚽ Germany - Bundesliga 2 : Energie Cottbus 🇩🇪 vs Holstein Kiel 🇩🇪 (17:30)
 https://thedaddy.li/watch.php?id=103
 
+#EXTINF:-1 tvg-id="germanybundesliga2energiecottbusvsholsteinkiel" x-event-date="2026-12-18" tvg-name="All Soccer Events ⚽ | ⚽ Germany - Bundesliga 2 : Energie Cottbus 🇩🇪 vs Holstein Kiel 🇩🇪 (17:30)" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/Energie_Cottbus_vs_Holstein_Kiel.png" group-title="Eventi Live DLHD",All Soccer Events ⚽ | ⚽ Germany - Bundesliga 2 : Energie Cottbus 🇩🇪 vs Holstein Kiel 🇩🇪 (17:30)
+https://thedaddy.li/watch.php?id=3014
+
 #EXTINF:-1 tvg-id="germanybundesliga2nürnbergvsosnabrück" x-event-date="2026-12-18" tvg-name="All Soccer Events ⚽ | ⚽ Germany - Bundesliga 2 : Nürnberg 🇩🇪 vs Osnabrück 🇩🇪 (17:30)" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/Nurnberg_vs_Osnabruck.png" group-title="Eventi Live DLHD",All Soccer Events ⚽ | ⚽ Germany - Bundesliga 2 : Nürnberg 🇩🇪 vs Osnabrück 🇩🇪 (17:30)
 https://thedaddy.li/watch.php?id=947
+
+#EXTINF:-1 tvg-id="germanybundesliga2nürnbergvsosnabrück" x-event-date="2026-12-18" tvg-name="All Soccer Events ⚽ | ⚽ Germany - Bundesliga 2 : Nürnberg 🇩🇪 vs Osnabrück 🇩🇪 (17:30)" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/Nurnberg_vs_Osnabruck.png" group-title="Eventi Live DLHD",All Soccer Events ⚽ | ⚽ Germany - Bundesliga 2 : Nürnberg 🇩🇪 vs Osnabrück 🇩🇪 (17:30)
+https://thedaddy.li/watch.php?id=1217
 
 #EXTINF:-1 tvg-id="germanybundesliga2nürnbergvsosnabrück" x-event-date="2026-12-18" tvg-name="All Soccer Events ⚽ | ⚽ Germany - Bundesliga 2 : Nürnberg 🇩🇪 vs Osnabrück 🇩🇪 (17:30)" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/Nurnberg_vs_Osnabruck.png" group-title="Eventi Live DLHD",All Soccer Events ⚽ | ⚽ Germany - Bundesliga 2 : Nürnberg 🇩🇪 vs Osnabrück 🇩🇪 (17:30)
 https://thedaddy.li/watch.php?id=714
@@ -329,32 +401,110 @@ https://thedaddy.li/watch.php?id=403
 #EXTINF:-1 tvg-id="germanybundesliga2nürnbergvsosnabrück" x-event-date="2026-12-18" tvg-name="All Soccer Events ⚽ | ⚽ Germany - Bundesliga 2 : Nürnberg 🇩🇪 vs Osnabrück 🇩🇪 (17:30)" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/Nurnberg_vs_Osnabruck.png" group-title="Eventi Live DLHD",All Soccer Events ⚽ | ⚽ Germany - Bundesliga 2 : Nürnberg 🇩🇪 vs Osnabrück 🇩🇪 (17:30)
 https://thedaddy.li/watch.php?id=140
 
+#EXTINF:-1 tvg-id="germanybundesliga2nürnbergvsosnabrück" x-event-date="2026-12-18" tvg-name="All Soccer Events ⚽ | ⚽ Germany - Bundesliga 2 : Nürnberg 🇩🇪 vs Osnabrück 🇩🇪 (17:30)" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/Nurnberg_vs_Osnabruck.png" group-title="Eventi Live DLHD",All Soccer Events ⚽ | ⚽ Germany - Bundesliga 2 : Nürnberg 🇩🇪 vs Osnabrück 🇩🇪 (17:30)
+https://thedaddy.li/watch.php?id=3013
+
 #EXTINF:-1 tvg-id="portugalligarevelaçãoestorilu23vsbenficau23" x-event-date="2026-12-18" tvg-name="All Soccer Events ⚽ | ⚽ Portugal - Liga Revelação : Estoril U23 🇵🇹 vs Benfica U23 🇵🇹 (18:00)" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/Estoril_U23_vs_Benfica_U23.png" group-title="Eventi Live DLHD",All Soccer Events ⚽ | ⚽ Portugal - Liga Revelação : Estoril U23 🇵🇹 vs Benfica U23 🇵🇹 (18:00)
 https://thedaddy.li/watch.php?id=540
+
+#EXTINF:-1 tvg-id="israelligathaalhapoeljerusalemvshapoelpetahtikva" x-event-date="2026-12-18" tvg-name="All Soccer Events ⚽ | ⚽ Israel Ligat ha'Al : Hapoel Jerusalem vs Hapoel Petah Tikva (18:00)" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/Hapoel_Jerusalem_vs_Hapoel_Petah_Tikva.png" group-title="Eventi Live DLHD",All Soccer Events ⚽ | ⚽ Israel Ligat ha'Al : Hapoel Jerusalem vs Hapoel Petah Tikva (18:00)
+https://thedaddy.li/watch.php?id=1225
 
 #EXTINF:-1 tvg-id="switzerlandchallengeleaguerapperswiljonavsétoilecarouge" x-event-date="2026-12-18" tvg-name="All Soccer Events ⚽ | ⚽ Switzerland - Challenge League : Rapperswil-Jona 🇨🇭 vs Étoile Carouge 🇨🇭 (18:30)" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/Rapperswil_Jona_vs_Etoile_Carouge.png" group-title="Eventi Live DLHD",All Soccer Events ⚽ | ⚽ Switzerland - Challenge League : Rapperswil-Jona 🇨🇭 vs Étoile Carouge 🇨🇭 (18:30)
 https://thedaddy.li/watch.php?id=9
 
+#EXTINF:-1 tvg-id="switzerlandchallengeleaguerapperswiljonavsétoilecarouge" x-event-date="2026-12-18" tvg-name="All Soccer Events ⚽ | ⚽ Switzerland - Challenge League : Rapperswil-Jona 🇨🇭 vs Étoile Carouge 🇨🇭 (18:30)" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/Rapperswil_Jona_vs_Etoile_Carouge.png" group-title="Eventi Live DLHD",All Soccer Events ⚽ | ⚽ Switzerland - Challenge League : Rapperswil-Jona 🇨🇭 vs Étoile Carouge 🇨🇭 (18:30)
+https://thedaddy.li/watch.php?id=1234
+
 #EXTINF:-1 tvg-id="switzerlandchallengeleaguestadenyonnaisvsyverdonsport" x-event-date="2026-12-18" tvg-name="All Soccer Events ⚽ | ⚽ Switzerland - Challenge League : Stade Nyonnais 🇨🇭 vs Yverdon Sport 🇨🇭 (18:30)" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/Stade_Nyonnais_vs_Yverdon_Sport.png" group-title="Eventi Live DLHD",All Soccer Events ⚽ | ⚽ Switzerland - Challenge League : Stade Nyonnais 🇨🇭 vs Yverdon Sport 🇨🇭 (18:30)
 https://thedaddy.li/watch.php?id=10
+
+#EXTINF:-1 tvg-id="switzerlandchallengeleaguestadenyonnaisvsyverdonsport" x-event-date="2026-12-18" tvg-name="All Soccer Events ⚽ | ⚽ Switzerland - Challenge League : Stade Nyonnais 🇨🇭 vs Yverdon Sport 🇨🇭 (18:30)" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/Stade_Nyonnais_vs_Yverdon_Sport.png" group-title="Eventi Live DLHD",All Soccer Events ⚽ | ⚽ Switzerland - Challenge League : Stade Nyonnais 🇨🇭 vs Yverdon Sport 🇨🇭 (18:30)
+https://thedaddy.li/watch.php?id=1233
 
 #EXTINF:-1 tvg-id="switzerlandchallengeleaguewilvsstadelausanneouchy" x-event-date="2026-12-18" tvg-name="All Soccer Events ⚽ | ⚽ Switzerland - Challenge League : Wil 🇨🇭 vs Stade Lausanne-Ouchy 🇨🇭 (18:30)" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/Wil_vs_Stade_Lausanne_Ouchy.png" group-title="Eventi Live DLHD",All Soccer Events ⚽ | ⚽ Switzerland - Challenge League : Wil 🇨🇭 vs Stade Lausanne-Ouchy 🇨🇭 (18:30)
 https://thedaddy.li/watch.php?id=11
 
+#EXTINF:-1 tvg-id="switzerlandchallengeleaguewilvsstadelausanneouchy" x-event-date="2026-12-18" tvg-name="All Soccer Events ⚽ | ⚽ Switzerland - Challenge League : Wil 🇨🇭 vs Stade Lausanne-Ouchy 🇨🇭 (18:30)" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/Wil_vs_Stade_Lausanne_Ouchy.png" group-title="Eventi Live DLHD",All Soccer Events ⚽ | ⚽ Switzerland - Challenge League : Wil 🇨🇭 vs Stade Lausanne-Ouchy 🇨🇭 (18:30)
+https://thedaddy.li/watch.php?id=1232
+
+#EXTINF:-1 tvg-id="dutcheerstedivisiedutcheerstedivisiesimulcast" x-event-date="2026-12-18" tvg-name="All Soccer Events ⚽ | ⚽ Dutch Eerste Divisie : Dutch Eerste Divisie Simulcast (19:00)" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/evento_Dutch_Eerste_Divisie_Dutch_Eerste_Divisie_Simulcast.png" group-title="Eventi Live DLHD",All Soccer Events ⚽ | ⚽ Dutch Eerste Divisie : Dutch Eerste Divisie Simulcast (19:00)
+https://thedaddy.li/watch.php?id=1244
+
+#EXTINF:-1 tvg-id="dutcheerstedivisiewaalwijkvsjongajax" x-event-date="2026-12-18" tvg-name="All Soccer Events ⚽ | ⚽ Dutch Eerste Divisie : Waalwijk vs Jong Ajax (19:00)" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/Waalwijk_vs_Jong_Ajax.png" group-title="Eventi Live DLHD",All Soccer Events ⚽ | ⚽ Dutch Eerste Divisie : Waalwijk vs Jong Ajax (19:00)
+https://thedaddy.li/watch.php?id=1246
+
+#EXTINF:-1 tvg-id="dutcheerstedivisiewaalwijkvsjongajax" x-event-date="2026-12-18" tvg-name="All Soccer Events ⚽ | ⚽ Dutch Eerste Divisie : Waalwijk vs Jong Ajax (19:00)" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/Waalwijk_vs_Jong_Ajax.png" group-title="Eventi Live DLHD",All Soccer Events ⚽ | ⚽ Dutch Eerste Divisie : Waalwijk vs Jong Ajax (19:00)
+https://thedaddy.li/watch.php?id=6004
+
+#EXTINF:-1 tvg-id="dutcheerstedivisienacbredavsroda" x-event-date="2026-12-18" tvg-name="All Soccer Events ⚽ | ⚽ Dutch Eerste Divisie : NAC Breda vs Roda (19:00)" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/NAC_Breda_vs_Roda.png" group-title="Eventi Live DLHD",All Soccer Events ⚽ | ⚽ Dutch Eerste Divisie : NAC Breda vs Roda (19:00)
+https://thedaddy.li/watch.php?id=1247
+
+#EXTINF:-1 tvg-id="dutcheerstedivisienacbredavsroda" x-event-date="2026-12-18" tvg-name="All Soccer Events ⚽ | ⚽ Dutch Eerste Divisie : NAC Breda vs Roda (19:00)" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/NAC_Breda_vs_Roda.png" group-title="Eventi Live DLHD",All Soccer Events ⚽ | ⚽ Dutch Eerste Divisie : NAC Breda vs Roda (19:00)
+https://thedaddy.li/watch.php?id=6005
+
+#EXTINF:-1 tvg-id="dutcheerstedivisiemaastrichtvstoposs" x-event-date="2026-12-18" tvg-name="All Soccer Events ⚽ | ⚽ Dutch Eerste Divisie : Maastricht vs Top Oss (19:00)" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/Maastricht_vs_Top_Oss.png" group-title="Eventi Live DLHD",All Soccer Events ⚽ | ⚽ Dutch Eerste Divisie : Maastricht vs Top Oss (19:00)
+https://thedaddy.li/watch.php?id=1248
+
+#EXTINF:-1 tvg-id="dutcheerstedivisiemaastrichtvstoposs" x-event-date="2026-12-18" tvg-name="All Soccer Events ⚽ | ⚽ Dutch Eerste Divisie : Maastricht vs Top Oss (19:00)" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/Maastricht_vs_Top_Oss.png" group-title="Eventi Live DLHD",All Soccer Events ⚽ | ⚽ Dutch Eerste Divisie : Maastricht vs Top Oss (19:00)
+https://thedaddy.li/watch.php?id=6006
+
+#EXTINF:-1 tvg-id="dutcheerstedivisiejongpsvvseindhovenfc" x-event-date="2026-12-18" tvg-name="All Soccer Events ⚽ | ⚽ Dutch Eerste Divisie : Jong PSV vs Eindhoven FC (19:00)" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/Jong_PSV_vs_Eindhoven_FC.png" group-title="Eventi Live DLHD",All Soccer Events ⚽ | ⚽ Dutch Eerste Divisie : Jong PSV vs Eindhoven FC (19:00)
+https://thedaddy.li/watch.php?id=1249
+
+#EXTINF:-1 tvg-id="dutcheerstedivisiejongpsvvseindhovenfc" x-event-date="2026-12-18" tvg-name="All Soccer Events ⚽ | ⚽ Dutch Eerste Divisie : Jong PSV vs Eindhoven FC (19:00)" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/Jong_PSV_vs_Eindhoven_FC.png" group-title="Eventi Live DLHD",All Soccer Events ⚽ | ⚽ Dutch Eerste Divisie : Jong PSV vs Eindhoven FC (19:00)
+https://thedaddy.li/watch.php?id=6007
+
+#EXTINF:-1 tvg-id="dutcheerstedivisiedordrechtvsfcdenbosch" x-event-date="2026-12-18" tvg-name="All Soccer Events ⚽ | ⚽ Dutch Eerste Divisie : Dordrecht vs FC Den Bosch (19:00)" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/Dordrecht_vs_FC_Den_Bosch.png" group-title="Eventi Live DLHD",All Soccer Events ⚽ | ⚽ Dutch Eerste Divisie : Dordrecht vs FC Den Bosch (19:00)
+https://thedaddy.li/watch.php?id=1252
+
+#EXTINF:-1 tvg-id="dutcheerstedivisiedordrechtvsfcdenbosch" x-event-date="2026-12-18" tvg-name="All Soccer Events ⚽ | ⚽ Dutch Eerste Divisie : Dordrecht vs FC Den Bosch (19:00)" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/Dordrecht_vs_FC_Den_Bosch.png" group-title="Eventi Live DLHD",All Soccer Events ⚽ | ⚽ Dutch Eerste Divisie : Dordrecht vs FC Den Bosch (19:00)
+https://thedaddy.li/watch.php?id=6008
+
+#EXTINF:-1 tvg-id="dutcheerstedivisiehelmondvsjongaz" x-event-date="2026-12-18" tvg-name="All Soccer Events ⚽ | ⚽ Dutch Eerste Divisie : Helmond vs Jong AZ (19:00)" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/Helmond_vs_Jong_AZ.png" group-title="Eventi Live DLHD",All Soccer Events ⚽ | ⚽ Dutch Eerste Divisie : Helmond vs Jong AZ (19:00)
+https://thedaddy.li/watch.php?id=1250
+
+#EXTINF:-1 tvg-id="dutcheerstedivisiehelmondvsjongaz" x-event-date="2026-12-18" tvg-name="All Soccer Events ⚽ | ⚽ Dutch Eerste Divisie : Helmond vs Jong AZ (19:00)" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/Helmond_vs_Jong_AZ.png" group-title="Eventi Live DLHD",All Soccer Events ⚽ | ⚽ Dutch Eerste Divisie : Helmond vs Jong AZ (19:00)
+https://thedaddy.li/watch.php?id=6009
+
 #EXTINF:-1 tvg-id="netherlandseredivisietelstarvswillemii" x-event-date="2026-12-18" tvg-name="All Soccer Events ⚽ | ⚽ Netherlands - Eredivisie : Telstar 🇳🇱 vs Willem II 🇳🇱 (19:00)" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/Telstar_vs_Willem_II.png" group-title="Eventi Live DLHD",All Soccer Events ⚽ | ⚽ Netherlands - Eredivisie : Telstar 🇳🇱 vs Willem II 🇳🇱 (19:00)
 https://thedaddy.li/watch.php?id=386
+
+#EXTINF:-1 tvg-id="netherlandseredivisietelstarvswillemii" x-event-date="2026-12-18" tvg-name="All Soccer Events ⚽ | ⚽ Netherlands - Eredivisie : Telstar 🇳🇱 vs Willem II 🇳🇱 (19:00)" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/Telstar_vs_Willem_II.png" group-title="Eventi Live DLHD",All Soccer Events ⚽ | ⚽ Netherlands - Eredivisie : Telstar 🇳🇱 vs Willem II 🇳🇱 (19:00)
+https://thedaddy.li/watch.php?id=1245
+
+#EXTINF:-1 tvg-id="netherlandseredivisietelstarvswillemii" x-event-date="2026-12-18" tvg-name="All Soccer Events ⚽ | ⚽ Netherlands - Eredivisie : Telstar 🇳🇱 vs Willem II 🇳🇱 (19:00)" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/Telstar_vs_Willem_II.png" group-title="Eventi Live DLHD",All Soccer Events ⚽ | ⚽ Netherlands - Eredivisie : Telstar 🇳🇱 vs Willem II 🇳🇱 (19:00)
+https://thedaddy.li/watch.php?id=3088
+
+#EXTINF:-1 tvg-id="netherlandseredivisietelstarvswillemii" x-event-date="2026-12-18" tvg-name="All Soccer Events ⚽ | ⚽ Netherlands - Eredivisie : Telstar 🇳🇱 vs Willem II 🇳🇱 (19:00)" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/Telstar_vs_Willem_II.png" group-title="Eventi Live DLHD",All Soccer Events ⚽ | ⚽ Netherlands - Eredivisie : Telstar 🇳🇱 vs Willem II 🇳🇱 (19:00)
+https://thedaddy.li/watch.php?id=6001
 
 #EXTINF:-1 tvg-id="netherlandseerstedivisiedegraafschapvsheracles" x-event-date="2026-12-18" tvg-name="All Soccer Events ⚽ | ⚽ Netherlands - Eerste Divisie : De Graafschap 🇳🇱 vs Heracles 🇳🇱 (19:00)" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/De_Graafschap_vs_Heracles.png" group-title="Eventi Live DLHD",All Soccer Events ⚽ | ⚽ Netherlands - Eerste Divisie : De Graafschap 🇳🇱 vs Heracles 🇳🇱 (19:00)
 https://thedaddy.li/watch.php?id=888
 
+#EXTINF:-1 tvg-id="netherlandseerstedivisiedegraafschapvsheracles" x-event-date="2026-12-18" tvg-name="All Soccer Events ⚽ | ⚽ Netherlands - Eerste Divisie : De Graafschap 🇳🇱 vs Heracles 🇳🇱 (19:00)" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/De_Graafschap_vs_Heracles.png" group-title="Eventi Live DLHD",All Soccer Events ⚽ | ⚽ Netherlands - Eerste Divisie : De Graafschap 🇳🇱 vs Heracles 🇳🇱 (19:00)
+https://thedaddy.li/watch.php?id=1253
+
+#EXTINF:-1 tvg-id="netherlandseerstedivisiedegraafschapvsheracles" x-event-date="2026-12-18" tvg-name="All Soccer Events ⚽ | ⚽ Netherlands - Eerste Divisie : De Graafschap 🇳🇱 vs Heracles 🇳🇱 (19:00)" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/De_Graafschap_vs_Heracles.png" group-title="Eventi Live DLHD",All Soccer Events ⚽ | ⚽ Netherlands - Eerste Divisie : De Graafschap 🇳🇱 vs Heracles 🇳🇱 (19:00)
+https://thedaddy.li/watch.php?id=6002
+
 #EXTINF:-1 tvg-id="netherlandseerstedivisievolendamvsemmen" x-event-date="2026-12-18" tvg-name="All Soccer Events ⚽ | ⚽ Netherlands - Eerste Divisie : Volendam 🇳🇱 vs Emmen 🇳🇱 (19:00)" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/Volendam_vs_Emmen.png" group-title="Eventi Live DLHD",All Soccer Events ⚽ | ⚽ Netherlands - Eerste Divisie : Volendam 🇳🇱 vs Emmen 🇳🇱 (19:00)
 https://thedaddy.li/watch.php?id=12
+
+#EXTINF:-1 tvg-id="netherlandseerstedivisievolendamvsemmen" x-event-date="2026-12-18" tvg-name="All Soccer Events ⚽ | ⚽ Netherlands - Eerste Divisie : Volendam 🇳🇱 vs Emmen 🇳🇱 (19:00)" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/Volendam_vs_Emmen.png" group-title="Eventi Live DLHD",All Soccer Events ⚽ | ⚽ Netherlands - Eerste Divisie : Volendam 🇳🇱 vs Emmen 🇳🇱 (19:00)
+https://thedaddy.li/watch.php?id=1251
+
+#EXTINF:-1 tvg-id="netherlandseerstedivisievolendamvsemmen" x-event-date="2026-12-18" tvg-name="All Soccer Events ⚽ | ⚽ Netherlands - Eerste Divisie : Volendam 🇳🇱 vs Emmen 🇳🇱 (19:00)" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/Volendam_vs_Emmen.png" group-title="Eventi Live DLHD",All Soccer Events ⚽ | ⚽ Netherlands - Eerste Divisie : Volendam 🇳🇱 vs Emmen 🇳🇱 (19:00)
+https://thedaddy.li/watch.php?id=6003
 
 #EXTINF:-1 tvg-id="englandpremierleague2southamptonu21vsmanchesterunitedu21" x-event-date="2026-12-18" tvg-name="All Soccer Events ⚽ | ⚽ England - Premier League 2 : Southampton U21 🏴󠁧󠁢󠁥󠁮󠁧󠁿 vs Manchester United U21 🏴󠁧󠁢󠁥󠁮󠁧󠁿 (19:00)" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/Southampton_U21_vs_Manchester_United_U21.png" group-title="Eventi Live DLHD",All Soccer Events ⚽ | ⚽ England - Premier League 2 : Southampton U21 🏴󠁧󠁢󠁥󠁮󠁧󠁿 vs Manchester United U21 🏴󠁧󠁢󠁥󠁮󠁧󠁿 (19:00)
 https://thedaddy.li/watch.php?id=377
 
 #EXTINF:-1 tvg-id="cafchampionsleagueestunisvspetrodeluanda" x-event-date="2026-12-18" tvg-name="All Soccer Events ⚽ | ⚽ CAF Champions League : ES Tunis 🇹🇳 vs Petro de Luanda 🇦🇴 (19:00)" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/ES_Tunis_vs_Petro_de_Luanda.png" group-title="Eventi Live DLHD",All Soccer Events ⚽ | ⚽ CAF Champions League : ES Tunis 🇹🇳 vs Petro de Luanda 🇦🇴 (19:00)
 https://thedaddy.li/watch.php?id=713
+
+#EXTINF:-1 tvg-id="cafchampionsleagueestunisvspetrodeluanda" x-event-date="2026-12-18" tvg-name="All Soccer Events ⚽ | ⚽ CAF Champions League : ES Tunis 🇹🇳 vs Petro de Luanda 🇦🇴 (19:00)" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/ES_Tunis_vs_Petro_de_Luanda.png" group-title="Eventi Live DLHD",All Soccer Events ⚽ | ⚽ CAF Champions League : ES Tunis 🇹🇳 vs Petro de Luanda 🇦🇴 (19:00)
+https://thedaddy.li/watch.php?id=1239
 
 #EXTINF:-1 tvg-id="cafchampionsleagueestunisvspetrodeluanda" x-event-date="2026-12-18" tvg-name="All Soccer Events ⚽ | ⚽ CAF Champions League : ES Tunis 🇹🇳 vs Petro de Luanda 🇦🇴 (19:00)" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/ES_Tunis_vs_Petro_de_Luanda.png" group-title="Eventi Live DLHD",All Soccer Events ⚽ | ⚽ CAF Champions League : ES Tunis 🇹🇳 vs Petro de Luanda 🇦🇴 (19:00)
 https://thedaddy.li/watch.php?id=425
@@ -368,20 +518,35 @@ https://thedaddy.li/watch.php?id=91
 #EXTINF:-1 tvg-id="africacafconfederationcupcrbelouizdadvsmaniemaunion" x-event-date="2026-12-18" tvg-name="All Soccer Events ⚽ | ⚽ Africa - CAF Confederation Cup : CR Belouizdad 🇩🇿 vs Maniema Union 🇨🇩 (19:00)" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/CR_Belouizdad_vs_Maniema_Union.png" group-title="Eventi Live DLHD",All Soccer Events ⚽ | ⚽ Africa - CAF Confederation Cup : CR Belouizdad 🇩🇿 vs Maniema Union 🇨🇩 (19:00)
 https://thedaddy.li/watch.php?id=95
 
+#EXTINF:-1 tvg-id="africacafconfederationcupcrbelouizdadvsmaniemaunion" x-event-date="2026-12-18" tvg-name="All Soccer Events ⚽ | ⚽ Africa - CAF Confederation Cup : CR Belouizdad 🇩🇿 vs Maniema Union 🇨🇩 (19:00)" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/CR_Belouizdad_vs_Maniema_Union.png" group-title="Eventi Live DLHD",All Soccer Events ⚽ | ⚽ Africa - CAF Confederation Cup : CR Belouizdad 🇩🇿 vs Maniema Union 🇨🇩 (19:00)
+https://thedaddy.li/watch.php?id=1240
+
 #EXTINF:-1 tvg-id="belgiumchallengerproleaguerscanderlechtiivssérésien" x-event-date="2026-12-18" tvg-name="All Soccer Events ⚽ | ⚽ Belgium - Challenger Pro League : RSC Anderlecht II 🇧🇪 vs Sérésien 🇧🇪 (19:00)" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/RSC_Anderlecht_II_vs_Seresien.png" group-title="Eventi Live DLHD",All Soccer Events ⚽ | ⚽ Belgium - Challenger Pro League : RSC Anderlecht II 🇧🇪 vs Sérésien 🇧🇪 (19:00)
 https://thedaddy.li/watch.php?id=68
+
+#EXTINF:-1 tvg-id="belgiumchallengerproleaguerscanderlechtiivssérésien" x-event-date="2026-12-18" tvg-name="All Soccer Events ⚽ | ⚽ Belgium - Challenger Pro League : RSC Anderlecht II 🇧🇪 vs Sérésien 🇧🇪 (19:00)" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/RSC_Anderlecht_II_vs_Seresien.png" group-title="Eventi Live DLHD",All Soccer Events ⚽ | ⚽ Belgium - Challenger Pro League : RSC Anderlecht II 🇧🇪 vs Sérésien 🇧🇪 (19:00)
+https://thedaddy.li/watch.php?id=1243
 
 #EXTINF:-1 tvg-id="belgiumchallengerproleaguepatroeisdenvsexcelsiorvirton" x-event-date="2026-12-18" tvg-name="All Soccer Events ⚽ | ⚽ Belgium - Challenger Pro League : Patro Eisden 🇧🇪 vs Excelsior Virton 🇧🇪 (19:00)" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/Patro_Eisden_vs_Excelsior_Virton.png" group-title="Eventi Live DLHD",All Soccer Events ⚽ | ⚽ Belgium - Challenger Pro League : Patro Eisden 🇧🇪 vs Excelsior Virton 🇧🇪 (19:00)
 https://thedaddy.li/watch.php?id=69
 
+#EXTINF:-1 tvg-id="belgiumchallengerproleaguepatroeisdenvsexcelsiorvirton" x-event-date="2026-12-18" tvg-name="All Soccer Events ⚽ | ⚽ Belgium - Challenger Pro League : Patro Eisden 🇧🇪 vs Excelsior Virton 🇧🇪 (19:00)" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/Patro_Eisden_vs_Excelsior_Virton.png" group-title="Eventi Live DLHD",All Soccer Events ⚽ | ⚽ Belgium - Challenger Pro League : Patro Eisden 🇧🇪 vs Excelsior Virton 🇧🇪 (19:00)
+https://thedaddy.li/watch.php?id=1242
+
 #EXTINF:-1 tvg-id="switzerlandchallengeleagueaarauvswinterthur" x-event-date="2026-12-18" tvg-name="All Soccer Events ⚽ | ⚽ Switzerland - Challenge League : Aarau 🇨🇭 vs Winterthur 🇨🇭 (19:15)" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/Aarau_vs_Winterthur.png" group-title="Eventi Live DLHD",All Soccer Events ⚽ | ⚽ Switzerland - Challenge League : Aarau 🇨🇭 vs Winterthur 🇨🇭 (19:15)
-https://thedaddy.li/watch.php?id=1
+https://thedaddy.li/watch.php?id=1254
 
 #EXTINF:-1 tvg-id="scottishchampionshipqueensparkvsraithrovers" x-event-date="2026-12-18" tvg-name="All Soccer Events ⚽ | ⚽ Scottish Championship : Queen's Park 🏴󠁧󠁢󠁳󠁣󠁴󠁿 vs Raith Rovers 🏴󠁧󠁢󠁳󠁣󠁴󠁿 (19:30)" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/Queen_s_Park_vs_Raith_Rovers.png" group-title="Eventi Live DLHD",All Soccer Events ⚽ | ⚽ Scottish Championship : Queen's Park 🏴󠁧󠁢󠁳󠁣󠁴󠁿 vs Raith Rovers 🏴󠁧󠁢󠁳󠁣󠁴󠁿 (19:30)
 https://thedaddy.li/watch.php?id=13
 
+#EXTINF:-1 tvg-id="scottishchampionshipqueensparkvsraithrovers" x-event-date="2026-12-18" tvg-name="All Soccer Events ⚽ | ⚽ Scottish Championship : Queen's Park 🏴󠁧󠁢󠁳󠁣󠁴󠁿 vs Raith Rovers 🏴󠁧󠁢󠁳󠁣󠁴󠁿 (19:30)" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/Queen_s_Park_vs_Raith_Rovers.png" group-title="Eventi Live DLHD",All Soccer Events ⚽ | ⚽ Scottish Championship : Queen's Park 🏴󠁧󠁢󠁳󠁣󠁴󠁿 vs Raith Rovers 🏴󠁧󠁢󠁳󠁣󠁴󠁿 (19:30)
+https://thedaddy.li/watch.php?id=1207
+
 #EXTINF:-1 tvg-id="germanybundesligabayernmünchenvswerderbremen" x-event-date="2026-12-18" tvg-name="All Soccer Events ⚽ | ⚽ Germany - Bundesliga : Bayern München 🇩🇪 vs Werder Bremen 🇩🇪 (19:30)" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/Bayern_Munchen_vs_Werder_Bremen.png" group-title="Eventi Live DLHD",All Soccer Events ⚽ | ⚽ Germany - Bundesliga : Bayern München 🇩🇪 vs Werder Bremen 🇩🇪 (19:30)
 https://thedaddy.li/watch.php?id=558
+
+#EXTINF:-1 tvg-id="germanybundesligabayernmünchenvswerderbremen" x-event-date="2026-12-18" tvg-name="All Soccer Events ⚽ | ⚽ Germany - Bundesliga : Bayern München 🇩🇪 vs Werder Bremen 🇩🇪 (19:30)" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/Bayern_Munchen_vs_Werder_Bremen.png" group-title="Eventi Live DLHD",All Soccer Events ⚽ | ⚽ Germany - Bundesliga : Bayern München 🇩🇪 vs Werder Bremen 🇩🇪 (19:30)
+https://thedaddy.li/watch.php?id=1201
 
 #EXTINF:-1 tvg-id="germanybundesligabayernmünchenvswerderbremen" x-event-date="2026-12-18" tvg-name="All Soccer Events ⚽ | ⚽ Germany - Bundesliga : Bayern München 🇩🇪 vs Werder Bremen 🇩🇪 (19:30)" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/Bayern_Munchen_vs_Werder_Bremen.png" group-title="Eventi Live DLHD",All Soccer Events ⚽ | ⚽ Germany - Bundesliga : Bayern München 🇩🇪 vs Werder Bremen 🇩🇪 (19:30)
 https://thedaddy.li/watch.php?id=845
@@ -446,6 +611,18 @@ https://thedaddy.li/watch.php?id=467
 #EXTINF:-1 tvg-id="germanybundesligabayernmünchenvswerderbremen" x-event-date="2026-12-18" tvg-name="All Soccer Events ⚽ | ⚽ Germany - Bundesliga : Bayern München 🇩🇪 vs Werder Bremen 🇩🇪 (19:30)" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/Bayern_Munchen_vs_Werder_Bremen.png" group-title="Eventi Live DLHD",All Soccer Events ⚽ | ⚽ Germany - Bundesliga : Bayern München 🇩🇪 vs Werder Bremen 🇩🇪 (19:30)
 https://thedaddy.li/watch.php?id=140
 
+#EXTINF:-1 tvg-id="germanybundesligabayernmünchenvswerderbremen" x-event-date="2026-12-18" tvg-name="All Soccer Events ⚽ | ⚽ Germany - Bundesliga : Bayern München 🇩🇪 vs Werder Bremen 🇩🇪 (19:30)" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/Bayern_Munchen_vs_Werder_Bremen.png" group-title="Eventi Live DLHD",All Soccer Events ⚽ | ⚽ Germany - Bundesliga : Bayern München 🇩🇪 vs Werder Bremen 🇩🇪 (19:30)
+https://thedaddy.li/watch.php?id=3011
+
+#EXTINF:-1 tvg-id="germanybundesligabayernmünchenvswerderbremen" x-event-date="2026-12-18" tvg-name="All Soccer Events ⚽ | ⚽ Germany - Bundesliga : Bayern München 🇩🇪 vs Werder Bremen 🇩🇪 (19:30)" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/Bayern_Munchen_vs_Werder_Bremen.png" group-title="Eventi Live DLHD",All Soccer Events ⚽ | ⚽ Germany - Bundesliga : Bayern München 🇩🇪 vs Werder Bremen 🇩🇪 (19:30)
+https://thedaddy.li/watch.php?id=5012
+
+#EXTINF:-1 tvg-id="germanybundesligabayernmünchenvswerderbremen" x-event-date="2026-12-18" tvg-name="All Soccer Events ⚽ | ⚽ Germany - Bundesliga : Bayern München 🇩🇪 vs Werder Bremen 🇩🇪 (19:30)" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/Bayern_Munchen_vs_Werder_Bremen.png" group-title="Eventi Live DLHD",All Soccer Events ⚽ | ⚽ Germany - Bundesliga : Bayern München 🇩🇪 vs Werder Bremen 🇩🇪 (19:30)
+https://thedaddy.li/watch.php?id=4008
+
+#EXTINF:-1 tvg-id="germanybundesligabayernmünchenvswerderbremen" x-event-date="2026-12-18" tvg-name="All Soccer Events ⚽ | ⚽ Germany - Bundesliga : Bayern München 🇩🇪 vs Werder Bremen 🇩🇪 (19:30)" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/Bayern_Munchen_vs_Werder_Bremen.png" group-title="Eventi Live DLHD",All Soccer Events ⚽ | ⚽ Germany - Bundesliga : Bayern München 🇩🇪 vs Werder Bremen 🇩🇪 (19:30)
+https://thedaddy.li/watch.php?id=2001
+
 #EXTINF:-1 tvg-id="italyseriecgrossetovsforlì" x-event-date="2026-12-18" tvg-name="All Soccer Events ⚽ | ⚽ Italy - Serie C : Grosseto 🇮🇹 vs Forlì 🇮🇹 (19:30)" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/Grosseto_vs_Forli.png" group-title="Eventi Live DLHD",All Soccer Events ⚽ | ⚽ Italy - Serie C : Grosseto 🇮🇹 vs Forlì 🇮🇹 (19:30)
 https://thedaddy.li/watch.php?id=874
 
@@ -465,6 +642,9 @@ https://thedaddy.li/watch.php?id=158
 https://thedaddy.li/watch.php?id=756
 
 #EXTINF:-1 tvg-id="italyseriebveronavscremonese" x-event-date="2026-12-18" tvg-name="All Soccer Events ⚽ | ⚽ Italy - Serie B : Verona 🇮🇹 vs Cremonese 🇮🇹 (19:30)" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/Verona_vs_Cremonese.png" group-title="Eventi Live DLHD",All Soccer Events ⚽ | ⚽ Italy - Serie B : Verona 🇮🇹 vs Cremonese 🇮🇹 (19:30)
+https://thedaddy.li/watch.php?id=1208
+
+#EXTINF:-1 tvg-id="italyseriebveronavscremonese" x-event-date="2026-12-18" tvg-name="All Soccer Events ⚽ | ⚽ Italy - Serie B : Verona 🇮🇹 vs Cremonese 🇮🇹 (19:30)" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/Verona_vs_Cremonese.png" group-title="Eventi Live DLHD",All Soccer Events ⚽ | ⚽ Italy - Serie B : Verona 🇮🇹 vs Cremonese 🇮🇹 (19:30)
 https://thedaddy.li/watch.php?id=76
 
 #EXTINF:-1 tvg-id="italyseriebveronavscremonese" x-event-date="2026-12-18" tvg-name="All Soccer Events ⚽ | ⚽ Italy - Serie B : Verona 🇮🇹 vs Cremonese 🇮🇹 (19:30)" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/Verona_vs_Cremonese.png" group-title="Eventi Live DLHD",All Soccer Events ⚽ | ⚽ Italy - Serie B : Verona 🇮🇹 vs Cremonese 🇮🇹 (19:30)
@@ -475,6 +655,9 @@ https://thedaddy.li/watch.php?id=148
 
 #EXTINF:-1 tvg-id="italyseriealeccevsinternazionale" x-event-date="2026-12-18" tvg-name="All Soccer Events ⚽ | ⚽ Italy - Serie A : Lecce 🇮🇹 vs Internazionale 🇮🇹 (19:45)" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/Lecce_vs_Internazionale.png" group-title="Eventi Live DLHD",All Soccer Events ⚽ | ⚽ Italy - Serie A : Lecce 🇮🇹 vs Internazionale 🇮🇹 (19:45)
 https://thedaddy.li/watch.php?id=77
+
+#EXTINF:-1 tvg-id="italyseriealeccevsinternazionale" x-event-date="2026-12-18" tvg-name="All Soccer Events ⚽ | ⚽ Italy - Serie A : Lecce 🇮🇹 vs Internazionale 🇮🇹 (19:45)" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/Lecce_vs_Internazionale.png" group-title="Eventi Live DLHD",All Soccer Events ⚽ | ⚽ Italy - Serie A : Lecce 🇮🇹 vs Internazionale 🇮🇹 (19:45)
+https://thedaddy.li/watch.php?id=1209
 
 #EXTINF:-1 tvg-id="italyseriealeccevsinternazionale" x-event-date="2026-12-18" tvg-name="All Soccer Events ⚽ | ⚽ Italy - Serie A : Lecce 🇮🇹 vs Internazionale 🇮🇹 (19:45)" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/Lecce_vs_Internazionale.png" group-title="Eventi Live DLHD",All Soccer Events ⚽ | ⚽ Italy - Serie A : Lecce 🇮🇹 vs Internazionale 🇮🇹 (19:45)
 https://thedaddy.li/watch.php?id=33
@@ -548,23 +731,53 @@ https://thedaddy.li/watch.php?id=401
 #EXTINF:-1 tvg-id="italyseriealeccevsinternazionale" x-event-date="2026-12-18" tvg-name="All Soccer Events ⚽ | ⚽ Italy - Serie A : Lecce 🇮🇹 vs Internazionale 🇮🇹 (19:45)" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/Lecce_vs_Internazionale.png" group-title="Eventi Live DLHD",All Soccer Events ⚽ | ⚽ Italy - Serie A : Lecce 🇮🇹 vs Internazionale 🇮🇹 (19:45)
 https://thedaddy.li/watch.php?id=56
 
+#EXTINF:-1 tvg-id="italyseriealeccevsinternazionale" x-event-date="2026-12-18" tvg-name="All Soccer Events ⚽ | ⚽ Italy - Serie A : Lecce 🇮🇹 vs Internazionale 🇮🇹 (19:45)" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/Lecce_vs_Internazionale.png" group-title="Eventi Live DLHD",All Soccer Events ⚽ | ⚽ Italy - Serie A : Lecce 🇮🇹 vs Internazionale 🇮🇹 (19:45)
+https://thedaddy.li/watch.php?id=3033
+
+#EXTINF:-1 tvg-id="italyseriealeccevsinternazionale" x-event-date="2026-12-18" tvg-name="All Soccer Events ⚽ | ⚽ Italy - Serie A : Lecce 🇮🇹 vs Internazionale 🇮🇹 (19:45)" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/Lecce_vs_Internazionale.png" group-title="Eventi Live DLHD",All Soccer Events ⚽ | ⚽ Italy - Serie A : Lecce 🇮🇹 vs Internazionale 🇮🇹 (19:45)
+https://thedaddy.li/watch.php?id=3047
+
+#EXTINF:-1 tvg-id="italyseriealeccevsinternazionale" x-event-date="2026-12-18" tvg-name="All Soccer Events ⚽ | ⚽ Italy - Serie A : Lecce 🇮🇹 vs Internazionale 🇮🇹 (19:45)" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/Lecce_vs_Internazionale.png" group-title="Eventi Live DLHD",All Soccer Events ⚽ | ⚽ Italy - Serie A : Lecce 🇮🇹 vs Internazionale 🇮🇹 (19:45)
+https://thedaddy.li/watch.php?id=5013
+
+#EXTINF:-1 tvg-id="italyseriealeccevsinternazionale" x-event-date="2026-12-18" tvg-name="All Soccer Events ⚽ | ⚽ Italy - Serie A : Lecce 🇮🇹 vs Internazionale 🇮🇹 (19:45)" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/Lecce_vs_Internazionale.png" group-title="Eventi Live DLHD",All Soccer Events ⚽ | ⚽ Italy - Serie A : Lecce 🇮🇹 vs Internazionale 🇮🇹 (19:45)
+https://thedaddy.li/watch.php?id=4009
+
+#EXTINF:-1 tvg-id="italyseriealeccevsinternazionale" x-event-date="2026-12-18" tvg-name="All Soccer Events ⚽ | ⚽ Italy - Serie A : Lecce 🇮🇹 vs Internazionale 🇮🇹 (19:45)" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/Lecce_vs_Internazionale.png" group-title="Eventi Live DLHD",All Soccer Events ⚽ | ⚽ Italy - Serie A : Lecce 🇮🇹 vs Internazionale 🇮🇹 (19:45)
+https://thedaddy.li/watch.php?id=2002
+
 #EXTINF:-1 tvg-id="coupedefrancesimulcast" x-event-date="2026-12-18" tvg-name="All Soccer Events ⚽ | ⚽ Coupe de France : Simulcast 🇫🇷 (19:45)" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/evento_Coupe_de_France_Simulcast.png" group-title="Eventi Live DLHD",All Soccer Events ⚽ | ⚽ Coupe de France : Simulcast 🇫🇷 (19:45)
 https://thedaddy.li/watch.php?id=117
 
 #EXTINF:-1 tvg-id="coupedefrancebayonnevsangerssco" x-event-date="2026-12-18" tvg-name="All Soccer Events ⚽ | ⚽ Coupe de France : Bayonne 🇫🇷 vs Angers SCO 🇫🇷 (19:45)" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/Bayonne_vs_Angers_SCO.png" group-title="Eventi Live DLHD",All Soccer Events ⚽ | ⚽ Coupe de France : Bayonne 🇫🇷 vs Angers SCO 🇫🇷 (19:45)
 https://thedaddy.li/watch.php?id=496
 
+#EXTINF:-1 tvg-id="coupedefrancebayonnevsangerssco" x-event-date="2026-12-18" tvg-name="All Soccer Events ⚽ | ⚽ Coupe de France : Bayonne 🇫🇷 vs Angers SCO 🇫🇷 (19:45)" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/Bayonne_vs_Angers_SCO.png" group-title="Eventi Live DLHD",All Soccer Events ⚽ | ⚽ Coupe de France : Bayonne 🇫🇷 vs Angers SCO 🇫🇷 (19:45)
+https://thedaddy.li/watch.php?id=1259
+
 #EXTINF:-1 tvg-id="coupedefranceclermontvsredstar" x-event-date="2026-12-18" tvg-name="All Soccer Events ⚽ | ⚽ Coupe de France : Clermont 🇫🇷 vs Red Star 🇫🇷 (19:45)" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/Clermont_vs_Red_Star.png" group-title="Eventi Live DLHD",All Soccer Events ⚽ | ⚽ Coupe de France : Clermont 🇫🇷 vs Red Star 🇫🇷 (19:45)
 https://thedaddy.li/watch.php?id=498
+
+#EXTINF:-1 tvg-id="coupedefranceclermontvsredstar" x-event-date="2026-12-18" tvg-name="All Soccer Events ⚽ | ⚽ Coupe de France : Clermont 🇫🇷 vs Red Star 🇫🇷 (19:45)" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/Clermont_vs_Red_Star.png" group-title="Eventi Live DLHD",All Soccer Events ⚽ | ⚽ Coupe de France : Clermont 🇫🇷 vs Red Star 🇫🇷 (19:45)
+https://thedaddy.li/watch.php?id=1258
 
 #EXTINF:-1 tvg-id="coupedefranceoberlauterbachvsstrasbourg" x-event-date="2026-12-18" tvg-name="All Soccer Events ⚽ | ⚽ Coupe de France : Oberlauterbach 🇫🇷 vs Strasbourg 🇫🇷 (19:45)" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/Oberlauterbach_vs_Strasbourg.png" group-title="Eventi Live DLHD",All Soccer Events ⚽ | ⚽ Coupe de France : Oberlauterbach 🇫🇷 vs Strasbourg 🇫🇷 (19:45)
 https://thedaddy.li/watch.php?id=494
 
 #EXTINF:-1 tvg-id="coupedefranceoberlauterbachvsstrasbourg" x-event-date="2026-12-18" tvg-name="All Soccer Events ⚽ | ⚽ Coupe de France : Oberlauterbach 🇫🇷 vs Strasbourg 🇫🇷 (19:45)" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/Oberlauterbach_vs_Strasbourg.png" group-title="Eventi Live DLHD",All Soccer Events ⚽ | ⚽ Coupe de France : Oberlauterbach 🇫🇷 vs Strasbourg 🇫🇷 (19:45)
+https://thedaddy.li/watch.php?id=1257
+
+#EXTINF:-1 tvg-id="coupedefranceoberlauterbachvsstrasbourg" x-event-date="2026-12-18" tvg-name="All Soccer Events ⚽ | ⚽ Coupe de France : Oberlauterbach 🇫🇷 vs Strasbourg 🇫🇷 (19:45)" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/Oberlauterbach_vs_Strasbourg.png" group-title="Eventi Live DLHD",All Soccer Events ⚽ | ⚽ Coupe de France : Oberlauterbach 🇫🇷 vs Strasbourg 🇫🇷 (19:45)
 https://thedaddy.li/watch.php?id=571
+
+#EXTINF:-1 tvg-id="coupedefranceoberlauterbachvsstrasbourg" x-event-date="2026-12-18" tvg-name="All Soccer Events ⚽ | ⚽ Coupe de France : Oberlauterbach 🇫🇷 vs Strasbourg 🇫🇷 (19:45)" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/Oberlauterbach_vs_Strasbourg.png" group-title="Eventi Live DLHD",All Soccer Events ⚽ | ⚽ Coupe de France : Oberlauterbach 🇫🇷 vs Strasbourg 🇫🇷 (19:45)
+https://thedaddy.li/watch.php?id=3094
 
 #EXTINF:-1 tvg-id="coupedefrancestadebordelaisvslorient" x-event-date="2026-12-18" tvg-name="All Soccer Events ⚽ | ⚽ Coupe de France : Stade Bordelais 🇫🇷 vs Lorient 🇫🇷 (19:45)" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/Stade_Bordelais_vs_Lorient.png" group-title="Eventi Live DLHD",All Soccer Events ⚽ | ⚽ Coupe de France : Stade Bordelais 🇫🇷 vs Lorient 🇫🇷 (19:45)
 https://thedaddy.li/watch.php?id=497
+
+#EXTINF:-1 tvg-id="coupedefrancestadebordelaisvslorient" x-event-date="2026-12-18" tvg-name="All Soccer Events ⚽ | ⚽ Coupe de France : Stade Bordelais 🇫🇷 vs Lorient 🇫🇷 (19:45)" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/Stade_Bordelais_vs_Lorient.png" group-title="Eventi Live DLHD",All Soccer Events ⚽ | ⚽ Coupe de France : Stade Bordelais 🇫🇷 vs Lorient 🇫🇷 (19:45)
+https://thedaddy.li/watch.php?id=1256
 
 #EXTINF:-1 tvg-id="coupedefrancestadebordelaisvslorient" x-event-date="2026-12-18" tvg-name="All Soccer Events ⚽ | ⚽ Coupe de France : Stade Bordelais 🇫🇷 vs Lorient 🇫🇷 (19:45)" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/Stade_Bordelais_vs_Lorient.png" group-title="Eventi Live DLHD",All Soccer Events ⚽ | ⚽ Coupe de France : Stade Bordelais 🇫🇷 vs Lorient 🇫🇷 (19:45)
 https://thedaddy.li/watch.php?id=14
@@ -578,11 +791,23 @@ https://thedaddy.li/watch.php?id=92
 #EXTINF:-1 tvg-id="coupedefranceversaillesvsnantes" x-event-date="2026-12-18" tvg-name="All Soccer Events ⚽ | ⚽ Coupe de France : Versailles 🇫🇷 vs Nantes 🇫🇷 (19:45)" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/Versailles_vs_Nantes.png" group-title="Eventi Live DLHD",All Soccer Events ⚽ | ⚽ Coupe de France : Versailles 🇫🇷 vs Nantes 🇫🇷 (19:45)
 https://thedaddy.li/watch.php?id=495
 
+#EXTINF:-1 tvg-id="coupedefranceversaillesvsnantes" x-event-date="2026-12-18" tvg-name="All Soccer Events ⚽ | ⚽ Coupe de France : Versailles 🇫🇷 vs Nantes 🇫🇷 (19:45)" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/Versailles_vs_Nantes.png" group-title="Eventi Live DLHD",All Soccer Events ⚽ | ⚽ Coupe de France : Versailles 🇫🇷 vs Nantes 🇫🇷 (19:45)
+https://thedaddy.li/watch.php?id=1255
+
 #EXTINF:-1 tvg-id="belgiumproleagueantwerpvsohleuven" x-event-date="2026-12-18" tvg-name="All Soccer Events ⚽ | ⚽ Belgium - Pro League : Antwerp 🇧🇪 vs OH Leuven 🇧🇪 (19:45)" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/Antwerp_vs_OH_Leuven.png" group-title="Eventi Live DLHD",All Soccer Events ⚽ | ⚽ Belgium - Pro League : Antwerp 🇧🇪 vs OH Leuven 🇧🇪 (19:45)
 https://thedaddy.li/watch.php?id=105
 
+#EXTINF:-1 tvg-id="belgiumproleagueantwerpvsohleuven" x-event-date="2026-12-18" tvg-name="All Soccer Events ⚽ | ⚽ Belgium - Pro League : Antwerp 🇧🇪 vs OH Leuven 🇧🇪 (19:45)" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/Antwerp_vs_OH_Leuven.png" group-title="Eventi Live DLHD",All Soccer Events ⚽ | ⚽ Belgium - Pro League : Antwerp 🇧🇪 vs OH Leuven 🇧🇪 (19:45)
+https://thedaddy.li/watch.php?id=1212
+
+#EXTINF:-1 tvg-id="belgiumproleagueantwerpvsohleuven" x-event-date="2026-12-18" tvg-name="All Soccer Events ⚽ | ⚽ Belgium - Pro League : Antwerp 🇧🇪 vs OH Leuven 🇧🇪 (19:45)" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/Antwerp_vs_OH_Leuven.png" group-title="Eventi Live DLHD",All Soccer Events ⚽ | ⚽ Belgium - Pro League : Antwerp 🇧🇪 vs OH Leuven 🇧🇪 (19:45)
+https://thedaddy.li/watch.php?id=3049
+
 #EXTINF:-1 tvg-id="englandchampionshipwestbromwichalbionvssheffieldunited" x-event-date="2026-12-18" tvg-name="All Soccer Events ⚽ | ⚽ England - Championship : West Bromwich Albion 🏴󠁧󠁢󠁥󠁮󠁧󠁿 vs Sheffield United 🏴󠁧󠁢󠁥󠁮󠁧󠁿 (20:00)" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/West_Bromwich_Albion_vs_Sheffield_United.png" group-title="Eventi Live DLHD",All Soccer Events ⚽ | ⚽ England - Championship : West Bromwich Albion 🏴󠁧󠁢󠁥󠁮󠁧󠁿 vs Sheffield United 🏴󠁧󠁢󠁥󠁮󠁧󠁿 (20:00)
 https://thedaddy.li/watch.php?id=35
+
+#EXTINF:-1 tvg-id="englandchampionshipwestbromwichalbionvssheffieldunited" x-event-date="2026-12-18" tvg-name="All Soccer Events ⚽ | ⚽ England - Championship : West Bromwich Albion 🏴󠁧󠁢󠁥󠁮󠁧󠁿 vs Sheffield United 🏴󠁧󠁢󠁥󠁮󠁧󠁿 (20:00)" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/West_Bromwich_Albion_vs_Sheffield_United.png" group-title="Eventi Live DLHD",All Soccer Events ⚽ | ⚽ England - Championship : West Bromwich Albion 🏴󠁧󠁢󠁥󠁮󠁧󠁿 vs Sheffield United 🏴󠁧󠁢󠁥󠁮󠁧󠁿 (20:00)
+https://thedaddy.li/watch.php?id=1260
 
 #EXTINF:-1 tvg-id="englandchampionshipwestbromwichalbionvssheffieldunited" x-event-date="2026-12-18" tvg-name="All Soccer Events ⚽ | ⚽ England - Championship : West Bromwich Albion 🏴󠁧󠁢󠁥󠁮󠁧󠁿 vs Sheffield United 🏴󠁧󠁢󠁥󠁮󠁧󠁿 (20:00)" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/West_Bromwich_Albion_vs_Sheffield_United.png" group-title="Eventi Live DLHD",All Soccer Events ⚽ | ⚽ England - Championship : West Bromwich Albion 🏴󠁧󠁢󠁥󠁮󠁧󠁿 vs Sheffield United 🏴󠁧󠁢󠁥󠁮󠁧󠁿 (20:00)
 https://thedaddy.li/watch.php?id=38
@@ -632,11 +857,29 @@ https://thedaddy.li/watch.php?id=61
 #EXTINF:-1 tvg-id="englandchampionshipwestbromwichalbionvssheffieldunited" x-event-date="2026-12-18" tvg-name="All Soccer Events ⚽ | ⚽ England - Championship : West Bromwich Albion 🏴󠁧󠁢󠁥󠁮󠁧󠁿 vs Sheffield United 🏴󠁧󠁢󠁥󠁮󠁧󠁿 (20:00)" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/West_Bromwich_Albion_vs_Sheffield_United.png" group-title="Eventi Live DLHD",All Soccer Events ⚽ | ⚽ England - Championship : West Bromwich Albion 🏴󠁧󠁢󠁥󠁮󠁧󠁿 vs Sheffield United 🏴󠁧󠁢󠁥󠁮󠁧󠁿 (20:00)
 https://thedaddy.li/watch.php?id=141
 
+#EXTINF:-1 tvg-id="englandchampionshipwestbromwichalbionvssheffieldunited" x-event-date="2026-12-18" tvg-name="All Soccer Events ⚽ | ⚽ England - Championship : West Bromwich Albion 🏴󠁧󠁢󠁥󠁮󠁧󠁿 vs Sheffield United 🏴󠁧󠁢󠁥󠁮󠁧󠁿 (20:00)" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/West_Bromwich_Albion_vs_Sheffield_United.png" group-title="Eventi Live DLHD",All Soccer Events ⚽ | ⚽ England - Championship : West Bromwich Albion 🏴󠁧󠁢󠁥󠁮󠁧󠁿 vs Sheffield United 🏴󠁧󠁢󠁥󠁮󠁧󠁿 (20:00)
+https://thedaddy.li/watch.php?id=3004
+
+#EXTINF:-1 tvg-id="englandchampionshipwestbromwichalbionvssheffieldunited" x-event-date="2026-12-18" tvg-name="All Soccer Events ⚽ | ⚽ England - Championship : West Bromwich Albion 🏴󠁧󠁢󠁥󠁮󠁧󠁿 vs Sheffield United 🏴󠁧󠁢󠁥󠁮󠁧󠁿 (20:00)" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/West_Bromwich_Albion_vs_Sheffield_United.png" group-title="Eventi Live DLHD",All Soccer Events ⚽ | ⚽ England - Championship : West Bromwich Albion 🏴󠁧󠁢󠁥󠁮󠁧󠁿 vs Sheffield United 🏴󠁧󠁢󠁥󠁮󠁧󠁿 (20:00)
+https://thedaddy.li/watch.php?id=4001
+
+#EXTINF:-1 tvg-id="englandchampionshipwestbromwichalbionvssheffieldunited" x-event-date="2026-12-18" tvg-name="All Soccer Events ⚽ | ⚽ England - Championship : West Bromwich Albion 🏴󠁧󠁢󠁥󠁮󠁧󠁿 vs Sheffield United 🏴󠁧󠁢󠁥󠁮󠁧󠁿 (20:00)" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/West_Bromwich_Albion_vs_Sheffield_United.png" group-title="Eventi Live DLHD",All Soccer Events ⚽ | ⚽ England - Championship : West Bromwich Albion 🏴󠁧󠁢󠁥󠁮󠁧󠁿 vs Sheffield United 🏴󠁧󠁢󠁥󠁮󠁧󠁿 (20:00)
+https://thedaddy.li/watch.php?id=2003
+
 #EXTINF:-1 tvg-id="coupedefrancepontarliervssaintétienne" x-event-date="2026-12-18" tvg-name="All Soccer Events ⚽ | ⚽ Coupe de France : Pontarlier 🇫🇷 vs Saint-Étienne 🇫🇷 (20:00)" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/Pontarlier_vs_Saint_Etienne.png" group-title="Eventi Live DLHD",All Soccer Events ⚽ | ⚽ Coupe de France : Pontarlier 🇫🇷 vs Saint-Étienne 🇫🇷 (20:00)
 https://thedaddy.li/watch.php?id=116
 
+#EXTINF:-1 tvg-id="coupedefrancepontarliervssaintétienne" x-event-date="2026-12-18" tvg-name="All Soccer Events ⚽ | ⚽ Coupe de France : Pontarlier 🇫🇷 vs Saint-Étienne 🇫🇷 (20:00)" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/Pontarlier_vs_Saint_Etienne.png" group-title="Eventi Live DLHD",All Soccer Events ⚽ | ⚽ Coupe de France : Pontarlier 🇫🇷 vs Saint-Étienne 🇫🇷 (20:00)
+https://thedaddy.li/watch.php?id=1261
+
+#EXTINF:-1 tvg-id="coupedefrancepontarliervssaintétienne" x-event-date="2026-12-18" tvg-name="All Soccer Events ⚽ | ⚽ Coupe de France : Pontarlier 🇫🇷 vs Saint-Étienne 🇫🇷 (20:00)" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/Pontarlier_vs_Saint_Etienne.png" group-title="Eventi Live DLHD",All Soccer Events ⚽ | ⚽ Coupe de France : Pontarlier 🇫🇷 vs Saint-Étienne 🇫🇷 (20:00)
+https://thedaddy.li/watch.php?id=3051
+
 #EXTINF:-1 tvg-id="francepremièreligueolympiquemarseillewvsmontpellierw" x-event-date="2026-12-18" tvg-name="All Soccer Events ⚽ | ⚽ France - Première Ligue : Olympique Marseille W 🇫🇷 vs Montpellier W 🇫🇷 (20:00)" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/Olympique_Marseille_W_vs_Montpellier_W.png" group-title="Eventi Live DLHD",All Soccer Events ⚽ | ⚽ France - Première Ligue : Olympique Marseille W 🇫🇷 vs Montpellier W 🇫🇷 (20:00)
 https://thedaddy.li/watch.php?id=463
+
+#EXTINF:-1 tvg-id="francepremièreligueolympiquemarseillewvsmontpellierw" x-event-date="2026-12-18" tvg-name="All Soccer Events ⚽ | ⚽ France - Première Ligue : Olympique Marseille W 🇫🇷 vs Montpellier W 🇫🇷 (20:00)" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/Olympique_Marseille_W_vs_Montpellier_W.png" group-title="Eventi Live DLHD",All Soccer Events ⚽ | ⚽ France - Première Ligue : Olympique Marseille W 🇫🇷 vs Montpellier W 🇫🇷 (20:00)
+https://thedaddy.li/watch.php?id=1264
 
 #EXTINF:-1 tvg-id="majorarenasoccerleaguemilwaukeewavevsstlouisambush" x-event-date="2026-12-19" tvg-name="All Soccer Events ⚽ | ⚽ Major Arena Soccer League : Milwaukee Wave 🇺🇸 vs St. Louis Ambush 🇺🇸 (00:35)" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/Milwaukee_Wave_vs_St_Louis_Ambush.png" group-title="Eventi Live DLHD",All Soccer Events ⚽ | ⚽ Major Arena Soccer League : Milwaukee Wave 🇺🇸 vs St. Louis Ambush 🇺🇸 (00:35)
 https://thedaddy.li/watch.php?id=910
@@ -730,6 +973,12 @@ https://thedaddy.li/watch.php?id=993
 
 #EXTINF:-1 tvg-id="worldsurfleaguechampionshiptourpipelinestagehawaiiusa" x-event-date="2026-12-18" tvg-name="Surfing 🏄 | 🏄 World Surf League Championship Tour - Pipeline Stage - Hawaii, USA 🇺🇸 (12:00)" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/evento_World_Surf_League_Championship_Tour_Pipeline_Stage_Hawaii_USA.png" group-title="Eventi Live DLHD",Surfing 🏄 | 🏄 World Surf League Championship Tour - Pipeline Stage - Hawaii, USA 🇺🇸 (12:00)
 https://thedaddy.li/watch.php?id=80
+
+#EXTINF:-1 tvg-id="sessportseventsjuergenuldedajvsblakecaparello" x-event-date="2026-12-18" tvg-name="Boxing 🥊 | 🥊 SES Sports Events – Juergen Uldedaj 🇦🇱 vs Blake Caparello 🇦🇺 (17:30)" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/SES_Sports_Events_Juergen_Uldedaj_vs_Blake_Caparello.png" group-title="Eventi Live DLHD",Boxing 🥊 | 🥊 SES Sports Events – Juergen Uldedaj 🇦🇱 vs Blake Caparello 🇦🇺 (17:30)
+https://thedaddy.li/watch.php?id=172
+
+#EXTINF:-1 tvg-id="sessportseventsjuergenuldedajvsblakecaparello" x-event-date="2026-12-18" tvg-name="Boxing 🥊 | 🥊 SES Sports Events – Juergen Uldedaj 🇦🇱 vs Blake Caparello 🇦🇺 (17:30)" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/SES_Sports_Events_Juergen_Uldedaj_vs_Blake_Caparello.png" group-title="Eventi Live DLHD",Boxing 🥊 | 🥊 SES Sports Events – Juergen Uldedaj 🇦🇱 vs Blake Caparello 🇦🇺 (17:30)
+https://thedaddy.li/watch.php?id=173
 
 #EXTINF:-1 tvg-id="misfitsboxingnewbloodchasedemoorvsandreiarlovski" x-event-date="2026-12-18" tvg-name="Boxing 🥊 | 🥊 Misfits Boxing - New Blood : Chase DeMoor vs Andrei Arlovski (22:00)" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/Chase_DeMoor_vs_Andrei_Arlovski.png" group-title="Eventi Live DLHD",Boxing 🥊 | 🥊 Misfits Boxing - New Blood : Chase DeMoor vs Andrei Arlovski (22:00)
 https://thedaddy.li/watch.php?id=55
@@ -1035,6 +1284,9 @@ https://thedaddy.li/watch.php?id=44
 https://thedaddy.li/watch.php?id=113
 
 #EXTINF:-1 tvg-id="ncaafcincinnativsalabama" x-event-date="2026-12-18" tvg-name="Am. Football (NCAAF) 🏈 | 🏈 NCAAF : Cincinnati 🇺🇸 vs Alabama 🇺🇸 (19:30)" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/Cincinnati_vs_Alabama.png" group-title="Eventi Live DLHD",Am. Football (NCAAF) 🏈 | 🏈 NCAAF : Cincinnati 🇺🇸 vs Alabama 🇺🇸 (19:30)
+https://thedaddy.li/watch.php?id=1206
+
+#EXTINF:-1 tvg-id="ncaafcincinnativsalabama" x-event-date="2026-12-18" tvg-name="Am. Football (NCAAF) 🏈 | 🏈 NCAAF : Cincinnati 🇺🇸 vs Alabama 🇺🇸 (19:30)" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/Cincinnati_vs_Alabama.png" group-title="Eventi Live DLHD",Am. Football (NCAAF) 🏈 | 🏈 NCAAF : Cincinnati 🇺🇸 vs Alabama 🇺🇸 (19:30)
 https://thedaddy.li/watch.php?id=375
 
 #EXTINF:-1 tvg-id="ncaafindianavsbrighamyoung" x-event-date="2026-12-19" tvg-name="Am. Football (NCAAF) 🏈 | 🏈 NCAAF : Indiana 🇺🇸 vs Brigham Young 🇺🇸 (01:00)" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/Indiana_vs_Brigham_Young.png" group-title="Eventi Live DLHD",Am. Football (NCAAF) 🏈 | 🏈 NCAAF : Indiana 🇺🇸 vs Brigham Young 🇺🇸 (01:00)
@@ -1110,6 +1362,9 @@ https://thedaddy.li/watch.php?id=620
 https://thedaddy.li/watch.php?id=16
 
 #EXTINF:-1 tvg-id="euroleagueanadoluefesvsolimpiamilano" x-event-date="2026-12-18" tvg-name="Euroleague Basketball 🏀 | 🏀 Euroleague : Anadolu Efes 🇹🇷 vs Olimpia Milano 🇮🇹 (17:30)" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/Anadolu_Efes_vs_Olimpia_Milano.png" group-title="Eventi Live DLHD",Euroleague Basketball 🏀 | 🏀 Euroleague : Anadolu Efes 🇹🇷 vs Olimpia Milano 🇮🇹 (17:30)
+https://thedaddy.li/watch.php?id=1219
+
+#EXTINF:-1 tvg-id="euroleagueanadoluefesvsolimpiamilano" x-event-date="2026-12-18" tvg-name="Euroleague Basketball 🏀 | 🏀 Euroleague : Anadolu Efes 🇹🇷 vs Olimpia Milano 🇮🇹 (17:30)" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/Anadolu_Efes_vs_Olimpia_Milano.png" group-title="Eventi Live DLHD",Euroleague Basketball 🏀 | 🏀 Euroleague : Anadolu Efes 🇹🇷 vs Olimpia Milano 🇮🇹 (17:30)
 https://thedaddy.li/watch.php?id=30
 
 #EXTINF:-1 tvg-id="euroleagueanadoluefesvsolimpiamilano" x-event-date="2026-12-18" tvg-name="Euroleague Basketball 🏀 | 🏀 Euroleague : Anadolu Efes 🇹🇷 vs Olimpia Milano 🇮🇹 (17:30)" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/Anadolu_Efes_vs_Olimpia_Milano.png" group-title="Eventi Live DLHD",Euroleague Basketball 🏀 | 🏀 Euroleague : Anadolu Efes 🇹🇷 vs Olimpia Milano 🇮🇹 (17:30)
@@ -1130,8 +1385,14 @@ https://thedaddy.li/watch.php?id=144
 #EXTINF:-1 tvg-id="euroleagueanadoluefesvsolimpiamilano" x-event-date="2026-12-18" tvg-name="Euroleague Basketball 🏀 | 🏀 Euroleague : Anadolu Efes 🇹🇷 vs Olimpia Milano 🇮🇹 (17:30)" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/Anadolu_Efes_vs_Olimpia_Milano.png" group-title="Eventi Live DLHD",Euroleague Basketball 🏀 | 🏀 Euroleague : Anadolu Efes 🇹🇷 vs Olimpia Milano 🇮🇹 (17:30)
 https://thedaddy.li/watch.php?id=146
 
+#EXTINF:-1 tvg-id="euroleagueanadoluefesvsolimpiamilano" x-event-date="2026-12-18" tvg-name="Euroleague Basketball 🏀 | 🏀 Euroleague : Anadolu Efes 🇹🇷 vs Olimpia Milano 🇮🇹 (17:30)" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/Anadolu_Efes_vs_Olimpia_Milano.png" group-title="Eventi Live DLHD",Euroleague Basketball 🏀 | 🏀 Euroleague : Anadolu Efes 🇹🇷 vs Olimpia Milano 🇮🇹 (17:30)
+https://thedaddy.li/watch.php?id=3012
+
 #EXTINF:-1 tvg-id="euroleagueolympiakosvspartizan" x-event-date="2026-12-18" tvg-name="Euroleague Basketball 🏀 | 🏀 Euroleague : Olympiakos 🇬🇷 vs Partizan 🇷🇸 (18:30)" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/Olympiakos_vs_Partizan.png" group-title="Eventi Live DLHD",Euroleague Basketball 🏀 | 🏀 Euroleague : Olympiakos 🇬🇷 vs Partizan 🇷🇸 (18:30)
 https://thedaddy.li/watch.php?id=17
+
+#EXTINF:-1 tvg-id="euroleagueolympiakosvspartizan" x-event-date="2026-12-18" tvg-name="Euroleague Basketball 🏀 | 🏀 Euroleague : Olympiakos 🇬🇷 vs Partizan 🇷🇸 (18:30)" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/Olympiakos_vs_Partizan.png" group-title="Eventi Live DLHD",Euroleague Basketball 🏀 | 🏀 Euroleague : Olympiakos 🇬🇷 vs Partizan 🇷🇸 (18:30)
+https://thedaddy.li/watch.php?id=1231
 
 #EXTINF:-1 tvg-id="euroleagueolympiakosvspartizan" x-event-date="2026-12-18" tvg-name="Euroleague Basketball 🏀 | 🏀 Euroleague : Olympiakos 🇬🇷 vs Partizan 🇷🇸 (18:30)" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/Olympiakos_vs_Partizan.png" group-title="Eventi Live DLHD",Euroleague Basketball 🏀 | 🏀 Euroleague : Olympiakos 🇬🇷 vs Partizan 🇷🇸 (18:30)
 https://thedaddy.li/watch.php?id=106
@@ -1151,8 +1412,14 @@ https://thedaddy.li/watch.php?id=153
 #EXTINF:-1 tvg-id="euroleagueolympiakosvspartizan" x-event-date="2026-12-18" tvg-name="Euroleague Basketball 🏀 | 🏀 Euroleague : Olympiakos 🇬🇷 vs Partizan 🇷🇸 (18:30)" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/Olympiakos_vs_Partizan.png" group-title="Eventi Live DLHD",Euroleague Basketball 🏀 | 🏀 Euroleague : Olympiakos 🇬🇷 vs Partizan 🇷🇸 (18:30)
 https://thedaddy.li/watch.php?id=145
 
+#EXTINF:-1 tvg-id="euroleagueolympiakosvspartizan" x-event-date="2026-12-18" tvg-name="Euroleague Basketball 🏀 | 🏀 Euroleague : Olympiakos 🇬🇷 vs Partizan 🇷🇸 (18:30)" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/Olympiakos_vs_Partizan.png" group-title="Eventi Live DLHD",Euroleague Basketball 🏀 | 🏀 Euroleague : Olympiakos 🇬🇷 vs Partizan 🇷🇸 (18:30)
+https://thedaddy.li/watch.php?id=3015
+
 #EXTINF:-1 tvg-id="euroleaguebayernvspanathinaikos" x-event-date="2026-12-18" tvg-name="Euroleague Basketball 🏀 | 🏀 Euroleague : Bayern 🇩🇪 vs Panathinaikos 🇬🇷 (19:00)" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/Bayern_vs_Panathinaikos.png" group-title="Eventi Live DLHD",Euroleague Basketball 🏀 | 🏀 Euroleague : Bayern 🇩🇪 vs Panathinaikos 🇬🇷 (19:00)
 https://thedaddy.li/watch.php?id=18
+
+#EXTINF:-1 tvg-id="euroleaguebayernvspanathinaikos" x-event-date="2026-12-18" tvg-name="Euroleague Basketball 🏀 | 🏀 Euroleague : Bayern 🇩🇪 vs Panathinaikos 🇬🇷 (19:00)" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/Bayern_vs_Panathinaikos.png" group-title="Eventi Live DLHD",Euroleague Basketball 🏀 | 🏀 Euroleague : Bayern 🇩🇪 vs Panathinaikos 🇬🇷 (19:00)
+https://thedaddy.li/watch.php?id=1241
 
 #EXTINF:-1 tvg-id="euroleaguebayernvspanathinaikos" x-event-date="2026-12-18" tvg-name="Euroleague Basketball 🏀 | 🏀 Euroleague : Bayern 🇩🇪 vs Panathinaikos 🇬🇷 (19:00)" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/Bayern_vs_Panathinaikos.png" group-title="Eventi Live DLHD",Euroleague Basketball 🏀 | 🏀 Euroleague : Bayern 🇩🇪 vs Panathinaikos 🇬🇷 (19:00)
 https://thedaddy.li/watch.php?id=107
@@ -1169,11 +1436,17 @@ https://thedaddy.li/watch.php?id=155
 #EXTINF:-1 tvg-id="euroleaguebayernvspanathinaikos" x-event-date="2026-12-18" tvg-name="Euroleague Basketball 🏀 | 🏀 Euroleague : Bayern 🇩🇪 vs Panathinaikos 🇬🇷 (19:00)" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/Bayern_vs_Panathinaikos.png" group-title="Eventi Live DLHD",Euroleague Basketball 🏀 | 🏀 Euroleague : Bayern 🇩🇪 vs Panathinaikos 🇬🇷 (19:00)
 https://thedaddy.li/watch.php?id=147
 
+#EXTINF:-1 tvg-id="euroleaguebayernvspanathinaikos" x-event-date="2026-12-18" tvg-name="Euroleague Basketball 🏀 | 🏀 Euroleague : Bayern 🇩🇪 vs Panathinaikos 🇬🇷 (19:00)" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/Bayern_vs_Panathinaikos.png" group-title="Eventi Live DLHD",Euroleague Basketball 🏀 | 🏀 Euroleague : Bayern 🇩🇪 vs Panathinaikos 🇬🇷 (19:00)
+https://thedaddy.li/watch.php?id=3016
+
 #EXTINF:-1 tvg-id="euroleaguekonferenz" x-event-date="2026-12-18" tvg-name="Euroleague Basketball 🏀 | 🏀 Euroleague : Konferenz (19:00)" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/evento_Euroleague_Konferenz.png" group-title="Eventi Live DLHD",Euroleague Basketball 🏀 | 🏀 Euroleague : Konferenz (19:00)
 https://thedaddy.li/watch.php?id=19
 
 #EXTINF:-1 tvg-id="euroleaguecrvenazvezdavsbesiktas" x-event-date="2026-12-18" tvg-name="Euroleague Basketball 🏀 | 🏀 Euroleague : Crvena zvezda 🇷🇸 vs Besiktas 🇹🇷 (19:30)" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/Crvena_zvezda_vs_Besiktas.png" group-title="Eventi Live DLHD",Euroleague Basketball 🏀 | 🏀 Euroleague : Crvena zvezda 🇷🇸 vs Besiktas 🇹🇷 (19:30)
 https://thedaddy.li/watch.php?id=20
+
+#EXTINF:-1 tvg-id="euroleaguecrvenazvezdavsbesiktas" x-event-date="2026-12-18" tvg-name="Euroleague Basketball 🏀 | 🏀 Euroleague : Crvena zvezda 🇷🇸 vs Besiktas 🇹🇷 (19:30)" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/Crvena_zvezda_vs_Besiktas.png" group-title="Eventi Live DLHD",Euroleague Basketball 🏀 | 🏀 Euroleague : Crvena zvezda 🇷🇸 vs Besiktas 🇹🇷 (19:30)
+https://thedaddy.li/watch.php?id=1202
 
 #EXTINF:-1 tvg-id="euroleaguecrvenazvezdavsbesiktas" x-event-date="2026-12-18" tvg-name="Euroleague Basketball 🏀 | 🏀 Euroleague : Crvena zvezda 🇷🇸 vs Besiktas 🇹🇷 (19:30)" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/Crvena_zvezda_vs_Besiktas.png" group-title="Eventi Live DLHD",Euroleague Basketball 🏀 | 🏀 Euroleague : Crvena zvezda 🇷🇸 vs Besiktas 🇹🇷 (19:30)
 https://thedaddy.li/watch.php?id=30
@@ -1190,8 +1463,14 @@ https://thedaddy.li/watch.php?id=473
 #EXTINF:-1 tvg-id="euroleaguecrvenazvezdavsbesiktas" x-event-date="2026-12-18" tvg-name="Euroleague Basketball 🏀 | 🏀 Euroleague : Crvena zvezda 🇷🇸 vs Besiktas 🇹🇷 (19:30)" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/Crvena_zvezda_vs_Besiktas.png" group-title="Eventi Live DLHD",Euroleague Basketball 🏀 | 🏀 Euroleague : Crvena zvezda 🇷🇸 vs Besiktas 🇹🇷 (19:30)
 https://thedaddy.li/watch.php?id=101
 
+#EXTINF:-1 tvg-id="euroleaguecrvenazvezdavsbesiktas" x-event-date="2026-12-18" tvg-name="Euroleague Basketball 🏀 | 🏀 Euroleague : Crvena zvezda 🇷🇸 vs Besiktas 🇹🇷 (19:30)" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/Crvena_zvezda_vs_Besiktas.png" group-title="Eventi Live DLHD",Euroleague Basketball 🏀 | 🏀 Euroleague : Crvena zvezda 🇷🇸 vs Besiktas 🇹🇷 (19:30)
+https://thedaddy.li/watch.php?id=3018
+
 #EXTINF:-1 tvg-id="euroleaguebaskoniavsparis" x-event-date="2026-12-18" tvg-name="Euroleague Basketball 🏀 | 🏀 Euroleague : Baskonia 🇪🇸 vs Paris 🇫🇷 (19:30)" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/Baskonia_vs_Paris.png" group-title="Eventi Live DLHD",Euroleague Basketball 🏀 | 🏀 Euroleague : Baskonia 🇪🇸 vs Paris 🇫🇷 (19:30)
 https://thedaddy.li/watch.php?id=21
+
+#EXTINF:-1 tvg-id="euroleaguebaskoniavsparis" x-event-date="2026-12-18" tvg-name="Euroleague Basketball 🏀 | 🏀 Euroleague : Baskonia 🇪🇸 vs Paris 🇫🇷 (19:30)" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/Baskonia_vs_Paris.png" group-title="Eventi Live DLHD",Euroleague Basketball 🏀 | 🏀 Euroleague : Baskonia 🇪🇸 vs Paris 🇫🇷 (19:30)
+https://thedaddy.li/watch.php?id=1203
 
 #EXTINF:-1 tvg-id="euroleaguebaskoniavsparis" x-event-date="2026-12-18" tvg-name="Euroleague Basketball 🏀 | 🏀 Euroleague : Baskonia 🇪🇸 vs Paris 🇫🇷 (19:30)" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/Baskonia_vs_Paris.png" group-title="Eventi Live DLHD",Euroleague Basketball 🏀 | 🏀 Euroleague : Baskonia 🇪🇸 vs Paris 🇫🇷 (19:30)
 https://thedaddy.li/watch.php?id=108
@@ -1208,8 +1487,14 @@ https://thedaddy.li/watch.php?id=581
 #EXTINF:-1 tvg-id="euroleaguebaskoniavsparis" x-event-date="2026-12-18" tvg-name="Euroleague Basketball 🏀 | 🏀 Euroleague : Baskonia 🇪🇸 vs Paris 🇫🇷 (19:30)" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/Baskonia_vs_Paris.png" group-title="Eventi Live DLHD",Euroleague Basketball 🏀 | 🏀 Euroleague : Baskonia 🇪🇸 vs Paris 🇫🇷 (19:30)
 https://thedaddy.li/watch.php?id=103
 
+#EXTINF:-1 tvg-id="euroleaguebaskoniavsparis" x-event-date="2026-12-18" tvg-name="Euroleague Basketball 🏀 | 🏀 Euroleague : Baskonia 🇪🇸 vs Paris 🇫🇷 (19:30)" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/Baskonia_vs_Paris.png" group-title="Eventi Live DLHD",Euroleague Basketball 🏀 | 🏀 Euroleague : Baskonia 🇪🇸 vs Paris 🇫🇷 (19:30)
+https://thedaddy.li/watch.php?id=3017
+
 #EXTINF:-1 tvg-id="euroleaguebarcelonavsvirtusbologna" x-event-date="2026-12-18" tvg-name="Euroleague Basketball 🏀 | 🏀 Euroleague : Barcelona 🇪🇸 vs Virtus Bologna 🇮🇹 (19:45)" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/Barcelona_vs_Virtus_Bologna.png" group-title="Eventi Live DLHD",Euroleague Basketball 🏀 | 🏀 Euroleague : Barcelona 🇪🇸 vs Virtus Bologna 🇮🇹 (19:45)
 https://thedaddy.li/watch.php?id=22
+
+#EXTINF:-1 tvg-id="euroleaguebarcelonavsvirtusbologna" x-event-date="2026-12-18" tvg-name="Euroleague Basketball 🏀 | 🏀 Euroleague : Barcelona 🇪🇸 vs Virtus Bologna 🇮🇹 (19:45)" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/Barcelona_vs_Virtus_Bologna.png" group-title="Eventi Live DLHD",Euroleague Basketball 🏀 | 🏀 Euroleague : Barcelona 🇪🇸 vs Virtus Bologna 🇮🇹 (19:45)
+https://thedaddy.li/watch.php?id=1213
 
 #EXTINF:-1 tvg-id="euroleaguebarcelonavsvirtusbologna" x-event-date="2026-12-18" tvg-name="Euroleague Basketball 🏀 | 🏀 Euroleague : Barcelona 🇪🇸 vs Virtus Bologna 🇮🇹 (19:45)" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/Barcelona_vs_Virtus_Bologna.png" group-title="Eventi Live DLHD",Euroleague Basketball 🏀 | 🏀 Euroleague : Barcelona 🇪🇸 vs Virtus Bologna 🇮🇹 (19:45)
 https://thedaddy.li/watch.php?id=109
@@ -1240,6 +1525,9 @@ https://thedaddy.li/watch.php?id=472
 
 #EXTINF:-1 tvg-id="euroleaguebarcelonavsvirtusbologna" x-event-date="2026-12-18" tvg-name="Euroleague Basketball 🏀 | 🏀 Euroleague : Barcelona 🇪🇸 vs Virtus Bologna 🇮🇹 (19:45)" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/Barcelona_vs_Virtus_Bologna.png" group-title="Eventi Live DLHD",Euroleague Basketball 🏀 | 🏀 Euroleague : Barcelona 🇪🇸 vs Virtus Bologna 🇮🇹 (19:45)
 https://thedaddy.li/watch.php?id=146
+
+#EXTINF:-1 tvg-id="euroleaguebarcelonavsvirtusbologna" x-event-date="2026-12-18" tvg-name="Euroleague Basketball 🏀 | 🏀 Euroleague : Barcelona 🇪🇸 vs Virtus Bologna 🇮🇹 (19:45)" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/Barcelona_vs_Virtus_Bologna.png" group-title="Eventi Live DLHD",Euroleague Basketball 🏀 | 🏀 Euroleague : Barcelona 🇪🇸 vs Virtus Bologna 🇮🇹 (19:45)
+https://thedaddy.li/watch.php?id=3019
 
 #EXTINF:-1 tvg-id="nbaoklahomacitythundervscharlottehornets" x-event-date="2026-12-19" tvg-name="NBA Basketball 🏀 | 🏀 NBA : Oklahoma City Thunder 🇺🇸 vs Charlotte Hornets 🇺🇸 (00:00)" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/Oklahoma_City_Thunder_vs_Charlotte_Hornets.png" group-title="Eventi Live DLHD",NBA Basketball 🏀 | 🏀 NBA : Oklahoma City Thunder 🇺🇸 vs Charlotte Hornets 🇺🇸 (00:00)
 https://thedaddy.li/watch.php?id=1
@@ -1650,6 +1938,9 @@ https://thedaddy.li/watch.php?id=142
 https://thedaddy.li/watch.php?id=1033
 
 #EXTINF:-1 tvg-id="womenseuropeanchampionship2ndsemifinalnorwaywvsfrancew" x-event-date="2026-12-18" tvg-name="European Handball 🤾 | 🤾 Women's European Championship 2nd semi-final : Norway W 🇳🇴 vs France W 🇫🇷 (19:30)" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/Norway_W_vs_France_W.png" group-title="Eventi Live DLHD",European Handball 🤾 | 🤾 Women's European Championship 2nd semi-final : Norway W 🇳🇴 vs France W 🇫🇷 (19:30)
+https://thedaddy.li/watch.php?id=1205
+
+#EXTINF:-1 tvg-id="womenseuropeanchampionship2ndsemifinalnorwaywvsfrancew" x-event-date="2026-12-18" tvg-name="European Handball 🤾 | 🤾 Women's European Championship 2nd semi-final : Norway W 🇳🇴 vs France W 🇫🇷 (19:30)" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/Norway_W_vs_France_W.png" group-title="Eventi Live DLHD",European Handball 🤾 | 🤾 Women's European Championship 2nd semi-final : Norway W 🇳🇴 vs France W 🇫🇷 (19:30)
 https://thedaddy.li/watch.php?id=160
 
 #EXTINF:-1 tvg-id="womenseuropeanchampionship2ndsemifinalnorwaywvsfrancew" x-event-date="2026-12-18" tvg-name="European Handball 🤾 | 🤾 Women's European Championship 2nd semi-final : Norway W 🇳🇴 vs France W 🇫🇷 (19:30)" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/Norway_W_vs_France_W.png" group-title="Eventi Live DLHD",European Handball 🤾 | 🤾 Women's European Championship 2nd semi-final : Norway W 🇳🇴 vs France W 🇫🇷 (19:30)
@@ -1697,10 +1988,10 @@ https://thedaddy.li/watch.php?id=555
 #EXTINF:-1 tvg-id="americasdayattheraces" x-event-date="2026-12-18" tvg-name="Horse Racing 🏇 | 🏇 America's Day At the Races (17:00)" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/evento_America_s_Day_At_the_Races.png" group-title="Eventi Live DLHD",Horse Racing 🏇 | 🏇 America's Day At the Races (17:00)
 https://thedaddy.li/watch.php?id=758
 
-#EXTINF:-1 tvg-id="russiakhlmhl" x-event-date="2026-12-18" tvg-name="KHL/MHL Ice Hockey 🏒 | Russia KHL/MHL (14:22)" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/evento_Russia_KHL_MHL.png" group-title="Eventi Live DLHD",KHL/MHL Ice Hockey 🏒 | Russia KHL/MHL (14:22)
+#EXTINF:-1 tvg-id="russiakhlmhl" x-event-date="2026-12-18" tvg-name="KHL/MHL Ice Hockey 🏒 | Russia KHL/MHL (19:29)" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/evento_Russia_KHL_MHL.png" group-title="Eventi Live DLHD",KHL/MHL Ice Hockey 🏒 | Russia KHL/MHL (19:29)
 https://thedaddy.li/watch.php?id=938
 
-#EXTINF:-1 tvg-id="russiakhlmhl" x-event-date="2026-12-18" tvg-name="KHL/MHL Ice Hockey 🏒 | Russia KHL/MHL (14:22)" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/evento_Russia_KHL_MHL.png" group-title="Eventi Live DLHD",KHL/MHL Ice Hockey 🏒 | Russia KHL/MHL (14:22)
+#EXTINF:-1 tvg-id="russiakhlmhl" x-event-date="2026-12-18" tvg-name="KHL/MHL Ice Hockey 🏒 | Russia KHL/MHL (19:29)" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/evento_Russia_KHL_MHL.png" group-title="Eventi Live DLHD",KHL/MHL Ice Hockey 🏒 | Russia KHL/MHL (19:29)
 https://thedaddy.li/watch.php?id=939
 
 #EXTINF:-1 tvg-id="slovakiaextraligamshkzilinavsduklatrencin" x-event-date="2026-12-18" tvg-name="Ice Hockey 🏒 | 🏒 Slovakia, Extraliga : MSHK Zilina 🇸🇰 vs Dukla Trencin 🇸🇰 (16:30)" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/MSHK_Zilina_vs_Dukla_Trencin.png" group-title="Eventi Live DLHD",Ice Hockey 🏒 | 🏒 Slovakia, Extraliga : MSHK Zilina 🇸🇰 vs Dukla Trencin 🇸🇰 (16:30)
@@ -1748,17 +2039,53 @@ https://thedaddy.li/watch.php?id=14
 #EXTINF:-1 tvg-id="hockeyallsvenskanoskarshamnvsleksands" x-event-date="2026-12-18" tvg-name="Ice Hockey 🏒 | 🏒 HockeyAllsvenskan : Oskarshamn 🇸🇪 vs Leksands 🇸🇪 (17:00)" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/Oskarshamn_vs_Leksands.png" group-title="Eventi Live DLHD",Ice Hockey 🏒 | 🏒 HockeyAllsvenskan : Oskarshamn 🇸🇪 vs Leksands 🇸🇪 (17:00)
 https://thedaddy.li/watch.php?id=700
 
+#EXTINF:-1 tvg-id="hockeyallsvenskanoskarshamnvsleksands" x-event-date="2026-12-18" tvg-name="Ice Hockey 🏒 | 🏒 HockeyAllsvenskan : Oskarshamn 🇸🇪 vs Leksands 🇸🇪 (17:00)" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/Oskarshamn_vs_Leksands.png" group-title="Eventi Live DLHD",Ice Hockey 🏒 | 🏒 HockeyAllsvenskan : Oskarshamn 🇸🇪 vs Leksands 🇸🇪 (17:00)
+https://thedaddy.li/watch.php?id=1211
+
+#EXTINF:-1 tvg-id="hockeyallsvenskanoskarshamnvsleksands" x-event-date="2026-12-18" tvg-name="Ice Hockey 🏒 | 🏒 HockeyAllsvenskan : Oskarshamn 🇸🇪 vs Leksands 🇸🇪 (17:00)" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/Oskarshamn_vs_Leksands.png" group-title="Eventi Live DLHD",Ice Hockey 🏒 | 🏒 HockeyAllsvenskan : Oskarshamn 🇸🇪 vs Leksands 🇸🇪 (17:00)
+https://thedaddy.li/watch.php?id=3065
+
 #EXTINF:-1 tvg-id="hockeyallsvenskanaikvsvasteras" x-event-date="2026-12-18" tvg-name="Ice Hockey 🏒 | 🏒 HockeyAllsvenskan : AIK 🇸🇪 vs Vasteras 🇸🇪 (18:00)" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/AIK_vs_Vasteras.png" group-title="Eventi Live DLHD",Ice Hockey 🏒 | 🏒 HockeyAllsvenskan : AIK 🇸🇪 vs Vasteras 🇸🇪 (18:00)
 https://thedaddy.li/watch.php?id=703
+
+#EXTINF:-1 tvg-id="hockeyallsvenskanaikvsvasteras" x-event-date="2026-12-18" tvg-name="Ice Hockey 🏒 | 🏒 HockeyAllsvenskan : AIK 🇸🇪 vs Vasteras 🇸🇪 (18:00)" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/AIK_vs_Vasteras.png" group-title="Eventi Live DLHD",Ice Hockey 🏒 | 🏒 HockeyAllsvenskan : AIK 🇸🇪 vs Vasteras 🇸🇪 (18:00)
+https://thedaddy.li/watch.php?id=1230
+
+#EXTINF:-1 tvg-id="hockeyallsvenskanaikvsvasteras" x-event-date="2026-12-18" tvg-name="Ice Hockey 🏒 | 🏒 HockeyAllsvenskan : AIK 🇸🇪 vs Vasteras 🇸🇪 (18:00)" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/AIK_vs_Vasteras.png" group-title="Eventi Live DLHD",Ice Hockey 🏒 | 🏒 HockeyAllsvenskan : AIK 🇸🇪 vs Vasteras 🇸🇪 (18:00)
+https://thedaddy.li/watch.php?id=3061
 
 #EXTINF:-1 tvg-id="hockeyallsvenskanmodovsbikkarlskoga" x-event-date="2026-12-18" tvg-name="Ice Hockey 🏒 | 🏒 HockeyAllsvenskan : Modo 🇸🇪 vs BIK Karlskoga 🇸🇪 (18:00)" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/Modo_vs_BIK_Karlskoga.png" group-title="Eventi Live DLHD",Ice Hockey 🏒 | 🏒 HockeyAllsvenskan : Modo 🇸🇪 vs BIK Karlskoga 🇸🇪 (18:00)
 https://thedaddy.li/watch.php?id=704
 
+#EXTINF:-1 tvg-id="hockeyallsvenskanmodovsbikkarlskoga" x-event-date="2026-12-18" tvg-name="Ice Hockey 🏒 | 🏒 HockeyAllsvenskan : Modo 🇸🇪 vs BIK Karlskoga 🇸🇪 (18:00)" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/Modo_vs_BIK_Karlskoga.png" group-title="Eventi Live DLHD",Ice Hockey 🏒 | 🏒 HockeyAllsvenskan : Modo 🇸🇪 vs BIK Karlskoga 🇸🇪 (18:00)
+https://thedaddy.li/watch.php?id=1228
+
+#EXTINF:-1 tvg-id="hockeyallsvenskanmodovsbikkarlskoga" x-event-date="2026-12-18" tvg-name="Ice Hockey 🏒 | 🏒 HockeyAllsvenskan : Modo 🇸🇪 vs BIK Karlskoga 🇸🇪 (18:00)" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/Modo_vs_BIK_Karlskoga.png" group-title="Eventi Live DLHD",Ice Hockey 🏒 | 🏒 HockeyAllsvenskan : Modo 🇸🇪 vs BIK Karlskoga 🇸🇪 (18:00)
+https://thedaddy.li/watch.php?id=3062
+
 #EXTINF:-1 tvg-id="hockeyallsvenskanvimmerbyvsvisbyroma" x-event-date="2026-12-18" tvg-name="Ice Hockey 🏒 | 🏒 HockeyAllsvenskan : Vimmerby 🇸🇪 vs Visby/Roma 🇸🇪 (18:00)" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/Vimmerby_vs_Visby_Roma.png" group-title="Eventi Live DLHD",Ice Hockey 🏒 | 🏒 HockeyAllsvenskan : Vimmerby 🇸🇪 vs Visby/Roma 🇸🇪 (18:00)
 https://thedaddy.li/watch.php?id=706
 
+#EXTINF:-1 tvg-id="hockeyallsvenskanvimmerbyvsvisbyroma" x-event-date="2026-12-18" tvg-name="Ice Hockey 🏒 | 🏒 HockeyAllsvenskan : Vimmerby 🇸🇪 vs Visby/Roma 🇸🇪 (18:00)" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/Vimmerby_vs_Visby_Roma.png" group-title="Eventi Live DLHD",Ice Hockey 🏒 | 🏒 HockeyAllsvenskan : Vimmerby 🇸🇪 vs Visby/Roma 🇸🇪 (18:00)
+https://thedaddy.li/watch.php?id=1226
+
+#EXTINF:-1 tvg-id="hockeyallsvenskanvimmerbyvsvisbyroma" x-event-date="2026-12-18" tvg-name="Ice Hockey 🏒 | 🏒 HockeyAllsvenskan : Vimmerby 🇸🇪 vs Visby/Roma 🇸🇪 (18:00)" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/Vimmerby_vs_Visby_Roma.png" group-title="Eventi Live DLHD",Ice Hockey 🏒 | 🏒 HockeyAllsvenskan : Vimmerby 🇸🇪 vs Visby/Roma 🇸🇪 (18:00)
+https://thedaddy.li/watch.php?id=3064
+
+#EXTINF:-1 tvg-id="hockeyallsvenskanostersundsikvsnybrovikingsif" x-event-date="2026-12-18" tvg-name="Ice Hockey 🏒 | 🏒 HockeyAllsvenskan : Ostersunds IK vs Nybro Vikings IF (18:00)" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/Ostersunds_IK_vs_Nybro_Vikings_IF.png" group-title="Eventi Live DLHD",Ice Hockey 🏒 | 🏒 HockeyAllsvenskan : Ostersunds IK vs Nybro Vikings IF (18:00)
+https://thedaddy.li/watch.php?id=3066
+
+#EXTINF:-1 tvg-id="hockeyallsvenskanostersundsikvsnybrovikingsif" x-event-date="2026-12-18" tvg-name="Ice Hockey 🏒 | 🏒 HockeyAllsvenskan : Ostersunds IK vs Nybro Vikings IF (18:00)" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/Ostersunds_IK_vs_Nybro_Vikings_IF.png" group-title="Eventi Live DLHD",Ice Hockey 🏒 | 🏒 HockeyAllsvenskan : Ostersunds IK vs Nybro Vikings IF (18:00)
+https://thedaddy.li/watch.php?id=1227
+
 #EXTINF:-1 tvg-id="hockeyallsvenskanalmtunavskalmar" x-event-date="2026-12-18" tvg-name="Ice Hockey 🏒 | 🏒 HockeyAllsvenskan : Almtuna 🇸🇪 vs Kalmar 🇸🇪 (18:00)" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/Almtuna_vs_Kalmar.png" group-title="Eventi Live DLHD",Ice Hockey 🏒 | 🏒 HockeyAllsvenskan : Almtuna 🇸🇪 vs Kalmar 🇸🇪 (18:00)
 https://thedaddy.li/watch.php?id=705
+
+#EXTINF:-1 tvg-id="hockeyallsvenskanalmtunavskalmar" x-event-date="2026-12-18" tvg-name="Ice Hockey 🏒 | 🏒 HockeyAllsvenskan : Almtuna 🇸🇪 vs Kalmar 🇸🇪 (18:00)" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/Almtuna_vs_Kalmar.png" group-title="Eventi Live DLHD",Ice Hockey 🏒 | 🏒 HockeyAllsvenskan : Almtuna 🇸🇪 vs Kalmar 🇸🇪 (18:00)
+https://thedaddy.li/watch.php?id=1229
+
+#EXTINF:-1 tvg-id="hockeyallsvenskanalmtunavskalmar" x-event-date="2026-12-18" tvg-name="Ice Hockey 🏒 | 🏒 HockeyAllsvenskan : Almtuna 🇸🇪 vs Kalmar 🇸🇪 (18:00)" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/Almtuna_vs_Kalmar.png" group-title="Eventi Live DLHD",Ice Hockey 🏒 | 🏒 HockeyAllsvenskan : Almtuna 🇸🇪 vs Kalmar 🇸🇪 (18:00)
+https://thedaddy.li/watch.php?id=3063
 
 #EXTINF:-1 tvg-id="delkonferenz" x-event-date="2026-12-18" tvg-name="Ice Hockey 🏒 | 🏒 DEL : Konferenz 🇩🇪 (18:30)" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/evento_DEL_Konferenz.png" group-title="Eventi Live DLHD",Ice Hockey 🏒 | 🏒 DEL : Konferenz 🇩🇪 (18:30)
 https://thedaddy.li/watch.php?id=23
@@ -1766,26 +2093,47 @@ https://thedaddy.li/watch.php?id=23
 #EXTINF:-1 tvg-id="delaugsburgerpanthervskrefeldpinguine" x-event-date="2026-12-18" tvg-name="Ice Hockey 🏒 | 🏒 DEL : Augsburger Panther 🇩🇪 vs Krefeld Pinguine 🇩🇪 (18:30)" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/Augsburger_Panther_vs_Krefeld_Pinguine.png" group-title="Eventi Live DLHD",Ice Hockey 🏒 | 🏒 DEL : Augsburger Panther 🇩🇪 vs Krefeld Pinguine 🇩🇪 (18:30)
 https://thedaddy.li/watch.php?id=24
 
+#EXTINF:-1 tvg-id="delaugsburgerpanthervskrefeldpinguine" x-event-date="2026-12-18" tvg-name="Ice Hockey 🏒 | 🏒 DEL : Augsburger Panther 🇩🇪 vs Krefeld Pinguine 🇩🇪 (18:30)" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/Augsburger_Panther_vs_Krefeld_Pinguine.png" group-title="Eventi Live DLHD",Ice Hockey 🏒 | 🏒 DEL : Augsburger Panther 🇩🇪 vs Krefeld Pinguine 🇩🇪 (18:30)
+https://thedaddy.li/watch.php?id=3098
+
 #EXTINF:-1 tvg-id="delgrizzlywolfsburgvsschwenninger" x-event-date="2026-12-18" tvg-name="Ice Hockey 🏒 | 🏒 DEL : Grizzly Wolfsburg 🇩🇪 vs Schwenninger 🇩🇪 (18:30)" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/Grizzly_Wolfsburg_vs_Schwenninger.png" group-title="Eventi Live DLHD",Ice Hockey 🏒 | 🏒 DEL : Grizzly Wolfsburg 🇩🇪 vs Schwenninger 🇩🇪 (18:30)
 https://thedaddy.li/watch.php?id=25
+
+#EXTINF:-1 tvg-id="delgrizzlywolfsburgvsschwenninger" x-event-date="2026-12-18" tvg-name="Ice Hockey 🏒 | 🏒 DEL : Grizzly Wolfsburg 🇩🇪 vs Schwenninger 🇩🇪 (18:30)" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/Grizzly_Wolfsburg_vs_Schwenninger.png" group-title="Eventi Live DLHD",Ice Hockey 🏒 | 🏒 DEL : Grizzly Wolfsburg 🇩🇪 vs Schwenninger 🇩🇪 (18:30)
+https://thedaddy.li/watch.php?id=3096
 
 #EXTINF:-1 tvg-id="delstraubingtigersvsbremerhaven" x-event-date="2026-12-18" tvg-name="Ice Hockey 🏒 | 🏒 DEL : Straubing Tigers 🇩🇪 vs Bremerhaven 🇩🇪 (18:30)" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/Straubing_Tigers_vs_Bremerhaven.png" group-title="Eventi Live DLHD",Ice Hockey 🏒 | 🏒 DEL : Straubing Tigers 🇩🇪 vs Bremerhaven 🇩🇪 (18:30)
 https://thedaddy.li/watch.php?id=26
 
+#EXTINF:-1 tvg-id="delstraubingtigersvsbremerhaven" x-event-date="2026-12-18" tvg-name="Ice Hockey 🏒 | 🏒 DEL : Straubing Tigers 🇩🇪 vs Bremerhaven 🇩🇪 (18:30)" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/Straubing_Tigers_vs_Bremerhaven.png" group-title="Eventi Live DLHD",Ice Hockey 🏒 | 🏒 DEL : Straubing Tigers 🇩🇪 vs Bremerhaven 🇩🇪 (18:30)
+https://thedaddy.li/watch.php?id=3094
+
 #EXTINF:-1 tvg-id="deladlermannheimvsfrankfurtlowen" x-event-date="2026-12-18" tvg-name="Ice Hockey 🏒 | 🏒 DEL : Adler Mannheim 🇩🇪 vs Frankfurt Lowen 🇩🇪 (18:30)" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/Adler_Mannheim_vs_Frankfurt_Lowen.png" group-title="Eventi Live DLHD",Ice Hockey 🏒 | 🏒 DEL : Adler Mannheim 🇩🇪 vs Frankfurt Lowen 🇩🇪 (18:30)
 https://thedaddy.li/watch.php?id=27
+
+#EXTINF:-1 tvg-id="deladlermannheimvsfrankfurtlowen" x-event-date="2026-12-18" tvg-name="Ice Hockey 🏒 | 🏒 DEL : Adler Mannheim 🇩🇪 vs Frankfurt Lowen 🇩🇪 (18:30)" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/Adler_Mannheim_vs_Frankfurt_Lowen.png" group-title="Eventi Live DLHD",Ice Hockey 🏒 | 🏒 DEL : Adler Mannheim 🇩🇪 vs Frankfurt Lowen 🇩🇪 (18:30)
+https://thedaddy.li/watch.php?id=3099
 
 #EXTINF:-1 tvg-id="deleisbarenberlinvsnurnbergicetigers" x-event-date="2026-12-18" tvg-name="Ice Hockey 🏒 | 🏒 DEL : Eisbaren Berlin 🇩🇪 vs Nurnberg Ice Tigers 🇩🇪 (18:30)" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/Eisbaren_Berlin_vs_Nurnberg_Ice_Tigers.png" group-title="Eventi Live DLHD",Ice Hockey 🏒 | 🏒 DEL : Eisbaren Berlin 🇩🇪 vs Nurnberg Ice Tigers 🇩🇪 (18:30)
 https://thedaddy.li/watch.php?id=28
 
+#EXTINF:-1 tvg-id="deleisbarenberlinvsnurnbergicetigers" x-event-date="2026-12-18" tvg-name="Ice Hockey 🏒 | 🏒 DEL : Eisbaren Berlin 🇩🇪 vs Nurnberg Ice Tigers 🇩🇪 (18:30)" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/Eisbaren_Berlin_vs_Nurnberg_Ice_Tigers.png" group-title="Eventi Live DLHD",Ice Hockey 🏒 | 🏒 DEL : Eisbaren Berlin 🇩🇪 vs Nurnberg Ice Tigers 🇩🇪 (18:30)
+https://thedaddy.li/watch.php?id=3097
+
 #EXTINF:-1 tvg-id="deliserlohnroostersvsredbullmünchen" x-event-date="2026-12-18" tvg-name="Ice Hockey 🏒 | 🏒 DEL : Iserlohn Roosters 🇩🇪 vs Red Bull München 🇩🇪 (18:30)" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/Iserlohn_Roosters_vs_Red_Bull_Munchen.png" group-title="Eventi Live DLHD",Ice Hockey 🏒 | 🏒 DEL : Iserlohn Roosters 🇩🇪 vs Red Bull München 🇩🇪 (18:30)
 https://thedaddy.li/watch.php?id=29
+
+#EXTINF:-1 tvg-id="deliserlohnroostersvsredbullmünchen" x-event-date="2026-12-18" tvg-name="Ice Hockey 🏒 | 🏒 DEL : Iserlohn Roosters 🇩🇪 vs Red Bull München 🇩🇪 (18:30)" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/Iserlohn_Roosters_vs_Red_Bull_Munchen.png" group-title="Eventi Live DLHD",Ice Hockey 🏒 | 🏒 DEL : Iserlohn Roosters 🇩🇪 vs Red Bull München 🇩🇪 (18:30)
+https://thedaddy.li/watch.php?id=3095
 
 #EXTINF:-1 tvg-id="franceliguemagnusducsdangersvsbrûleursdeloupsgrenoble" x-event-date="2026-12-18" tvg-name="Ice Hockey 🏒 | 🏒 France Ligue Magnus : Ducs d'Angers 🇫🇷 vs Brûleurs de Loups Grenoble 🇫🇷 (19:30)" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/Ducs_d_Angers_vs_Bruleurs_de_Loups_Grenoble.png" group-title="Eventi Live DLHD",Ice Hockey 🏒 | 🏒 France Ligue Magnus : Ducs d'Angers 🇫🇷 vs Brûleurs de Loups Grenoble 🇫🇷 (19:30)
 https://thedaddy.li/watch.php?id=965
 
 #EXTINF:-1 tvg-id="hockeyallsvenskanmoravssodertalje" x-event-date="2026-12-18" tvg-name="Ice Hockey 🏒 | 🏒 HockeyAllsvenskan : Mora 🇸🇪 vs Sodertalje 🇸🇪 (19:30)" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/Mora_vs_Sodertalje.png" group-title="Eventi Live DLHD",Ice Hockey 🏒 | 🏒 HockeyAllsvenskan : Mora 🇸🇪 vs Sodertalje 🇸🇪 (19:30)
 https://thedaddy.li/watch.php?id=700
+
+#EXTINF:-1 tvg-id="hockeyallsvenskanmoravssodertalje" x-event-date="2026-12-18" tvg-name="Ice Hockey 🏒 | 🏒 HockeyAllsvenskan : Mora 🇸🇪 vs Sodertalje 🇸🇪 (19:30)" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/Mora_vs_Sodertalje.png" group-title="Eventi Live DLHD",Ice Hockey 🏒 | 🏒 HockeyAllsvenskan : Mora 🇸🇪 vs Sodertalje 🇸🇪 (19:30)
+https://thedaddy.li/watch.php?id=1204
 
 #EXTINF:-1 tvg-id="internationalfriendlycanadau20vsfinlandu20" x-event-date="2026-12-19" tvg-name="Ice Hockey 🏒 | 🏒 International Friendly : Canada U20 🇨🇦 vs Finland U20 🇫🇮 (01:30)" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/Canada_U20_vs_Finland_U20.png" group-title="Eventi Live DLHD",Ice Hockey 🏒 | 🏒 International Friendly : Canada U20 🇨🇦 vs Finland U20 🇫🇮 (01:30)
 https://thedaddy.li/watch.php?id=114
@@ -1795,6 +2143,9 @@ https://thedaddy.li/watch.php?id=841
 
 #EXTINF:-1 tvg-id="nhlchicagoblackhawksvsottawasenators" x-event-date="2026-12-18" tvg-name="NHL Ice Hockey 🏒 | 🏒 NHL : Chicago Blackhawks 🇺🇸 vs Ottawa Senators 🇨🇦 (18:00)" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/Chicago_Blackhawks_vs_Ottawa_Senators.png" group-title="Eventi Live DLHD",NHL Ice Hockey 🏒 | 🏒 NHL : Chicago Blackhawks 🇺🇸 vs Ottawa Senators 🇨🇦 (18:00)
 https://thedaddy.li/watch.php?id=151
+
+#EXTINF:-1 tvg-id="nhlchicagoblackhawksvsottawasenators" x-event-date="2026-12-18" tvg-name="NHL Ice Hockey 🏒 | 🏒 NHL : Chicago Blackhawks 🇺🇸 vs Ottawa Senators 🇨🇦 (18:00)" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/Chicago_Blackhawks_vs_Ottawa_Senators.png" group-title="Eventi Live DLHD",NHL Ice Hockey 🏒 | 🏒 NHL : Chicago Blackhawks 🇺🇸 vs Ottawa Senators 🇨🇦 (18:00)
+https://thedaddy.li/watch.php?id=1223
 
 #EXTINF:-1 tvg-id="nhlchicagoblackhawksvsottawasenators" x-event-date="2026-12-18" tvg-name="NHL Ice Hockey 🏒 | 🏒 NHL : Chicago Blackhawks 🇺🇸 vs Ottawa Senators 🇨🇦 (18:00)" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/Chicago_Blackhawks_vs_Ottawa_Senators.png" group-title="Eventi Live DLHD",NHL Ice Hockey 🏒 | 🏒 NHL : Chicago Blackhawks 🇺🇸 vs Ottawa Senators 🇨🇦 (18:00)
 https://thedaddy.li/watch.php?id=663
@@ -2060,23 +2411,41 @@ https://thedaddy.li/watch.php?id=115
 #EXTINF:-1 tvg-id="prod2neversvsprovencerugby" x-event-date="2026-12-18" tvg-name="Rugby Union 🏉 | 🏉 Pro D2 : Nevers 🇫🇷 vs Provence Rugby 🇫🇷 (18:00)" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/Nevers_vs_Provence_Rugby.png" group-title="Eventi Live DLHD",Rugby Union 🏉 | 🏉 Pro D2 : Nevers 🇫🇷 vs Provence Rugby 🇫🇷 (18:00)
 https://thedaddy.li/watch.php?id=122
 
+#EXTINF:-1 tvg-id="prod2neversvsprovencerugby" x-event-date="2026-12-18" tvg-name="Rugby Union 🏉 | 🏉 Pro D2 : Nevers 🇫🇷 vs Provence Rugby 🇫🇷 (18:00)" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/Nevers_vs_Provence_Rugby.png" group-title="Eventi Live DLHD",Rugby Union 🏉 | 🏉 Pro D2 : Nevers 🇫🇷 vs Provence Rugby 🇫🇷 (18:00)
+https://thedaddy.li/watch.php?id=1222
+
 #EXTINF:-1 tvg-id="prod2valenceromansvsagen" x-event-date="2026-12-18" tvg-name="Rugby Union 🏉 | 🏉 Pro D2 : Valence Romans 🇫🇷 vs Agen 🇫🇷 (18:30)" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/Valence_Romans_vs_Agen.png" group-title="Eventi Live DLHD",Rugby Union 🏉 | 🏉 Pro D2 : Valence Romans 🇫🇷 vs Agen 🇫🇷 (18:30)
 https://thedaddy.li/watch.php?id=162
+
+#EXTINF:-1 tvg-id="prod2valenceromansvsagen" x-event-date="2026-12-18" tvg-name="Rugby Union 🏉 | 🏉 Pro D2 : Valence Romans 🇫🇷 vs Agen 🇫🇷 (18:30)" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/Valence_Romans_vs_Agen.png" group-title="Eventi Live DLHD",Rugby Union 🏉 | 🏉 Pro D2 : Valence Romans 🇫🇷 vs Agen 🇫🇷 (18:30)
+https://thedaddy.li/watch.php?id=1235
 
 #EXTINF:-1 tvg-id="prod2aurillacvsnarbonne" x-event-date="2026-12-18" tvg-name="Rugby Union 🏉 | 🏉 Pro D2 : Aurillac 🇫🇷 vs Narbonne 🇫🇷 (18:30)" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/Aurillac_vs_Narbonne.png" group-title="Eventi Live DLHD",Rugby Union 🏉 | 🏉 Pro D2 : Aurillac 🇫🇷 vs Narbonne 🇫🇷 (18:30)
 https://thedaddy.li/watch.php?id=163
 
+#EXTINF:-1 tvg-id="prod2aurillacvsnarbonne" x-event-date="2026-12-18" tvg-name="Rugby Union 🏉 | 🏉 Pro D2 : Aurillac 🇫🇷 vs Narbonne 🇫🇷 (18:30)" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/Aurillac_vs_Narbonne.png" group-title="Eventi Live DLHD",Rugby Union 🏉 | 🏉 Pro D2 : Aurillac 🇫🇷 vs Narbonne 🇫🇷 (18:30)
+https://thedaddy.li/watch.php?id=1238
+
 #EXTINF:-1 tvg-id="prod2unionsportiveoyonnaxvscolomiers" x-event-date="2026-12-18" tvg-name="Rugby Union 🏉 | 🏉 Pro D2 : Union Sportive Oyonnax 🇫🇷 vs Colomiers 🇫🇷 (18:30)" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/Union_Sportive_Oyonnax_vs_Colomiers.png" group-title="Eventi Live DLHD",Rugby Union 🏉 | 🏉 Pro D2 : Union Sportive Oyonnax 🇫🇷 vs Colomiers 🇫🇷 (18:30)
 https://thedaddy.li/watch.php?id=164
 
+#EXTINF:-1 tvg-id="prod2unionsportiveoyonnaxvscolomiers" x-event-date="2026-12-18" tvg-name="Rugby Union 🏉 | 🏉 Pro D2 : Union Sportive Oyonnax 🇫🇷 vs Colomiers 🇫🇷 (18:30)" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/Union_Sportive_Oyonnax_vs_Colomiers.png" group-title="Eventi Live DLHD",Rugby Union 🏉 | 🏉 Pro D2 : Union Sportive Oyonnax 🇫🇷 vs Colomiers 🇫🇷 (18:30)
+https://thedaddy.li/watch.php?id=1236
+
 #EXTINF:-1 tvg-id="prod2montaubanvsnissa" x-event-date="2026-12-18" tvg-name="Rugby Union 🏉 | 🏉 Pro D2 : Montauban 🇫🇷 vs Nissa 🇫🇷 (18:30)" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/Montauban_vs_Nissa.png" group-title="Eventi Live DLHD",Rugby Union 🏉 | 🏉 Pro D2 : Montauban 🇫🇷 vs Nissa 🇫🇷 (18:30)
 https://thedaddy.li/watch.php?id=165
+
+#EXTINF:-1 tvg-id="prod2montaubanvsnissa" x-event-date="2026-12-18" tvg-name="Rugby Union 🏉 | 🏉 Pro D2 : Montauban 🇫🇷 vs Nissa 🇫🇷 (18:30)" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/Montauban_vs_Nissa.png" group-title="Eventi Live DLHD",Rugby Union 🏉 | 🏉 Pro D2 : Montauban 🇫🇷 vs Nissa 🇫🇷 (18:30)
+https://thedaddy.li/watch.php?id=1237
 
 #EXTINF:-1 tvg-id="globalyouthsevensday2" x-event-date="2026-12-18" tvg-name="Rugby Union 🏉 | 🏉 Global Youth Sevens Day 2 (19:30)" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/evento_Global_Youth_Sevens_Day_2.png" group-title="Eventi Live DLHD",Rugby Union 🏉 | 🏉 Global Youth Sevens Day 2 (19:30)
 https://thedaddy.li/watch.php?id=590
 
 #EXTINF:-1 tvg-id="unitedrugbychampionshipmunstervsscarlets" x-event-date="2026-12-18" tvg-name="Rugby Union 🏉 | 🏉 United Rugby Championship : Munster 🇮🇪 vs Scarlets 🏴󠁧󠁢󠁷󠁬󠁳󠁿 (19:45)" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/Munster_vs_Scarlets.png" group-title="Eventi Live DLHD",Rugby Union 🏉 | 🏉 United Rugby Championship : Munster 🇮🇪 vs Scarlets 🏴󠁧󠁢󠁷󠁬󠁳󠁿 (19:45)
 https://thedaddy.li/watch.php?id=451
+
+#EXTINF:-1 tvg-id="unitedrugbychampionshipmunstervsscarlets" x-event-date="2026-12-18" tvg-name="Rugby Union 🏉 | 🏉 United Rugby Championship : Munster 🇮🇪 vs Scarlets 🏴󠁧󠁢󠁷󠁬󠁳󠁿 (19:45)" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/Munster_vs_Scarlets.png" group-title="Eventi Live DLHD",Rugby Union 🏉 | 🏉 United Rugby Championship : Munster 🇮🇪 vs Scarlets 🏴󠁧󠁢󠁷󠁬󠁳󠁿 (19:45)
+https://thedaddy.li/watch.php?id=1215
 
 #EXTINF:-1 tvg-id="unitedrugbychampionshipmunstervsscarlets" x-event-date="2026-12-18" tvg-name="Rugby Union 🏉 | 🏉 United Rugby Championship : Munster 🇮🇪 vs Scarlets 🏴󠁧󠁢󠁷󠁬󠁳󠁿 (19:45)" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/Munster_vs_Scarlets.png" group-title="Eventi Live DLHD",Rugby Union 🏉 | 🏉 United Rugby Championship : Munster 🇮🇪 vs Scarlets 🏴󠁧󠁢󠁷󠁬󠁳󠁿 (19:45)
 https://thedaddy.li/watch.php?id=670
@@ -2088,10 +2457,16 @@ https://thedaddy.li/watch.php?id=412
 https://thedaddy.li/watch.php?id=550
 
 #EXTINF:-1 tvg-id="unitedrugbychampionshipulstervsospreys" x-event-date="2026-12-18" tvg-name="Rugby Union 🏉 | 🏉 United Rugby Championship : Ulster 🇮🇪 vs Ospreys 🏴󠁧󠁢󠁷󠁬󠁳󠁿 (19:45)" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/Ulster_vs_Ospreys.png" group-title="Eventi Live DLHD",Rugby Union 🏉 | 🏉 United Rugby Championship : Ulster 🇮🇪 vs Ospreys 🏴󠁧󠁢󠁷󠁬󠁳󠁿 (19:45)
+https://thedaddy.li/watch.php?id=1214
+
+#EXTINF:-1 tvg-id="unitedrugbychampionshipulstervsospreys" x-event-date="2026-12-18" tvg-name="Rugby Union 🏉 | 🏉 United Rugby Championship : Ulster 🇮🇪 vs Ospreys 🏴󠁧󠁢󠁷󠁬󠁳󠁿 (19:45)" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/Ulster_vs_Ospreys.png" group-title="Eventi Live DLHD",Rugby Union 🏉 | 🏉 United Rugby Championship : Ulster 🇮🇪 vs Ospreys 🏴󠁧󠁢󠁷󠁬󠁳󠁿 (19:45)
 https://thedaddy.li/watch.php?id=421
 
 #EXTINF:-1 tvg-id="avivapremiershipnewcastlefalconsvsbath" x-event-date="2026-12-18" tvg-name="Rugby Union 🏉 | 🏉 Aviva Premiership : Newcastle Falcons 🏴󠁧󠁢󠁥󠁮󠁧󠁿 vs Bath 🏴󠁧󠁢󠁥󠁮󠁧󠁿 (19:45)" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/Newcastle_Falcons_vs_Bath.png" group-title="Eventi Live DLHD",Rugby Union 🏉 | 🏉 Aviva Premiership : Newcastle Falcons 🏴󠁧󠁢󠁥󠁮󠁧󠁿 vs Bath 🏴󠁧󠁢󠁥󠁮󠁧󠁿 (19:45)
 https://thedaddy.li/watch.php?id=31
+
+#EXTINF:-1 tvg-id="avivapremiershipnewcastlefalconsvsbath" x-event-date="2026-12-18" tvg-name="Rugby Union 🏉 | 🏉 Aviva Premiership : Newcastle Falcons 🏴󠁧󠁢󠁥󠁮󠁧󠁿 vs Bath 🏴󠁧󠁢󠁥󠁮󠁧󠁿 (19:45)" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/Newcastle_Falcons_vs_Bath.png" group-title="Eventi Live DLHD",Rugby Union 🏉 | 🏉 Aviva Premiership : Newcastle Falcons 🏴󠁧󠁢󠁥󠁮󠁧󠁿 vs Bath 🏴󠁧󠁢󠁥󠁮󠁧󠁿 (19:45)
+https://thedaddy.li/watch.php?id=1254
 
 #EXTINF:-1 tvg-id="avivapremiershipnewcastlefalconsvsbath" x-event-date="2026-12-18" tvg-name="Rugby Union 🏉 | 🏉 Aviva Premiership : Newcastle Falcons 🏴󠁧󠁢󠁥󠁮󠁧󠁿 vs Bath 🏴󠁧󠁢󠁥󠁮󠁧󠁿 (19:45)" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/Newcastle_Falcons_vs_Bath.png" group-title="Eventi Live DLHD",Rugby Union 🏉 | 🏉 Aviva Premiership : Newcastle Falcons 🏴󠁧󠁢󠁥󠁮󠁧󠁿 vs Bath 🏴󠁧󠁢󠁥󠁮󠁧󠁿 (19:45)
 https://thedaddy.li/watch.php?id=589
@@ -2105,8 +2480,14 @@ https://thedaddy.li/watch.php?id=1021
 #EXTINF:-1 tvg-id="prod2brivevsangouleme" x-event-date="2026-12-18" tvg-name="Rugby Union 🏉 | 🏉 Pro D2 : Brive 🇫🇷 vs Angouleme 🇫🇷 (20:00)" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/Brive_vs_Angouleme.png" group-title="Eventi Live DLHD",Rugby Union 🏉 | 🏉 Pro D2 : Brive 🇫🇷 vs Angouleme 🇫🇷 (20:00)
 https://thedaddy.li/watch.php?id=122
 
+#EXTINF:-1 tvg-id="prod2brivevsangouleme" x-event-date="2026-12-18" tvg-name="Rugby Union 🏉 | 🏉 Pro D2 : Brive 🇫🇷 vs Angouleme 🇫🇷 (20:00)" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/Brive_vs_Angouleme.png" group-title="Eventi Live DLHD",Rugby Union 🏉 | 🏉 Pro D2 : Brive 🇫🇷 vs Angouleme 🇫🇷 (20:00)
+https://thedaddy.li/watch.php?id=1262
+
 #EXTINF:-1 tvg-id="prod2beziersvsbiarritzolympique" x-event-date="2026-12-18" tvg-name="Rugby Union 🏉 | 🏉 Pro D2 : Beziers 🇫🇷 vs Biarritz Olympique 🇫🇷 (20:00)" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/Beziers_vs_Biarritz_Olympique.png" group-title="Eventi Live DLHD",Rugby Union 🏉 | 🏉 Pro D2 : Beziers 🇫🇷 vs Biarritz Olympique 🇫🇷 (20:00)
 https://thedaddy.li/watch.php?id=166
+
+#EXTINF:-1 tvg-id="prod2beziersvsbiarritzolympique" x-event-date="2026-12-18" tvg-name="Rugby Union 🏉 | 🏉 Pro D2 : Beziers 🇫🇷 vs Biarritz Olympique 🇫🇷 (20:00)" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/Beziers_vs_Biarritz_Olympique.png" group-title="Eventi Live DLHD",Rugby Union 🏉 | 🏉 Pro D2 : Beziers 🇫🇷 vs Biarritz Olympique 🇫🇷 (20:00)
+https://thedaddy.li/watch.php?id=1263
 
 #EXTINF:-1 tvg-id="worldcupqualifyingengelbergmenshs140" x-event-date="2026-12-18" tvg-name="Ski Jumping 🎿 | 🎿 World Cup | Qualifying Engelberg | Men's HS 140 🇨🇭 (16:00)" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/evento_World_Cup_Qualifying_Engelberg_Men_s_HS_140.png" group-title="Eventi Live DLHD",Ski Jumping 🎿 | 🎿 World Cup | Qualifying Engelberg | Men's HS 140 🇨🇭 (16:00)
 https://thedaddy.li/watch.php?id=34
