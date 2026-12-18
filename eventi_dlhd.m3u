@@ -5,6 +5,12 @@ https://example.com.m3u8
 #EXTINF:-1 tvg-id="2026snocrossnationalatmtzion" x-event-date="2026-12-18" tvg-name="PPV Events | 2026 Snocross National at Mt. Zion (20:00)" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/evento_2026_Snocross_National_at_Mt_Zion.png" group-title="Eventi Live DLHD",PPV Events | 2026 Snocross National at Mt. Zion (20:00)
 https://thedaddy.li/watch.php?id=180
 
+#EXTINF:-1 tvg-id="2026snocrossnationalatmtzion" x-event-date="2026-12-18" tvg-name="PPV Events | 2026 Snocross National at Mt. Zion (20:00)" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/evento_2026_Snocross_National_at_Mt_Zion.png" group-title="Eventi Live DLHD",PPV Events | 2026 Snocross National at Mt. Zion (20:00)
+https://thedaddy.li/watch.php?id=5041
+
+#EXTINF:-1 tvg-id="pbrridepass" x-event-date="2026-12-18" tvg-name="PPV Events | PBR Ride Pass : (21:00)" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/evento_PBR_Ride_Pass.png" group-title="Eventi Live DLHD",PPV Events | PBR Ride Pass : (21:00)
+https://thedaddy.li/watch.php?id=5042
+
 #EXTINF:-1 tvg-id="englandleagueonecambridgeunitedvsstevenage" x-event-date="2026-12-18" tvg-name="England - League One ⚽ | ⚽ England - League One : Cambridge United 🏴󠁧󠁢󠁥󠁮󠁧󠁿 vs Stevenage 🏴󠁧󠁢󠁥󠁮󠁧󠁿 (19:45)" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/Cambridge_United_vs_Stevenage.png" group-title="Eventi Live DLHD",England - League One ⚽ | ⚽ England - League One : Cambridge United 🏴󠁧󠁢󠁥󠁮󠁧󠁿 vs Stevenage 🏴󠁧󠁢󠁥󠁮󠁧󠁿 (19:45)
 https://thedaddy.li/watch.php?id=152
 
@@ -866,6 +872,9 @@ https://thedaddy.li/watch.php?id=4001
 #EXTINF:-1 tvg-id="englandchampionshipwestbromwichalbionvssheffieldunited" x-event-date="2026-12-18" tvg-name="All Soccer Events ⚽ | ⚽ England - Championship : West Bromwich Albion 🏴󠁧󠁢󠁥󠁮󠁧󠁿 vs Sheffield United 🏴󠁧󠁢󠁥󠁮󠁧󠁿 (20:00)" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/West_Bromwich_Albion_vs_Sheffield_United.png" group-title="Eventi Live DLHD",All Soccer Events ⚽ | ⚽ England - Championship : West Bromwich Albion 🏴󠁧󠁢󠁥󠁮󠁧󠁿 vs Sheffield United 🏴󠁧󠁢󠁥󠁮󠁧󠁿 (20:00)
 https://thedaddy.li/watch.php?id=2003
 
+#EXTINF:-1 tvg-id="englandchampionshipwestbromwichalbionvssheffieldunited" x-event-date="2026-12-18" tvg-name="All Soccer Events ⚽ | ⚽ England - Championship : West Bromwich Albion 🏴󠁧󠁢󠁥󠁮󠁧󠁿 vs Sheffield United 🏴󠁧󠁢󠁥󠁮󠁧󠁿 (20:00)" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/West_Bromwich_Albion_vs_Sheffield_United.png" group-title="Eventi Live DLHD",All Soccer Events ⚽ | ⚽ England - Championship : West Bromwich Albion 🏴󠁧󠁢󠁥󠁮󠁧󠁿 vs Sheffield United 🏴󠁧󠁢󠁥󠁮󠁧󠁿 (20:00)
+https://thedaddy.li/watch.php?id=5040
+
 #EXTINF:-1 tvg-id="coupedefrancepontarliervssaintétienne" x-event-date="2026-12-18" tvg-name="All Soccer Events ⚽ | ⚽ Coupe de France : Pontarlier 🇫🇷 vs Saint-Étienne 🇫🇷 (20:00)" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/Pontarlier_vs_Saint_Etienne.png" group-title="Eventi Live DLHD",All Soccer Events ⚽ | ⚽ Coupe de France : Pontarlier 🇫🇷 vs Saint-Étienne 🇫🇷 (20:00)
 https://thedaddy.li/watch.php?id=116
 
@@ -886,6 +895,9 @@ https://thedaddy.li/watch.php?id=910
 
 #EXTINF:-1 tvg-id="mlsvancouverwhitecapsvsnewengland" x-event-date="2026-12-19" tvg-name="All Soccer Events ⚽ | ⚽ MLS : Vancouver Whitecaps 🇨🇦 vs New England 🇺🇸 (02:00)" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/Vancouver_Whitecaps_vs_New_England.png" group-title="Eventi Live DLHD",All Soccer Events ⚽ | ⚽ MLS : Vancouver Whitecaps 🇨🇦 vs New England 🇺🇸 (02:00)
 https://thedaddy.li/watch.php?id=111
+
+#EXTINF:-1 tvg-id="mlsvancouverwhitecapsvsnewengland" x-event-date="2026-12-19" tvg-name="All Soccer Events ⚽ | ⚽ MLS : Vancouver Whitecaps 🇨🇦 vs New England 🇺🇸 (02:00)" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/Vancouver_Whitecaps_vs_New_England.png" group-title="Eventi Live DLHD",All Soccer Events ⚽ | ⚽ MLS : Vancouver Whitecaps 🇨🇦 vs New England 🇺🇸 (02:00)
+https://thedaddy.li/watch.php?id=1223
 
 #EXTINF:-1 tvg-id="mlsvancouverwhitecapsvsnewengland" x-event-date="2026-12-19" tvg-name="All Soccer Events ⚽ | ⚽ MLS : Vancouver Whitecaps 🇨🇦 vs New England 🇺🇸 (02:00)" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/Vancouver_Whitecaps_vs_New_England.png" group-title="Eventi Live DLHD",All Soccer Events ⚽ | ⚽ MLS : Vancouver Whitecaps 🇨🇦 vs New England 🇺🇸 (02:00)
 https://thedaddy.li/watch.php?id=54
@@ -951,6 +963,9 @@ https://thedaddy.li/watch.php?id=593
 https://thedaddy.li/watch.php?id=346
 
 #EXTINF:-1 tvg-id="2ndtestday3australiavsnewzealand" x-event-date="2026-12-19" tvg-name="Cricket 🏏 | 🏏 2nd Test | Day 3 : Australia 🇦🇺 vs New Zealand 🇳🇿 (00:30)" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/Australia_vs_New_Zealand.png" group-title="Eventi Live DLHD",Cricket 🏏 | 🏏 2nd Test | Day 3 : Australia 🇦🇺 vs New Zealand 🇳🇿 (00:30)
+https://thedaddy.li/watch.php?id=1209
+
+#EXTINF:-1 tvg-id="2ndtestday3australiavsnewzealand" x-event-date="2026-12-19" tvg-name="Cricket 🏏 | 🏏 2nd Test | Day 3 : Australia 🇦🇺 vs New Zealand 🇳🇿 (00:30)" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/Australia_vs_New_Zealand.png" group-title="Eventi Live DLHD",Cricket 🏏 | 🏏 2nd Test | Day 3 : Australia 🇦🇺 vs New Zealand 🇳🇿 (00:30)
 https://thedaddy.li/watch.php?id=31
 
 #EXTINF:-1 tvg-id="2ndtestday3australiavsnewzealand" x-event-date="2026-12-19" tvg-name="Cricket 🏏 | 🏏 2nd Test | Day 3 : Australia 🇦🇺 vs New Zealand 🇳🇿 (00:30)" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/Australia_vs_New_Zealand.png" group-title="Eventi Live DLHD",Cricket 🏏 | 🏏 2nd Test | Day 3 : Australia 🇦🇺 vs New Zealand 🇳🇿 (00:30)
@@ -982,6 +997,12 @@ https://thedaddy.li/watch.php?id=173
 
 #EXTINF:-1 tvg-id="misfitsboxingnewbloodchasedemoorvsandreiarlovski" x-event-date="2026-12-18" tvg-name="Boxing 🥊 | 🥊 Misfits Boxing - New Blood : Chase DeMoor vs Andrei Arlovski (22:00)" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/Chase_DeMoor_vs_Andrei_Arlovski.png" group-title="Eventi Live DLHD",Boxing 🥊 | 🥊 Misfits Boxing - New Blood : Chase DeMoor vs Andrei Arlovski (22:00)
 https://thedaddy.li/watch.php?id=55
+
+#EXTINF:-1 tvg-id="misfitsboxingnewbloodchasedemoorvsandreiarlovski" x-event-date="2026-12-18" tvg-name="Boxing 🥊 | 🥊 Misfits Boxing - New Blood : Chase DeMoor vs Andrei Arlovski (22:00)" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/Chase_DeMoor_vs_Andrei_Arlovski.png" group-title="Eventi Live DLHD",Boxing 🥊 | 🥊 Misfits Boxing - New Blood : Chase DeMoor vs Andrei Arlovski (22:00)
+https://thedaddy.li/watch.php?id=1201
+
+#EXTINF:-1 tvg-id="misfitsboxingnewbloodchasedemoorvsandreiarlovski" x-event-date="2026-12-18" tvg-name="Boxing 🥊 | 🥊 Misfits Boxing - New Blood : Chase DeMoor vs Andrei Arlovski (22:00)" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/Chase_DeMoor_vs_Andrei_Arlovski.png" group-title="Eventi Live DLHD",Boxing 🥊 | 🥊 Misfits Boxing - New Blood : Chase DeMoor vs Andrei Arlovski (22:00)
+https://thedaddy.li/watch.php?id=6001
 
 #EXTINF:-1 tvg-id="onefridayfightsoff183" x-event-date="2026-12-18" tvg-name="MMA 🥊👊 | 🥋 ONE Friday Fights OFF 183 (13:30)" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/evento_ONE_Friday_Fights_OFF_183.png" group-title="Eventi Live DLHD",MMA 🥊👊 | 🥋 ONE Friday Fights OFF 183 (13:30)
 https://thedaddy.li/watch.php?id=425
@@ -1062,7 +1083,19 @@ https://thedaddy.li/watch.php?id=68
 https://thedaddy.li/watch.php?id=343
 
 #EXTINF:-1 tvg-id="wwefridaynightsmackdown" x-event-date="2026-12-18" tvg-name="Wrestling (SmackDown) 🤼 | 🤼 WWE Friday Night SmackDown (19:30)" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/evento_WWE_Friday_Night_SmackDown.png" group-title="Eventi Live DLHD",Wrestling (SmackDown) 🤼 | 🤼 WWE Friday Night SmackDown (19:30)
+https://thedaddy.li/watch.php?id=1213
+
+#EXTINF:-1 tvg-id="wwefridaynightsmackdown" x-event-date="2026-12-18" tvg-name="Wrestling (SmackDown) 🤼 | 🤼 WWE Friday Night SmackDown (19:30)" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/evento_WWE_Friday_Night_SmackDown.png" group-title="Eventi Live DLHD",Wrestling (SmackDown) 🤼 | 🤼 WWE Friday Night SmackDown (19:30)
 https://thedaddy.li/watch.php?id=145
+
+#EXTINF:-1 tvg-id="wwefridaynightsmackdown" x-event-date="2026-12-18" tvg-name="Wrestling (SmackDown) 🤼 | 🤼 WWE Friday Night SmackDown (19:30)" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/evento_WWE_Friday_Night_SmackDown.png" group-title="Eventi Live DLHD",Wrestling (SmackDown) 🤼 | 🤼 WWE Friday Night SmackDown (19:30)
+https://thedaddy.li/watch.php?id=5023
+
+#EXTINF:-1 tvg-id="wwefridaynightsmackdown" x-event-date="2026-12-18" tvg-name="Wrestling (SmackDown) 🤼 | 🤼 WWE Friday Night SmackDown (19:30)" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/evento_WWE_Friday_Night_SmackDown.png" group-title="Eventi Live DLHD",Wrestling (SmackDown) 🤼 | 🤼 WWE Friday Night SmackDown (19:30)
+https://thedaddy.li/watch.php?id=2001
+
+#EXTINF:-1 tvg-id="wwefridaynightsmackdown" x-event-date="2026-12-18" tvg-name="Wrestling (SmackDown) 🤼 | 🤼 WWE Friday Night SmackDown (19:30)" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/evento_WWE_Friday_Night_SmackDown.png" group-title="Eventi Live DLHD",Wrestling (SmackDown) 🤼 | 🤼 WWE Friday Night SmackDown (19:30)
+https://thedaddy.li/watch.php?id=6003
 
 #EXTINF:-1 tvg-id="judoworldmasterstajikistanday1" x-event-date="2026-12-18" tvg-name="Combat sports 🥋 | 🥋 Judo World Masters Tajikistan Day 1 🇹🇯 (12:00)" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/evento_Judo_World_Masters_Tajikistan_Day_1.png" group-title="Eventi Live DLHD",Combat sports 🥋 | 🥋 Judo World Masters Tajikistan Day 1 🇹🇯 (12:00)
 https://thedaddy.li/watch.php?id=119
@@ -1291,6 +1324,9 @@ https://thedaddy.li/watch.php?id=375
 
 #EXTINF:-1 tvg-id="ncaafindianavsbrighamyoung" x-event-date="2026-12-19" tvg-name="Am. Football (NCAAF) 🏈 | 🏈 NCAAF : Indiana 🇺🇸 vs Brigham Young 🇺🇸 (01:00)" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/Indiana_vs_Brigham_Young.png" group-title="Eventi Live DLHD",Am. Football (NCAAF) 🏈 | 🏈 NCAAF : Indiana 🇺🇸 vs Brigham Young 🇺🇸 (01:00)
 https://thedaddy.li/watch.php?id=44
+
+#EXTINF:-1 tvg-id="ncaafindianavsbrighamyoung" x-event-date="2026-12-19" tvg-name="Am. Football (NCAAF) 🏈 | 🏈 NCAAF : Indiana 🇺🇸 vs Brigham Young 🇺🇸 (01:00)" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/Indiana_vs_Brigham_Young.png" group-title="Eventi Live DLHD",Am. Football (NCAAF) 🏈 | 🏈 NCAAF : Indiana 🇺🇸 vs Brigham Young 🇺🇸 (01:00)
+https://thedaddy.li/watch.php?id=1215
 
 #EXTINF:-1 tvg-id="ncaafindianavsbrighamyoung" x-event-date="2026-12-19" tvg-name="Am. Football (NCAAF) 🏈 | 🏈 NCAAF : Indiana 🇺🇸 vs Brigham Young 🇺🇸 (01:00)" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/Indiana_vs_Brigham_Young.png" group-title="Eventi Live DLHD",Am. Football (NCAAF) 🏈 | 🏈 NCAAF : Indiana 🇺🇸 vs Brigham Young 🇺🇸 (01:00)
 https://thedaddy.li/watch.php?id=113
@@ -1532,8 +1568,20 @@ https://thedaddy.li/watch.php?id=3019
 #EXTINF:-1 tvg-id="nbaoklahomacitythundervscharlottehornets" x-event-date="2026-12-19" tvg-name="NBA Basketball 🏀 | 🏀 NBA : Oklahoma City Thunder 🇺🇸 vs Charlotte Hornets 🇺🇸 (00:00)" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/Oklahoma_City_Thunder_vs_Charlotte_Hornets.png" group-title="Eventi Live DLHD",NBA Basketball 🏀 | 🏀 NBA : Oklahoma City Thunder 🇺🇸 vs Charlotte Hornets 🇺🇸 (00:00)
 https://thedaddy.li/watch.php?id=1
 
+#EXTINF:-1 tvg-id="nbaoklahomacitythundervscharlottehornets" x-event-date="2026-12-19" tvg-name="NBA Basketball 🏀 | 🏀 NBA : Oklahoma City Thunder 🇺🇸 vs Charlotte Hornets 🇺🇸 (00:00)" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/Oklahoma_City_Thunder_vs_Charlotte_Hornets.png" group-title="Eventi Live DLHD",NBA Basketball 🏀 | 🏀 NBA : Oklahoma City Thunder 🇺🇸 vs Charlotte Hornets 🇺🇸 (00:00)
+https://thedaddy.li/watch.php?id=1207
+
+#EXTINF:-1 tvg-id="nbaoklahomacitythundervscharlottehornets" x-event-date="2026-12-19" tvg-name="NBA Basketball 🏀 | 🏀 NBA : Oklahoma City Thunder 🇺🇸 vs Charlotte Hornets 🇺🇸 (00:00)" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/Oklahoma_City_Thunder_vs_Charlotte_Hornets.png" group-title="Eventi Live DLHD",NBA Basketball 🏀 | 🏀 NBA : Oklahoma City Thunder 🇺🇸 vs Charlotte Hornets 🇺🇸 (00:00)
+https://thedaddy.li/watch.php?id=4065
+
+#EXTINF:-1 tvg-id="nbaoklahomacitythundervscharlottehornets" x-event-date="2026-12-19" tvg-name="NBA Basketball 🏀 | 🏀 NBA : Oklahoma City Thunder 🇺🇸 vs Charlotte Hornets 🇺🇸 (00:00)" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/Oklahoma_City_Thunder_vs_Charlotte_Hornets.png" group-title="Eventi Live DLHD",NBA Basketball 🏀 | 🏀 NBA : Oklahoma City Thunder 🇺🇸 vs Charlotte Hornets 🇺🇸 (00:00)
+https://thedaddy.li/watch.php?id=5011
+
 #EXTINF:-1 tvg-id="nbanewyorkknicksvswashingtonwizards" x-event-date="2026-12-19" tvg-name="NBA Basketball 🏀 | 🏀 NBA : New York Knicks 🇺🇸 vs Washington Wizards 🇺🇸 (00:00)" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/New_York_Knicks_vs_Washington_Wizards.png" group-title="Eventi Live DLHD",NBA Basketball 🏀 | 🏀 NBA : New York Knicks 🇺🇸 vs Washington Wizards 🇺🇸 (00:00)
 https://thedaddy.li/watch.php?id=2
+
+#EXTINF:-1 tvg-id="nbanewyorkknicksvswashingtonwizards" x-event-date="2026-12-19" tvg-name="NBA Basketball 🏀 | 🏀 NBA : New York Knicks 🇺🇸 vs Washington Wizards 🇺🇸 (00:00)" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/New_York_Knicks_vs_Washington_Wizards.png" group-title="Eventi Live DLHD",NBA Basketball 🏀 | 🏀 NBA : New York Knicks 🇺🇸 vs Washington Wizards 🇺🇸 (00:00)
+https://thedaddy.li/watch.php?id=1205
 
 #EXTINF:-1 tvg-id="nbanewyorkknicksvswashingtonwizards" x-event-date="2026-12-19" tvg-name="NBA Basketball 🏀 | 🏀 NBA : New York Knicks 🇺🇸 vs Washington Wizards 🇺🇸 (00:00)" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/New_York_Knicks_vs_Washington_Wizards.png" group-title="Eventi Live DLHD",NBA Basketball 🏀 | 🏀 NBA : New York Knicks 🇺🇸 vs Washington Wizards 🇺🇸 (00:00)
 https://thedaddy.li/watch.php?id=765
@@ -1541,8 +1589,17 @@ https://thedaddy.li/watch.php?id=765
 #EXTINF:-1 tvg-id="nbanewyorkknicksvswashingtonwizards" x-event-date="2026-12-19" tvg-name="NBA Basketball 🏀 | 🏀 NBA : New York Knicks 🇺🇸 vs Washington Wizards 🇺🇸 (00:00)" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/New_York_Knicks_vs_Washington_Wizards.png" group-title="Eventi Live DLHD",NBA Basketball 🏀 | 🏀 NBA : New York Knicks 🇺🇸 vs Washington Wizards 🇺🇸 (00:00)
 https://thedaddy.li/watch.php?id=778
 
+#EXTINF:-1 tvg-id="nbanewyorkknicksvswashingtonwizards" x-event-date="2026-12-19" tvg-name="NBA Basketball 🏀 | 🏀 NBA : New York Knicks 🇺🇸 vs Washington Wizards 🇺🇸 (00:00)" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/New_York_Knicks_vs_Washington_Wizards.png" group-title="Eventi Live DLHD",NBA Basketball 🏀 | 🏀 NBA : New York Knicks 🇺🇸 vs Washington Wizards 🇺🇸 (00:00)
+https://thedaddy.li/watch.php?id=4066
+
+#EXTINF:-1 tvg-id="nbanewyorkknicksvswashingtonwizards" x-event-date="2026-12-19" tvg-name="NBA Basketball 🏀 | 🏀 NBA : New York Knicks 🇺🇸 vs Washington Wizards 🇺🇸 (00:00)" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/New_York_Knicks_vs_Washington_Wizards.png" group-title="Eventi Live DLHD",NBA Basketball 🏀 | 🏀 NBA : New York Knicks 🇺🇸 vs Washington Wizards 🇺🇸 (00:00)
+https://thedaddy.li/watch.php?id=5012
+
 #EXTINF:-1 tvg-id="nbagoldenstatewarriorsvstorontoraptors" x-event-date="2026-12-19" tvg-name="NBA Basketball 🏀 | 🏀 NBA : Golden State Warriors 🇺🇸 vs Toronto Raptors 🇨🇦 (00:00)" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/Golden_State_Warriors_vs_Toronto_Raptors.png" group-title="Eventi Live DLHD",NBA Basketball 🏀 | 🏀 NBA : Golden State Warriors 🇺🇸 vs Toronto Raptors 🇨🇦 (00:00)
 https://thedaddy.li/watch.php?id=3
+
+#EXTINF:-1 tvg-id="nbagoldenstatewarriorsvstorontoraptors" x-event-date="2026-12-19" tvg-name="NBA Basketball 🏀 | 🏀 NBA : Golden State Warriors 🇺🇸 vs Toronto Raptors 🇨🇦 (00:00)" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/Golden_State_Warriors_vs_Toronto_Raptors.png" group-title="Eventi Live DLHD",NBA Basketball 🏀 | 🏀 NBA : Golden State Warriors 🇺🇸 vs Toronto Raptors 🇨🇦 (00:00)
+https://thedaddy.li/watch.php?id=1206
 
 #EXTINF:-1 tvg-id="nbagoldenstatewarriorsvstorontoraptors" x-event-date="2026-12-19" tvg-name="NBA Basketball 🏀 | 🏀 NBA : Golden State Warriors 🇺🇸 vs Toronto Raptors 🇨🇦 (00:00)" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/Golden_State_Warriors_vs_Toronto_Raptors.png" group-title="Eventi Live DLHD",NBA Basketball 🏀 | 🏀 NBA : Golden State Warriors 🇺🇸 vs Toronto Raptors 🇨🇦 (00:00)
 https://thedaddy.li/watch.php?id=411
@@ -1550,35 +1607,98 @@ https://thedaddy.li/watch.php?id=411
 #EXTINF:-1 tvg-id="nbagoldenstatewarriorsvstorontoraptors" x-event-date="2026-12-19" tvg-name="NBA Basketball 🏀 | 🏀 NBA : Golden State Warriors 🇺🇸 vs Toronto Raptors 🇨🇦 (00:00)" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/Golden_State_Warriors_vs_Toronto_Raptors.png" group-title="Eventi Live DLHD",NBA Basketball 🏀 | 🏀 NBA : Golden State Warriors 🇺🇸 vs Toronto Raptors 🇨🇦 (00:00)
 https://thedaddy.li/watch.php?id=753
 
+#EXTINF:-1 tvg-id="nbagoldenstatewarriorsvstorontoraptors" x-event-date="2026-12-19" tvg-name="NBA Basketball 🏀 | 🏀 NBA : Golden State Warriors 🇺🇸 vs Toronto Raptors 🇨🇦 (00:00)" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/Golden_State_Warriors_vs_Toronto_Raptors.png" group-title="Eventi Live DLHD",NBA Basketball 🏀 | 🏀 NBA : Golden State Warriors 🇺🇸 vs Toronto Raptors 🇨🇦 (00:00)
+https://thedaddy.li/watch.php?id=4067
+
+#EXTINF:-1 tvg-id="nbagoldenstatewarriorsvstorontoraptors" x-event-date="2026-12-19" tvg-name="NBA Basketball 🏀 | 🏀 NBA : Golden State Warriors 🇺🇸 vs Toronto Raptors 🇨🇦 (00:00)" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/Golden_State_Warriors_vs_Toronto_Raptors.png" group-title="Eventi Live DLHD",NBA Basketball 🏀 | 🏀 NBA : Golden State Warriors 🇺🇸 vs Toronto Raptors 🇨🇦 (00:00)
+https://thedaddy.li/watch.php?id=5013
+
 #EXTINF:-1 tvg-id="nbautahjazzvsbostonceltics" x-event-date="2026-12-19" tvg-name="NBA Basketball 🏀 | 🏀 NBA : Utah Jazz 🇺🇸 vs Boston Celtics 🇺🇸 (00:30)" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/Utah_Jazz_vs_Boston_Celtics.png" group-title="Eventi Live DLHD",NBA Basketball 🏀 | 🏀 NBA : Utah Jazz 🇺🇸 vs Boston Celtics 🇺🇸 (00:30)
 https://thedaddy.li/watch.php?id=4
 
 #EXTINF:-1 tvg-id="nbautahjazzvsbostonceltics" x-event-date="2026-12-19" tvg-name="NBA Basketball 🏀 | 🏀 NBA : Utah Jazz 🇺🇸 vs Boston Celtics 🇺🇸 (00:30)" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/Utah_Jazz_vs_Boston_Celtics.png" group-title="Eventi Live DLHD",NBA Basketball 🏀 | 🏀 NBA : Utah Jazz 🇺🇸 vs Boston Celtics 🇺🇸 (00:30)
+https://thedaddy.li/watch.php?id=1212
+
+#EXTINF:-1 tvg-id="nbautahjazzvsbostonceltics" x-event-date="2026-12-19" tvg-name="NBA Basketball 🏀 | 🏀 NBA : Utah Jazz 🇺🇸 vs Boston Celtics 🇺🇸 (00:30)" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/Utah_Jazz_vs_Boston_Celtics.png" group-title="Eventi Live DLHD",NBA Basketball 🏀 | 🏀 NBA : Utah Jazz 🇺🇸 vs Boston Celtics 🇺🇸 (00:30)
 https://thedaddy.li/watch.php?id=754
+
+#EXTINF:-1 tvg-id="nbautahjazzvsbostonceltics" x-event-date="2026-12-19" tvg-name="NBA Basketball 🏀 | 🏀 NBA : Utah Jazz 🇺🇸 vs Boston Celtics 🇺🇸 (00:30)" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/Utah_Jazz_vs_Boston_Celtics.png" group-title="Eventi Live DLHD",NBA Basketball 🏀 | 🏀 NBA : Utah Jazz 🇺🇸 vs Boston Celtics 🇺🇸 (00:30)
+https://thedaddy.li/watch.php?id=4068
+
+#EXTINF:-1 tvg-id="nbautahjazzvsbostonceltics" x-event-date="2026-12-19" tvg-name="NBA Basketball 🏀 | 🏀 NBA : Utah Jazz 🇺🇸 vs Boston Celtics 🇺🇸 (00:30)" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/Utah_Jazz_vs_Boston_Celtics.png" group-title="Eventi Live DLHD",NBA Basketball 🏀 | 🏀 NBA : Utah Jazz 🇺🇸 vs Boston Celtics 🇺🇸 (00:30)
+https://thedaddy.li/watch.php?id=5014
 
 #EXTINF:-1 tvg-id="nbaorlandomagicvsbrooklynnets" x-event-date="2026-12-19" tvg-name="NBA Basketball 🏀 | 🏀 NBA : Orlando Magic 🇺🇸 vs Brooklyn Nets 🇺🇸 (00:30)" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/Orlando_Magic_vs_Brooklyn_Nets.png" group-title="Eventi Live DLHD",NBA Basketball 🏀 | 🏀 NBA : Orlando Magic 🇺🇸 vs Brooklyn Nets 🇺🇸 (00:30)
 https://thedaddy.li/watch.php?id=5
 
 #EXTINF:-1 tvg-id="nbaorlandomagicvsbrooklynnets" x-event-date="2026-12-19" tvg-name="NBA Basketball 🏀 | 🏀 NBA : Orlando Magic 🇺🇸 vs Brooklyn Nets 🇺🇸 (00:30)" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/Orlando_Magic_vs_Brooklyn_Nets.png" group-title="Eventi Live DLHD",NBA Basketball 🏀 | 🏀 NBA : Orlando Magic 🇺🇸 vs Brooklyn Nets 🇺🇸 (00:30)
+https://thedaddy.li/watch.php?id=1211
+
+#EXTINF:-1 tvg-id="nbaorlandomagicvsbrooklynnets" x-event-date="2026-12-19" tvg-name="NBA Basketball 🏀 | 🏀 NBA : Orlando Magic 🇺🇸 vs Brooklyn Nets 🇺🇸 (00:30)" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/Orlando_Magic_vs_Brooklyn_Nets.png" group-title="Eventi Live DLHD",NBA Basketball 🏀 | 🏀 NBA : Orlando Magic 🇺🇸 vs Brooklyn Nets 🇺🇸 (00:30)
 https://thedaddy.li/watch.php?id=763
+
+#EXTINF:-1 tvg-id="nbaorlandomagicvsbrooklynnets" x-event-date="2026-12-19" tvg-name="NBA Basketball 🏀 | 🏀 NBA : Orlando Magic 🇺🇸 vs Brooklyn Nets 🇺🇸 (00:30)" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/Orlando_Magic_vs_Brooklyn_Nets.png" group-title="Eventi Live DLHD",NBA Basketball 🏀 | 🏀 NBA : Orlando Magic 🇺🇸 vs Brooklyn Nets 🇺🇸 (00:30)
+https://thedaddy.li/watch.php?id=4069
+
+#EXTINF:-1 tvg-id="nbaorlandomagicvsbrooklynnets" x-event-date="2026-12-19" tvg-name="NBA Basketball 🏀 | 🏀 NBA : Orlando Magic 🇺🇸 vs Brooklyn Nets 🇺🇸 (00:30)" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/Orlando_Magic_vs_Brooklyn_Nets.png" group-title="Eventi Live DLHD",NBA Basketball 🏀 | 🏀 NBA : Orlando Magic 🇺🇸 vs Brooklyn Nets 🇺🇸 (00:30)
+https://thedaddy.li/watch.php?id=5015
 
 #EXTINF:-1 tvg-id="nbaclevelandcavaliersvsdetroitpistons" x-event-date="2026-12-19" tvg-name="NBA Basketball 🏀 | 🏀 NBA : Cleveland Cavaliers 🇺🇸 vs Detroit Pistons 🇺🇸 (00:30)" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/Cleveland_Cavaliers_vs_Detroit_Pistons.png" group-title="Eventi Live DLHD",NBA Basketball 🏀 | 🏀 NBA : Cleveland Cavaliers 🇺🇸 vs Detroit Pistons 🇺🇸 (00:30)
 https://thedaddy.li/watch.php?id=6
 
+#EXTINF:-1 tvg-id="nbaclevelandcavaliersvsdetroitpistons" x-event-date="2026-12-19" tvg-name="NBA Basketball 🏀 | 🏀 NBA : Cleveland Cavaliers 🇺🇸 vs Detroit Pistons 🇺🇸 (00:30)" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/Cleveland_Cavaliers_vs_Detroit_Pistons.png" group-title="Eventi Live DLHD",NBA Basketball 🏀 | 🏀 NBA : Cleveland Cavaliers 🇺🇸 vs Detroit Pistons 🇺🇸 (00:30)
+https://thedaddy.li/watch.php?id=1210
+
+#EXTINF:-1 tvg-id="nbaclevelandcavaliersvsdetroitpistons" x-event-date="2026-12-19" tvg-name="NBA Basketball 🏀 | 🏀 NBA : Cleveland Cavaliers 🇺🇸 vs Detroit Pistons 🇺🇸 (00:30)" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/Cleveland_Cavaliers_vs_Detroit_Pistons.png" group-title="Eventi Live DLHD",NBA Basketball 🏀 | 🏀 NBA : Cleveland Cavaliers 🇺🇸 vs Detroit Pistons 🇺🇸 (00:30)
+https://thedaddy.li/watch.php?id=4070
+
+#EXTINF:-1 tvg-id="nbaclevelandcavaliersvsdetroitpistons" x-event-date="2026-12-19" tvg-name="NBA Basketball 🏀 | 🏀 NBA : Cleveland Cavaliers 🇺🇸 vs Detroit Pistons 🇺🇸 (00:30)" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/Cleveland_Cavaliers_vs_Detroit_Pistons.png" group-title="Eventi Live DLHD",NBA Basketball 🏀 | 🏀 NBA : Cleveland Cavaliers 🇺🇸 vs Detroit Pistons 🇺🇸 (00:30)
+https://thedaddy.li/watch.php?id=5016
+
 #EXTINF:-1 tvg-id="nbalaclippersvsmiamiheat" x-event-date="2026-12-19" tvg-name="NBA Basketball 🏀 | 🏀 NBA : LA Clippers 🇺🇸 vs Miami Heat 🇺🇸 (01:00)" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/LA_Clippers_vs_Miami_Heat.png" group-title="Eventi Live DLHD",NBA Basketball 🏀 | 🏀 NBA : LA Clippers 🇺🇸 vs Miami Heat 🇺🇸 (01:00)
 https://thedaddy.li/watch.php?id=7
+
+#EXTINF:-1 tvg-id="nbalaclippersvsmiamiheat" x-event-date="2026-12-19" tvg-name="NBA Basketball 🏀 | 🏀 NBA : LA Clippers 🇺🇸 vs Miami Heat 🇺🇸 (01:00)" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/LA_Clippers_vs_Miami_Heat.png" group-title="Eventi Live DLHD",NBA Basketball 🏀 | 🏀 NBA : LA Clippers 🇺🇸 vs Miami Heat 🇺🇸 (01:00)
+https://thedaddy.li/watch.php?id=1220
+
+#EXTINF:-1 tvg-id="nbalaclippersvsmiamiheat" x-event-date="2026-12-19" tvg-name="NBA Basketball 🏀 | 🏀 NBA : LA Clippers 🇺🇸 vs Miami Heat 🇺🇸 (01:00)" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/LA_Clippers_vs_Miami_Heat.png" group-title="Eventi Live DLHD",NBA Basketball 🏀 | 🏀 NBA : LA Clippers 🇺🇸 vs Miami Heat 🇺🇸 (01:00)
+https://thedaddy.li/watch.php?id=4071
+
+#EXTINF:-1 tvg-id="nbalaclippersvsmiamiheat" x-event-date="2026-12-19" tvg-name="NBA Basketball 🏀 | 🏀 NBA : LA Clippers 🇺🇸 vs Miami Heat 🇺🇸 (01:00)" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/LA_Clippers_vs_Miami_Heat.png" group-title="Eventi Live DLHD",NBA Basketball 🏀 | 🏀 NBA : LA Clippers 🇺🇸 vs Miami Heat 🇺🇸 (01:00)
+https://thedaddy.li/watch.php?id=5017
 
 #EXTINF:-1 tvg-id="nbahoustonrocketsvsmemphisgrizzlies" x-event-date="2026-12-19" tvg-name="NBA Basketball 🏀 | 🏀 NBA : Houston Rockets 🇺🇸 vs Memphis Grizzlies 🇺🇸 (01:00)" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/Houston_Rockets_vs_Memphis_Grizzlies.png" group-title="Eventi Live DLHD",NBA Basketball 🏀 | 🏀 NBA : Houston Rockets 🇺🇸 vs Memphis Grizzlies 🇺🇸 (01:00)
 https://thedaddy.li/watch.php?id=8
 
 #EXTINF:-1 tvg-id="nbahoustonrocketsvsmemphisgrizzlies" x-event-date="2026-12-19" tvg-name="NBA Basketball 🏀 | 🏀 NBA : Houston Rockets 🇺🇸 vs Memphis Grizzlies 🇺🇸 (01:00)" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/Houston_Rockets_vs_Memphis_Grizzlies.png" group-title="Eventi Live DLHD",NBA Basketball 🏀 | 🏀 NBA : Houston Rockets 🇺🇸 vs Memphis Grizzlies 🇺🇸 (01:00)
+https://thedaddy.li/watch.php?id=1221
+
+#EXTINF:-1 tvg-id="nbahoustonrocketsvsmemphisgrizzlies" x-event-date="2026-12-19" tvg-name="NBA Basketball 🏀 | 🏀 NBA : Houston Rockets 🇺🇸 vs Memphis Grizzlies 🇺🇸 (01:00)" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/Houston_Rockets_vs_Memphis_Grizzlies.png" group-title="Eventi Live DLHD",NBA Basketball 🏀 | 🏀 NBA : Houston Rockets 🇺🇸 vs Memphis Grizzlies 🇺🇸 (01:00)
 https://thedaddy.li/watch.php?id=921
+
+#EXTINF:-1 tvg-id="nbahoustonrocketsvsmemphisgrizzlies" x-event-date="2026-12-19" tvg-name="NBA Basketball 🏀 | 🏀 NBA : Houston Rockets 🇺🇸 vs Memphis Grizzlies 🇺🇸 (01:00)" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/Houston_Rockets_vs_Memphis_Grizzlies.png" group-title="Eventi Live DLHD",NBA Basketball 🏀 | 🏀 NBA : Houston Rockets 🇺🇸 vs Memphis Grizzlies 🇺🇸 (01:00)
+https://thedaddy.li/watch.php?id=4072
+
+#EXTINF:-1 tvg-id="nbahoustonrocketsvsmemphisgrizzlies" x-event-date="2026-12-19" tvg-name="NBA Basketball 🏀 | 🏀 NBA : Houston Rockets 🇺🇸 vs Memphis Grizzlies 🇺🇸 (01:00)" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/Houston_Rockets_vs_Memphis_Grizzlies.png" group-title="Eventi Live DLHD",NBA Basketball 🏀 | 🏀 NBA : Houston Rockets 🇺🇸 vs Memphis Grizzlies 🇺🇸 (01:00)
+https://thedaddy.li/watch.php?id=5018
 
 #EXTINF:-1 tvg-id="nbaphoenixsunsvsmilwaukeebucks" x-event-date="2026-12-19" tvg-name="NBA Basketball 🏀 | 🏀 NBA : Phoenix Suns 🇺🇸 vs Milwaukee Bucks 🇺🇸 (01:00)" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/Phoenix_Suns_vs_Milwaukee_Bucks.png" group-title="Eventi Live DLHD",NBA Basketball 🏀 | 🏀 NBA : Phoenix Suns 🇺🇸 vs Milwaukee Bucks 🇺🇸 (01:00)
 https://thedaddy.li/watch.php?id=9
 
+#EXTINF:-1 tvg-id="nbaphoenixsunsvsmilwaukeebucks" x-event-date="2026-12-19" tvg-name="NBA Basketball 🏀 | 🏀 NBA : Phoenix Suns 🇺🇸 vs Milwaukee Bucks 🇺🇸 (01:00)" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/Phoenix_Suns_vs_Milwaukee_Bucks.png" group-title="Eventi Live DLHD",NBA Basketball 🏀 | 🏀 NBA : Phoenix Suns 🇺🇸 vs Milwaukee Bucks 🇺🇸 (01:00)
+https://thedaddy.li/watch.php?id=1219
+
+#EXTINF:-1 tvg-id="nbaphoenixsunsvsmilwaukeebucks" x-event-date="2026-12-19" tvg-name="NBA Basketball 🏀 | 🏀 NBA : Phoenix Suns 🇺🇸 vs Milwaukee Bucks 🇺🇸 (01:00)" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/Phoenix_Suns_vs_Milwaukee_Bucks.png" group-title="Eventi Live DLHD",NBA Basketball 🏀 | 🏀 NBA : Phoenix Suns 🇺🇸 vs Milwaukee Bucks 🇺🇸 (01:00)
+https://thedaddy.li/watch.php?id=4073
+
+#EXTINF:-1 tvg-id="nbaphoenixsunsvsmilwaukeebucks" x-event-date="2026-12-19" tvg-name="NBA Basketball 🏀 | 🏀 NBA : Phoenix Suns 🇺🇸 vs Milwaukee Bucks 🇺🇸 (01:00)" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/Phoenix_Suns_vs_Milwaukee_Bucks.png" group-title="Eventi Live DLHD",NBA Basketball 🏀 | 🏀 NBA : Phoenix Suns 🇺🇸 vs Milwaukee Bucks 🇺🇸 (01:00)
+https://thedaddy.li/watch.php?id=5019
+
 #EXTINF:-1 tvg-id="nbalosangeleslakersvsminnesotatimberwolves" x-event-date="2026-12-19" tvg-name="NBA Basketball 🏀 | 🏀 NBA : Los Angeles Lakers 🇺🇸 vs Minnesota Timberwolves 🇺🇸 (01:00)" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/Los_Angeles_Lakers_vs_Minnesota_Timberwolves.png" group-title="Eventi Live DLHD",NBA Basketball 🏀 | 🏀 NBA : Los Angeles Lakers 🇺🇸 vs Minnesota Timberwolves 🇺🇸 (01:00)
 https://thedaddy.li/watch.php?id=10
+
+#EXTINF:-1 tvg-id="nbalosangeleslakersvsminnesotatimberwolves" x-event-date="2026-12-19" tvg-name="NBA Basketball 🏀 | 🏀 NBA : Los Angeles Lakers 🇺🇸 vs Minnesota Timberwolves 🇺🇸 (01:00)" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/Los_Angeles_Lakers_vs_Minnesota_Timberwolves.png" group-title="Eventi Live DLHD",NBA Basketball 🏀 | 🏀 NBA : Los Angeles Lakers 🇺🇸 vs Minnesota Timberwolves 🇺🇸 (01:00)
+https://thedaddy.li/watch.php?id=1218
 
 #EXTINF:-1 tvg-id="nbalosangeleslakersvsminnesotatimberwolves" x-event-date="2026-12-19" tvg-name="NBA Basketball 🏀 | 🏀 NBA : Los Angeles Lakers 🇺🇸 vs Minnesota Timberwolves 🇺🇸 (01:00)" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/Los_Angeles_Lakers_vs_Minnesota_Timberwolves.png" group-title="Eventi Live DLHD",NBA Basketball 🏀 | 🏀 NBA : Los Angeles Lakers 🇺🇸 vs Minnesota Timberwolves 🇺🇸 (01:00)
 https://thedaddy.li/watch.php?id=982
@@ -1586,17 +1706,41 @@ https://thedaddy.li/watch.php?id=982
 #EXTINF:-1 tvg-id="nbalosangeleslakersvsminnesotatimberwolves" x-event-date="2026-12-19" tvg-name="NBA Basketball 🏀 | 🏀 NBA : Los Angeles Lakers 🇺🇸 vs Minnesota Timberwolves 🇺🇸 (01:00)" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/Los_Angeles_Lakers_vs_Minnesota_Timberwolves.png" group-title="Eventi Live DLHD",NBA Basketball 🏀 | 🏀 NBA : Los Angeles Lakers 🇺🇸 vs Minnesota Timberwolves 🇺🇸 (01:00)
 https://thedaddy.li/watch.php?id=128
 
+#EXTINF:-1 tvg-id="nbalosangeleslakersvsminnesotatimberwolves" x-event-date="2026-12-19" tvg-name="NBA Basketball 🏀 | 🏀 NBA : Los Angeles Lakers 🇺🇸 vs Minnesota Timberwolves 🇺🇸 (01:00)" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/Los_Angeles_Lakers_vs_Minnesota_Timberwolves.png" group-title="Eventi Live DLHD",NBA Basketball 🏀 | 🏀 NBA : Los Angeles Lakers 🇺🇸 vs Minnesota Timberwolves 🇺🇸 (01:00)
+https://thedaddy.li/watch.php?id=4074
+
+#EXTINF:-1 tvg-id="nbalosangeleslakersvsminnesotatimberwolves" x-event-date="2026-12-19" tvg-name="NBA Basketball 🏀 | 🏀 NBA : Los Angeles Lakers 🇺🇸 vs Minnesota Timberwolves 🇺🇸 (01:00)" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/Los_Angeles_Lakers_vs_Minnesota_Timberwolves.png" group-title="Eventi Live DLHD",NBA Basketball 🏀 | 🏀 NBA : Los Angeles Lakers 🇺🇸 vs Minnesota Timberwolves 🇺🇸 (01:00)
+https://thedaddy.li/watch.php?id=5020
+
 #EXTINF:-1 tvg-id="nbasacramentokingsvsneworleanspelicans" x-event-date="2026-12-19" tvg-name="NBA Basketball 🏀 | 🏀 NBA : Sacramento Kings 🇺🇸 vs New Orleans Pelicans 🇺🇸 (01:00)" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/Sacramento_Kings_vs_New_Orleans_Pelicans.png" group-title="Eventi Live DLHD",NBA Basketball 🏀 | 🏀 NBA : Sacramento Kings 🇺🇸 vs New Orleans Pelicans 🇺🇸 (01:00)
 https://thedaddy.li/watch.php?id=11
 
 #EXTINF:-1 tvg-id="nbasacramentokingsvsneworleanspelicans" x-event-date="2026-12-19" tvg-name="NBA Basketball 🏀 | 🏀 NBA : Sacramento Kings 🇺🇸 vs New Orleans Pelicans 🇺🇸 (01:00)" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/Sacramento_Kings_vs_New_Orleans_Pelicans.png" group-title="Eventi Live DLHD",NBA Basketball 🏀 | 🏀 NBA : Sacramento Kings 🇺🇸 vs New Orleans Pelicans 🇺🇸 (01:00)
+https://thedaddy.li/watch.php?id=1217
+
+#EXTINF:-1 tvg-id="nbasacramentokingsvsneworleanspelicans" x-event-date="2026-12-19" tvg-name="NBA Basketball 🏀 | 🏀 NBA : Sacramento Kings 🇺🇸 vs New Orleans Pelicans 🇺🇸 (01:00)" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/Sacramento_Kings_vs_New_Orleans_Pelicans.png" group-title="Eventi Live DLHD",NBA Basketball 🏀 | 🏀 NBA : Sacramento Kings 🇺🇸 vs New Orleans Pelicans 🇺🇸 (01:00)
 https://thedaddy.li/watch.php?id=755
+
+#EXTINF:-1 tvg-id="nbasacramentokingsvsneworleanspelicans" x-event-date="2026-12-19" tvg-name="NBA Basketball 🏀 | 🏀 NBA : Sacramento Kings 🇺🇸 vs New Orleans Pelicans 🇺🇸 (01:00)" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/Sacramento_Kings_vs_New_Orleans_Pelicans.png" group-title="Eventi Live DLHD",NBA Basketball 🏀 | 🏀 NBA : Sacramento Kings 🇺🇸 vs New Orleans Pelicans 🇺🇸 (01:00)
+https://thedaddy.li/watch.php?id=4075
+
+#EXTINF:-1 tvg-id="nbasacramentokingsvsneworleanspelicans" x-event-date="2026-12-19" tvg-name="NBA Basketball 🏀 | 🏀 NBA : Sacramento Kings 🇺🇸 vs New Orleans Pelicans 🇺🇸 (01:00)" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/Sacramento_Kings_vs_New_Orleans_Pelicans.png" group-title="Eventi Live DLHD",NBA Basketball 🏀 | 🏀 NBA : Sacramento Kings 🇺🇸 vs New Orleans Pelicans 🇺🇸 (01:00)
+https://thedaddy.li/watch.php?id=5021
 
 #EXTINF:-1 tvg-id="nbachicagobullsvssanantoniospurs" x-event-date="2026-12-19" tvg-name="NBA Basketball 🏀 | 🏀 NBA : Chicago Bulls 🇺🇸 vs San Antonio Spurs 🇺🇸 (01:00)" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/Chicago_Bulls_vs_San_Antonio_Spurs.png" group-title="Eventi Live DLHD",NBA Basketball 🏀 | 🏀 NBA : Chicago Bulls 🇺🇸 vs San Antonio Spurs 🇺🇸 (01:00)
 https://thedaddy.li/watch.php?id=12
 
 #EXTINF:-1 tvg-id="nbachicagobullsvssanantoniospurs" x-event-date="2026-12-19" tvg-name="NBA Basketball 🏀 | 🏀 NBA : Chicago Bulls 🇺🇸 vs San Antonio Spurs 🇺🇸 (01:00)" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/Chicago_Bulls_vs_San_Antonio_Spurs.png" group-title="Eventi Live DLHD",NBA Basketball 🏀 | 🏀 NBA : Chicago Bulls 🇺🇸 vs San Antonio Spurs 🇺🇸 (01:00)
+https://thedaddy.li/watch.php?id=1216
+
+#EXTINF:-1 tvg-id="nbachicagobullsvssanantoniospurs" x-event-date="2026-12-19" tvg-name="NBA Basketball 🏀 | 🏀 NBA : Chicago Bulls 🇺🇸 vs San Antonio Spurs 🇺🇸 (01:00)" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/Chicago_Bulls_vs_San_Antonio_Spurs.png" group-title="Eventi Live DLHD",NBA Basketball 🏀 | 🏀 NBA : Chicago Bulls 🇺🇸 vs San Antonio Spurs 🇺🇸 (01:00)
 https://thedaddy.li/watch.php?id=776
+
+#EXTINF:-1 tvg-id="nbachicagobullsvssanantoniospurs" x-event-date="2026-12-19" tvg-name="NBA Basketball 🏀 | 🏀 NBA : Chicago Bulls 🇺🇸 vs San Antonio Spurs 🇺🇸 (01:00)" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/Chicago_Bulls_vs_San_Antonio_Spurs.png" group-title="Eventi Live DLHD",NBA Basketball 🏀 | 🏀 NBA : Chicago Bulls 🇺🇸 vs San Antonio Spurs 🇺🇸 (01:00)
+https://thedaddy.li/watch.php?id=4076
+
+#EXTINF:-1 tvg-id="nbachicagobullsvssanantoniospurs" x-event-date="2026-12-19" tvg-name="NBA Basketball 🏀 | 🏀 NBA : Chicago Bulls 🇺🇸 vs San Antonio Spurs 🇺🇸 (01:00)" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/Chicago_Bulls_vs_San_Antonio_Spurs.png" group-title="Eventi Live DLHD",NBA Basketball 🏀 | 🏀 NBA : Chicago Bulls 🇺🇸 vs San Antonio Spurs 🇺🇸 (01:00)
+https://thedaddy.li/watch.php?id=5022
 
 #EXTINF:-1 tvg-id="ncaafloridaatlanticvsloyolachicago" x-event-date="2026-12-18" tvg-name="NCAAB Basketball 🏀 | 🏀 NCAA : Florida Atlantic 🇺🇸 vs Loyola Chicago 🇺🇸 (19:00)" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/Florida_Atlantic_vs_Loyola_Chicago.png" group-title="Eventi Live DLHD",NCAAB Basketball 🏀 | 🏀 NCAA : Florida Atlantic 🇺🇸 vs Loyola Chicago 🇺🇸 (19:00)
 https://thedaddy.li/watch.php?id=308
@@ -1988,10 +2132,10 @@ https://thedaddy.li/watch.php?id=555
 #EXTINF:-1 tvg-id="americasdayattheraces" x-event-date="2026-12-18" tvg-name="Horse Racing 🏇 | 🏇 America's Day At the Races (17:00)" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/evento_America_s_Day_At_the_Races.png" group-title="Eventi Live DLHD",Horse Racing 🏇 | 🏇 America's Day At the Races (17:00)
 https://thedaddy.li/watch.php?id=758
 
-#EXTINF:-1 tvg-id="russiakhlmhl" x-event-date="2026-12-18" tvg-name="KHL/MHL Ice Hockey 🏒 | Russia KHL/MHL (19:29)" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/evento_Russia_KHL_MHL.png" group-title="Eventi Live DLHD",KHL/MHL Ice Hockey 🏒 | Russia KHL/MHL (19:29)
+#EXTINF:-1 tvg-id="russiakhlmhl" x-event-date="2026-12-18" tvg-name="KHL/MHL Ice Hockey 🏒 | Russia KHL/MHL (23:30)" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/evento_Russia_KHL_MHL.png" group-title="Eventi Live DLHD",KHL/MHL Ice Hockey 🏒 | Russia KHL/MHL (23:30)
 https://thedaddy.li/watch.php?id=938
 
-#EXTINF:-1 tvg-id="russiakhlmhl" x-event-date="2026-12-18" tvg-name="KHL/MHL Ice Hockey 🏒 | Russia KHL/MHL (19:29)" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/evento_Russia_KHL_MHL.png" group-title="Eventi Live DLHD",KHL/MHL Ice Hockey 🏒 | Russia KHL/MHL (19:29)
+#EXTINF:-1 tvg-id="russiakhlmhl" x-event-date="2026-12-18" tvg-name="KHL/MHL Ice Hockey 🏒 | Russia KHL/MHL (23:30)" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/evento_Russia_KHL_MHL.png" group-title="Eventi Live DLHD",KHL/MHL Ice Hockey 🏒 | Russia KHL/MHL (23:30)
 https://thedaddy.li/watch.php?id=939
 
 #EXTINF:-1 tvg-id="slovakiaextraligamshkzilinavsduklatrencin" x-event-date="2026-12-18" tvg-name="Ice Hockey 🏒 | 🏒 Slovakia, Extraliga : MSHK Zilina 🇸🇰 vs Dukla Trencin 🇸🇰 (16:30)" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/MSHK_Zilina_vs_Dukla_Trencin.png" group-title="Eventi Live DLHD",Ice Hockey 🏒 | 🏒 Slovakia, Extraliga : MSHK Zilina 🇸🇰 vs Dukla Trencin 🇸🇰 (16:30)
@@ -2178,10 +2322,19 @@ https://thedaddy.li/watch.php?id=82
 https://thedaddy.li/watch.php?id=13
 
 #EXTINF:-1 tvg-id="nhlnashvillepredatorsvsnewyorkrangers" x-event-date="2026-12-19" tvg-name="NHL Ice Hockey 🏒 | 🏒 NHL : Nashville Predators 🇺🇸 vs New York Rangers 🇺🇸 (00:00)" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/Nashville_Predators_vs_New_York_Rangers.png" group-title="Eventi Live DLHD",NHL Ice Hockey 🏒 | 🏒 NHL : Nashville Predators 🇺🇸 vs New York Rangers 🇺🇸 (00:00)
+https://thedaddy.li/watch.php?id=1204
+
+#EXTINF:-1 tvg-id="nhlnashvillepredatorsvsnewyorkrangers" x-event-date="2026-12-19" tvg-name="NHL Ice Hockey 🏒 | 🏒 NHL : Nashville Predators 🇺🇸 vs New York Rangers 🇺🇸 (00:00)" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/Nashville_Predators_vs_New_York_Rangers.png" group-title="Eventi Live DLHD",NHL Ice Hockey 🏒 | 🏒 NHL : Nashville Predators 🇺🇸 vs New York Rangers 🇺🇸 (00:00)
 https://thedaddy.li/watch.php?id=572
+
+#EXTINF:-1 tvg-id="nhlnashvillepredatorsvsnewyorkrangers" x-event-date="2026-12-19" tvg-name="NHL Ice Hockey 🏒 | 🏒 NHL : Nashville Predators 🇺🇸 vs New York Rangers 🇺🇸 (00:00)" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/Nashville_Predators_vs_New_York_Rangers.png" group-title="Eventi Live DLHD",NHL Ice Hockey 🏒 | 🏒 NHL : Nashville Predators 🇺🇸 vs New York Rangers 🇺🇸 (00:00)
+https://thedaddy.li/watch.php?id=4051
 
 #EXTINF:-1 tvg-id="nhldetroitredwingsvsphiladelphiaflyers" x-event-date="2026-12-19" tvg-name="NHL Ice Hockey 🏒 | 🏒 NHL : Detroit Red Wings 🇺🇸 vs Philadelphia Flyers 🇺🇸 (00:00)" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/Detroit_Red_Wings_vs_Philadelphia_Flyers.png" group-title="Eventi Live DLHD",NHL Ice Hockey 🏒 | 🏒 NHL : Detroit Red Wings 🇺🇸 vs Philadelphia Flyers 🇺🇸 (00:00)
 https://thedaddy.li/watch.php?id=14
+
+#EXTINF:-1 tvg-id="nhldetroitredwingsvsphiladelphiaflyers" x-event-date="2026-12-19" tvg-name="NHL Ice Hockey 🏒 | 🏒 NHL : Detroit Red Wings 🇺🇸 vs Philadelphia Flyers 🇺🇸 (00:00)" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/Detroit_Red_Wings_vs_Philadelphia_Flyers.png" group-title="Eventi Live DLHD",NHL Ice Hockey 🏒 | 🏒 NHL : Detroit Red Wings 🇺🇸 vs Philadelphia Flyers 🇺🇸 (00:00)
+https://thedaddy.li/watch.php?id=1203
 
 #EXTINF:-1 tvg-id="nhldetroitredwingsvsphiladelphiaflyers" x-event-date="2026-12-19" tvg-name="NHL Ice Hockey 🏒 | 🏒 NHL : Detroit Red Wings 🇺🇸 vs Philadelphia Flyers 🇺🇸 (00:00)" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/Detroit_Red_Wings_vs_Philadelphia_Flyers.png" group-title="Eventi Live DLHD",NHL Ice Hockey 🏒 | 🏒 NHL : Detroit Red Wings 🇺🇸 vs Philadelphia Flyers 🇺🇸 (00:00)
 https://thedaddy.li/watch.php?id=550
@@ -2204,8 +2357,14 @@ https://thedaddy.li/watch.php?id=557
 #EXTINF:-1 tvg-id="nhldetroitredwingsvsphiladelphiaflyers" x-event-date="2026-12-19" tvg-name="NHL Ice Hockey 🏒 | 🏒 NHL : Detroit Red Wings 🇺🇸 vs Philadelphia Flyers 🇺🇸 (00:00)" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/Detroit_Red_Wings_vs_Philadelphia_Flyers.png" group-title="Eventi Live DLHD",NHL Ice Hockey 🏒 | 🏒 NHL : Detroit Red Wings 🇺🇸 vs Philadelphia Flyers 🇺🇸 (00:00)
 https://thedaddy.li/watch.php?id=20
 
+#EXTINF:-1 tvg-id="nhldetroitredwingsvsphiladelphiaflyers" x-event-date="2026-12-19" tvg-name="NHL Ice Hockey 🏒 | 🏒 NHL : Detroit Red Wings 🇺🇸 vs Philadelphia Flyers 🇺🇸 (00:00)" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/Detroit_Red_Wings_vs_Philadelphia_Flyers.png" group-title="Eventi Live DLHD",NHL Ice Hockey 🏒 | 🏒 NHL : Detroit Red Wings 🇺🇸 vs Philadelphia Flyers 🇺🇸 (00:00)
+https://thedaddy.li/watch.php?id=4052
+
 #EXTINF:-1 tvg-id="nhlseattlekrakenvspittsburghpenguins" x-event-date="2026-12-19" tvg-name="NHL Ice Hockey 🏒 | 🏒 NHL : Seattle Kraken 🇺🇸 vs Pittsburgh Penguins 🇺🇸 (00:00)" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/Seattle_Kraken_vs_Pittsburgh_Penguins.png" group-title="Eventi Live DLHD",NHL Ice Hockey 🏒 | 🏒 NHL : Seattle Kraken 🇺🇸 vs Pittsburgh Penguins 🇺🇸 (00:00)
 https://thedaddy.li/watch.php?id=15
+
+#EXTINF:-1 tvg-id="nhlseattlekrakenvspittsburghpenguins" x-event-date="2026-12-19" tvg-name="NHL Ice Hockey 🏒 | 🏒 NHL : Seattle Kraken 🇺🇸 vs Pittsburgh Penguins 🇺🇸 (00:00)" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/Seattle_Kraken_vs_Pittsburgh_Penguins.png" group-title="Eventi Live DLHD",NHL Ice Hockey 🏒 | 🏒 NHL : Seattle Kraken 🇺🇸 vs Pittsburgh Penguins 🇺🇸 (00:00)
+https://thedaddy.li/watch.php?id=1202
 
 #EXTINF:-1 tvg-id="nhlseattlekrakenvspittsburghpenguins" x-event-date="2026-12-19" tvg-name="NHL Ice Hockey 🏒 | 🏒 NHL : Seattle Kraken 🇺🇸 vs Pittsburgh Penguins 🇺🇸 (00:00)" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/Seattle_Kraken_vs_Pittsburgh_Penguins.png" group-title="Eventi Live DLHD",NHL Ice Hockey 🏒 | 🏒 NHL : Seattle Kraken 🇺🇸 vs Pittsburgh Penguins 🇺🇸 (00:00)
 https://thedaddy.li/watch.php?id=408
@@ -2213,8 +2372,14 @@ https://thedaddy.li/watch.php?id=408
 #EXTINF:-1 tvg-id="nhlseattlekrakenvspittsburghpenguins" x-event-date="2026-12-19" tvg-name="NHL Ice Hockey 🏒 | 🏒 NHL : Seattle Kraken 🇺🇸 vs Pittsburgh Penguins 🇺🇸 (00:00)" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/Seattle_Kraken_vs_Pittsburgh_Penguins.png" group-title="Eventi Live DLHD",NHL Ice Hockey 🏒 | 🏒 NHL : Seattle Kraken 🇺🇸 vs Pittsburgh Penguins 🇺🇸 (00:00)
 https://thedaddy.li/watch.php?id=922
 
+#EXTINF:-1 tvg-id="nhlseattlekrakenvspittsburghpenguins" x-event-date="2026-12-19" tvg-name="NHL Ice Hockey 🏒 | 🏒 NHL : Seattle Kraken 🇺🇸 vs Pittsburgh Penguins 🇺🇸 (00:00)" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/Seattle_Kraken_vs_Pittsburgh_Penguins.png" group-title="Eventi Live DLHD",NHL Ice Hockey 🏒 | 🏒 NHL : Seattle Kraken 🇺🇸 vs Pittsburgh Penguins 🇺🇸 (00:00)
+https://thedaddy.li/watch.php?id=4053
+
 #EXTINF:-1 tvg-id="nhlmontrealcanadiensvsbuffalosabres" x-event-date="2026-12-19" tvg-name="NHL Ice Hockey 🏒 | 🏒 NHL : Montreal Canadiens 🇨🇦 vs Buffalo Sabres 🇺🇸 (00:30)" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/Montreal_Canadiens_vs_Buffalo_Sabres.png" group-title="Eventi Live DLHD",NHL Ice Hockey 🏒 | 🏒 NHL : Montreal Canadiens 🇨🇦 vs Buffalo Sabres 🇺🇸 (00:30)
 https://thedaddy.li/watch.php?id=16
+
+#EXTINF:-1 tvg-id="nhlmontrealcanadiensvsbuffalosabres" x-event-date="2026-12-19" tvg-name="NHL Ice Hockey 🏒 | 🏒 NHL : Montreal Canadiens 🇨🇦 vs Buffalo Sabres 🇺🇸 (00:30)" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/Montreal_Canadiens_vs_Buffalo_Sabres.png" group-title="Eventi Live DLHD",NHL Ice Hockey 🏒 | 🏒 NHL : Montreal Canadiens 🇨🇦 vs Buffalo Sabres 🇺🇸 (00:30)
+https://thedaddy.li/watch.php?id=1208
 
 #EXTINF:-1 tvg-id="nhlmontrealcanadiensvsbuffalosabres" x-event-date="2026-12-19" tvg-name="NHL Ice Hockey 🏒 | 🏒 NHL : Montreal Canadiens 🇨🇦 vs Buffalo Sabres 🇺🇸 (00:30)" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/Montreal_Canadiens_vs_Buffalo_Sabres.png" group-title="Eventi Live DLHD",NHL Ice Hockey 🏒 | 🏒 NHL : Montreal Canadiens 🇨🇦 vs Buffalo Sabres 🇺🇸 (00:30)
 https://thedaddy.li/watch.php?id=112
@@ -2225,20 +2390,35 @@ https://thedaddy.li/watch.php?id=839
 #EXTINF:-1 tvg-id="nhlmontrealcanadiensvsbuffalosabres" x-event-date="2026-12-19" tvg-name="NHL Ice Hockey 🏒 | 🏒 NHL : Montreal Canadiens 🇨🇦 vs Buffalo Sabres 🇺🇸 (00:30)" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/Montreal_Canadiens_vs_Buffalo_Sabres.png" group-title="Eventi Live DLHD",NHL Ice Hockey 🏒 | 🏒 NHL : Montreal Canadiens 🇨🇦 vs Buffalo Sabres 🇺🇸 (00:30)
 https://thedaddy.li/watch.php?id=21
 
+#EXTINF:-1 tvg-id="nhlmontrealcanadiensvsbuffalosabres" x-event-date="2026-12-19" tvg-name="NHL Ice Hockey 🏒 | 🏒 NHL : Montreal Canadiens 🇨🇦 vs Buffalo Sabres 🇺🇸 (00:30)" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/Montreal_Canadiens_vs_Buffalo_Sabres.png" group-title="Eventi Live DLHD",NHL Ice Hockey 🏒 | 🏒 NHL : Montreal Canadiens 🇨🇦 vs Buffalo Sabres 🇺🇸 (00:30)
+https://thedaddy.li/watch.php?id=4054
+
 #EXTINF:-1 tvg-id="nhlanaheimducksvsminnesotawild" x-event-date="2026-12-19" tvg-name="NHL Ice Hockey 🏒 | 🏒 NHL : Anaheim Ducks 🇺🇸 vs Minnesota Wild 🇺🇸 (01:00)" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/Anaheim_Ducks_vs_Minnesota_Wild.png" group-title="Eventi Live DLHD",NHL Ice Hockey 🏒 | 🏒 NHL : Anaheim Ducks 🇺🇸 vs Minnesota Wild 🇺🇸 (01:00)
 https://thedaddy.li/watch.php?id=17
 
 #EXTINF:-1 tvg-id="nhlanaheimducksvsminnesotawild" x-event-date="2026-12-19" tvg-name="NHL Ice Hockey 🏒 | 🏒 NHL : Anaheim Ducks 🇺🇸 vs Minnesota Wild 🇺🇸 (01:00)" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/Anaheim_Ducks_vs_Minnesota_Wild.png" group-title="Eventi Live DLHD",NHL Ice Hockey 🏒 | 🏒 NHL : Anaheim Ducks 🇺🇸 vs Minnesota Wild 🇺🇸 (01:00)
+https://thedaddy.li/watch.php?id=1214
+
+#EXTINF:-1 tvg-id="nhlanaheimducksvsminnesotawild" x-event-date="2026-12-19" tvg-name="NHL Ice Hockey 🏒 | 🏒 NHL : Anaheim Ducks 🇺🇸 vs Minnesota Wild 🇺🇸 (01:00)" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/Anaheim_Ducks_vs_Minnesota_Wild.png" group-title="Eventi Live DLHD",NHL Ice Hockey 🏒 | 🏒 NHL : Anaheim Ducks 🇺🇸 vs Minnesota Wild 🇺🇸 (01:00)
 https://thedaddy.li/watch.php?id=22
+
+#EXTINF:-1 tvg-id="nhlanaheimducksvsminnesotawild" x-event-date="2026-12-19" tvg-name="NHL Ice Hockey 🏒 | 🏒 NHL : Anaheim Ducks 🇺🇸 vs Minnesota Wild 🇺🇸 (01:00)" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/Anaheim_Ducks_vs_Minnesota_Wild.png" group-title="Eventi Live DLHD",NHL Ice Hockey 🏒 | 🏒 NHL : Anaheim Ducks 🇺🇸 vs Minnesota Wild 🇺🇸 (01:00)
+https://thedaddy.li/watch.php?id=4055
 
 #EXTINF:-1 tvg-id="nhlcarolinahurricanesvscoloradoavalanche" x-event-date="2026-12-19" tvg-name="NHL Ice Hockey 🏒 | 🏒 NHL : Carolina Hurricanes 🇺🇸 vs Colorado Avalanche 🇺🇸 (02:00)" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/Carolina_Hurricanes_vs_Colorado_Avalanche.png" group-title="Eventi Live DLHD",NHL Ice Hockey 🏒 | 🏒 NHL : Carolina Hurricanes 🇺🇸 vs Colorado Avalanche 🇺🇸 (02:00)
 https://thedaddy.li/watch.php?id=18
+
+#EXTINF:-1 tvg-id="nhlcarolinahurricanesvscoloradoavalanche" x-event-date="2026-12-19" tvg-name="NHL Ice Hockey 🏒 | 🏒 NHL : Carolina Hurricanes 🇺🇸 vs Colorado Avalanche 🇺🇸 (02:00)" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/Carolina_Hurricanes_vs_Colorado_Avalanche.png" group-title="Eventi Live DLHD",NHL Ice Hockey 🏒 | 🏒 NHL : Carolina Hurricanes 🇺🇸 vs Colorado Avalanche 🇺🇸 (02:00)
+https://thedaddy.li/watch.php?id=1222
 
 #EXTINF:-1 tvg-id="nhlcarolinahurricanesvscoloradoavalanche" x-event-date="2026-12-19" tvg-name="NHL Ice Hockey 🏒 | 🏒 NHL : Carolina Hurricanes 🇺🇸 vs Colorado Avalanche 🇺🇸 (02:00)" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/Carolina_Hurricanes_vs_Colorado_Avalanche.png" group-title="Eventi Live DLHD",NHL Ice Hockey 🏒 | 🏒 NHL : Carolina Hurricanes 🇺🇸 vs Colorado Avalanche 🇺🇸 (02:00)
 https://thedaddy.li/watch.php?id=923
 
 #EXTINF:-1 tvg-id="nhlcarolinahurricanesvscoloradoavalanche" x-event-date="2026-12-19" tvg-name="NHL Ice Hockey 🏒 | 🏒 NHL : Carolina Hurricanes 🇺🇸 vs Colorado Avalanche 🇺🇸 (02:00)" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/Carolina_Hurricanes_vs_Colorado_Avalanche.png" group-title="Eventi Live DLHD",NHL Ice Hockey 🏒 | 🏒 NHL : Carolina Hurricanes 🇺🇸 vs Colorado Avalanche 🇺🇸 (02:00)
 https://thedaddy.li/watch.php?id=1021
+
+#EXTINF:-1 tvg-id="nhlcarolinahurricanesvscoloradoavalanche" x-event-date="2026-12-19" tvg-name="NHL Ice Hockey 🏒 | 🏒 NHL : Carolina Hurricanes 🇺🇸 vs Colorado Avalanche 🇺🇸 (02:00)" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/Carolina_Hurricanes_vs_Colorado_Avalanche.png" group-title="Eventi Live DLHD",NHL Ice Hockey 🏒 | 🏒 NHL : Carolina Hurricanes 🇺🇸 vs Colorado Avalanche 🇺🇸 (02:00)
+https://thedaddy.li/watch.php?id=4056
 
 #EXTINF:-1 tvg-id="nhlnewyorkislandersvsvegasgoldenknights" x-event-date="2026-12-19" tvg-name="NHL Ice Hockey 🏒 | 🏒 NHL : New York Islanders 🇺🇸 vs Vegas Golden Knights 🇺🇸 (03:00)" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/New_York_Islanders_vs_Vegas_Golden_Knights.png" group-title="Eventi Live DLHD",NHL Ice Hockey 🏒 | 🏒 NHL : New York Islanders 🇺🇸 vs Vegas Golden Knights 🇺🇸 (03:00)
 https://thedaddy.li/watch.php?id=19
@@ -2257,6 +2437,9 @@ https://thedaddy.li/watch.php?id=572
 
 #EXTINF:-1 tvg-id="nhlnewyorkislandersvsvegasgoldenknights" x-event-date="2026-12-19" tvg-name="NHL Ice Hockey 🏒 | 🏒 NHL : New York Islanders 🇺🇸 vs Vegas Golden Knights 🇺🇸 (03:00)" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/New_York_Islanders_vs_Vegas_Golden_Knights.png" group-title="Eventi Live DLHD",NHL Ice Hockey 🏒 | 🏒 NHL : New York Islanders 🇺🇸 vs Vegas Golden Knights 🇺🇸 (03:00)
 https://thedaddy.li/watch.php?id=473
+
+#EXTINF:-1 tvg-id="nhlnewyorkislandersvsvegasgoldenknights" x-event-date="2026-12-19" tvg-name="NHL Ice Hockey 🏒 | 🏒 NHL : New York Islanders 🇺🇸 vs Vegas Golden Knights 🇺🇸 (03:00)" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/New_York_Islanders_vs_Vegas_Golden_Knights.png" group-title="Eventi Live DLHD",NHL Ice Hockey 🏒 | 🏒 NHL : New York Islanders 🇺🇸 vs Vegas Golden Knights 🇺🇸 (03:00)
+https://thedaddy.li/watch.php?id=4057
 
 #EXTINF:-1 tvg-id="ahluticacometsvsbellevillesenators" x-event-date="2026-12-19" tvg-name="AHL Ice Hockey 🏒 | 🏒 AHL : Utica Comets 🇺🇸 vs Belleville Senators 🇨🇦 (00:00)" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/Utica_Comets_vs_Belleville_Senators.png" group-title="Eventi Live DLHD",AHL Ice Hockey 🏒 | 🏒 AHL : Utica Comets 🇺🇸 vs Belleville Senators 🇨🇦 (00:00)
 https://thedaddy.li/watch.php?id=00
