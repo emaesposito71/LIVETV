@@ -5408,6 +5408,10 @@
                     {
                         "channel_name": "Backup Stream",
                         "channel_id": "4120"
+                    },
+                    {
+                        "channel_name": "Backup Stream",
+                        "channel_id": "5040"
                     }
                 ]
             },
@@ -5584,6 +5588,14 @@
                     {
                         "channel_name": "Backup Stream",
                         "channel_id": "4014"
+                    },
+                    {
+                        "channel_name": "Backup Stream",
+                        "channel_id": "5011"
+                    },
+                    {
+                        "channel_name": "Backup Stream",
+                        "channel_id": "5041"
                     }
                 ]
             },
@@ -8296,6 +8308,26 @@
                 ]
             },
             {
+                "time": "21:30",
+                "event": "\ud83c\udfc0 Men's College Basketball : UCLA Bruins vs Quinnipiac Bobcats",
+                "channels": [
+                    {
+                        "channel_name": "BTN+ USA",
+                        "channel_id": "1131"
+                    }
+                ]
+            },
+            {
+                "time": "21:30",
+                "event": "\ud83c\udfc0 Men's College Basketball : USC Trojans vs Jacksonville Dolphins",
+                "channels": [
+                    {
+                        "channel_name": "Peacock USA",
+                        "channel_id": "1136"
+                    }
+                ]
+            },
+            {
                 "time": "22:00",
                 "event": "\ud83c\udfc0 Men's College Basketball : Nicholls \ud83c\uddfa\ud83c\uddf8 vs Incarnate Word \ud83c\uddfa\ud83c\uddf8",
                 "channels": [
@@ -9526,7 +9558,7 @@
         ],
         "KHL/MHL Ice Hockey \ud83c\udfd2": [
             {
-                "time": "19:26",
+                "time": "21:16",
                 "event": "Russia KHL/MHL",
                 "channels": [
                     {
@@ -9536,7 +9568,7 @@
                 ]
             },
             {
-                "time": "19:26",
+                "time": "21:16",
                 "event": "Russia KHL/MHL",
                 "channels": [
                     {
