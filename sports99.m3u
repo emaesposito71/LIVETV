@@ -1,29 +1,57 @@
 #EXTM3U url-tvg="https://epgshare01.online/epgshare01/epg_ripper_IT1.xml.gz,https://github.com/leanhhu061206/LIVETV/raw/refs/heads/main/epg.xml.gz"
-#EXTINF:-1 tvg-id="TV4.Fotboll.SE" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/Fiorentina_vs_Bologna.png",[Soccer] 2026-12-20 11:30 - Italy - Serie A - Fiorentina vs Bologna (TV4 Fotboll SE)
-https://cdnlivetv.tv/api/v1/channels/player/?name=TV4%20Fotboll%20SE&code=se&user=cdnlivetv&plan=free
-#EXTINF:-1 tvg-id="ERT.2.HD.GR" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/Panserraikos_vs_Marko.png",[Soccer] 2026-12-20 12:45 - Greece - Super League 2 - Panserraikos vs Marko (ERT 2 HD GR)
-https://cdnlivetv.tv/api/v1/channels/player/?name=ERT%202%20HD%20GR&code=gr&user=cdnlivetv&plan=free
-#EXTINF:-1 tvg-id="TV4.Fotboll.SE" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/Torino_vs_Cagliari.png",[Soccer] 2026-12-20 14:00 - Italy - Serie A - Torino vs Cagliari (TV4 Fotboll SE)
-https://cdnlivetv.tv/api/v1/channels/player/?name=TV4%20Fotboll%20SE&code=se&user=cdnlivetv&plan=free
-#EXTINF:-1 tvg-id="MatchTV.RU" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/Torino_vs_Cagliari.png",[Soccer] 2026-12-20 14:00 - Italy - Serie A - Torino vs Cagliari (MatchTV RU)
-https://cdnlivetv.tv/api/v1/channels/player/?name=MatchTV%20RU&code=ru&user=cdnlivetv&plan=free
-#EXTINF:-1 tvg-id="Sporting.TV.PT" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/Sporting_CP_W_vs_Racing_Power_W.png",[Soccer] 2026-12-20 15:00 - Portugal - Campeonato Nacional Feminino - Sporting CP W vs Racing Power W (Sporting TV PT)
-https://cdnlivetv.tv/api/v1/channels/player/?name=Sporting%20TV%20PT&code=pt&user=cdnlivetv&plan=free
-#EXTINF:-1 tvg-id="Fox.Soccer.Plus.HD.US" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/Palermo_vs_Virtus_Entella.png",[Soccer] 2026-12-20 16:15 - Italy - Serie B - Palermo vs Virtus Entella (Fox Soccer Plus HD US)
-https://cdnlivetv.tv/api/v1/channels/player/?name=Fox%20Soccer%20Plus%20HD%20US&code=&user=cdnlivetv&plan=free
-#EXTINF:-1 tvg-id="TV4.Fotboll.SE" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/Genoa_vs_Udinese.png",[Soccer] 2026-12-20 17:00 - Italy - Serie A - Genoa vs Udinese (TV4 Fotboll SE)
-https://cdnlivetv.tv/api/v1/channels/player/?name=TV4%20Fotboll%20SE&code=se&user=cdnlivetv&plan=free
-#EXTINF:-1 tvg-id="TV4.Fotboll.SE" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/Atalanta_vs_Napoli.png",[Soccer] 2026-12-20 19:45 - Italy - Serie A - Atalanta vs Napoli (TV4 Fotboll SE)
-https://cdnlivetv.tv/api/v1/channels/player/?name=TV4%20Fotboll%20SE&code=se&user=cdnlivetv&plan=free
-#EXTINF:-1 tvg-id="MatchTV.RU" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/Deportivo_La_Coruna_vs_Real_Madrid.png",[Soccer] 2026-12-20 20:00 - Spain - Segunda Division - Deportivo La Coruña vs Real Madrid (MatchTV RU)
-https://cdnlivetv.tv/api/v1/channels/player/?name=MatchTV%20RU&code=ru&user=cdnlivetv&plan=free
-#EXTINF:-1 tvg-id="ERT.2.HD.GR" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/Houston_Texans_vs_Jacksonville_Jaguars.png",[NFL] 2026-12-20 18:00 - NFL - Houston Texans vs Jacksonville Jaguars (ERT 2 HD GR)
-https://cdnlivetv.tv/api/v1/channels/player/?name=ERT%202%20HD%20GR&code=gr&user=cdnlivetv&plan=free
-#EXTINF:-1 tvg-id="MatchTV.RU" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/Uralmash_Ekaterinburg_vs_Unics_Kazan.png",[Basketball] 2026-12-20 11:00 - VTB United League - Uralmash Ekaterinburg vs Unics Kazan (MatchTV RU)
-https://cdnlivetv.tv/api/v1/channels/player/?name=MatchTV%20RU&code=ru&user=cdnlivetv&plan=free
-#EXTINF:-1 tvg-id="UFC.1.(Solo.Eventos)" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/Yuito_Yanagawa_vs_Otabek_Rajabov.png",[MMA] 2026-12-20 04:30 - Pancrase 369 - Yuito Yanagawa vs Otabek Rajabov (UFC 1 (Solo Eventos))
-https://cdnlivetv.tv/api/v1/channels/player/?name=UFC%201%20(Solo%20Eventos)&code=&user=cdnlivetv&plan=free
-#EXTINF:-1 tvg-id="UFC.1.(Solo.Eventos)" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/Jarrell_Miller_vs_Tony_Yoka.png",[MMA] 2026-12-20 19:00 - Boxing - Jarrell Miller vs Tony Yoka (UFC 1 (Solo Eventos))
-https://cdnlivetv.tv/api/v1/channels/player/?name=UFC%201%20(Solo%20Eventos)&code=&user=cdnlivetv&plan=free
-#EXTINF:-1 tvg-id="ERT.2.HD.GR" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/GSS_Panionios_W_vs_AO_Thiras_W.png",[Volleyball] 2026-12-20 15:00 - Greece A1  Women - GSS Panionios W vs AO Thiras W (ERT 2 HD GR)
-https://cdnlivetv.tv/api/v1/channels/player/?name=ERT%202%20HD%20GR&code=gr&user=cdnlivetv&plan=free
+#EXTINF:-1 tvg-id="beIN.SPORTS.1.FHD.TR.(Yedek)" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/Genclerbirligi_vs_Corum_Belediyespor.png",[Soccer] 2026-12-20 10:30 - Turkey - Super Lig - Gençlerbirliği vs Çorum Belediyespor (beIN SPORTS 1 FHD TR (Yedek))
+https://cdnlivetv.tv/api/v1/channels/player/?name=beIN%20SPORTS%201%20FHD%20TR%20(Yedek)&code=tr&user=cdnlivetv&plan=free
+#EXTINF:-1 tvg-id="Magenta.Sport.3.HD.GR" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/Aberdeen_vs_Celtic.png",[Soccer] 2026-12-20 12:00 - Scotland - Scottish Premiership - Aberdeen 󠁧󠁢󠁳󠁣󠁴󠁿 vs Celtic 󠁧󠁢󠁳󠁣󠁴󠁿 (Magenta Sport 3 HD GR)
+https://cdnlivetv.tv/api/v1/channels/player/?name=Magenta%20Sport%203%20HD%20GR&code=gr&user=cdnlivetv&plan=free
+#EXTINF:-1 tvg-id="beIN.SPORTS.1.FHD.TR.(Yedek)" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/Samsunspor_vs_Gaziantep_FK.png",[Soccer] 2026-12-20 13:00 - Turkey - Super Lig - Samsunspor vs Gaziantep FK (beIN SPORTS 1 FHD TR (Yedek))
+https://cdnlivetv.tv/api/v1/channels/player/?name=beIN%20SPORTS%201%20FHD%20TR%20(Yedek)&code=tr&user=cdnlivetv&plan=free
+#EXTINF:-1 tvg-id="Sport.2.[THAI]" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/Feyenoord_vs_Twente.png",[Soccer] 2026-12-20 13:30 - Netherlands - Eredivisie - Feyenoord vs Twente (Sport 2 [THAI])
+https://cdnlivetv.tv/api/v1/channels/player/?name=Sport%202%20%5BTHAI%5D&code=il&user=cdnlivetv&plan=free
+#EXTINF:-1 tvg-id="beIN.SPORTS.Global.FHD" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/Olympique_Lyonnais_vs_Nancy.png",[Soccer] 2026-12-20 13:45 - Coupe de France - Olympique Lyonnais vs Nancy (beIN SPORTS Global FHD)
+https://cdnlivetv.tv/api/v1/channels/player/?name=beIN%20SPORTS%20Global%20FHD&code=us&user=cdnlivetv&plan=free
+#EXTINF:-1 tvg-id="Sky.Sport.Select.NZ" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/Brighton_amp_Hove_Albion_vs_Ipswich_Town.png",[Soccer] 2026-12-20 14:00 - England - Premier League - Brighton &amp; Hove Albion 󠁧󠁢󠁥󠁮󠁧󠁿 vs Ipswich Town 󠁧󠁢󠁥󠁮󠁧󠁿 (Sky Sport Select NZ)
+https://cdnlivetv.tv/api/v1/channels/player/?name=Sky%20Sport%20Select%20NZ&code=nz&user=cdnlivetv&plan=free
+#EXTINF:-1 tvg-id="Sky.Sport.Austria.1.FHD.AT" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/Nottingham_Forest_vs_Everton.png",[Soccer] 2026-12-20 14:00 - England - Premier League - Nottingham Forest 󠁧󠁢󠁥󠁮󠁧󠁿 vs Everton 󠁧󠁢󠁥󠁮󠁧󠁿 (Sky Sport Austria 1 FHD AT)
+https://cdnlivetv.tv/api/v1/channels/player/?name=Sky%20Sport%20Austria%201%20FHD%20AT&code=at&user=cdnlivetv&plan=free
+#EXTINF:-1 tvg-id="beIN.SPORTS.4.HEVC°" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/Nottingham_Forest_vs_Everton.png",[Soccer] 2026-12-20 14:00 - England - Premier League - Nottingham Forest 󠁧󠁢󠁥󠁮󠁧󠁿 vs Everton 󠁧󠁢󠁥󠁮󠁧󠁿 (beIN SPORTS 4 HEVC°)
+https://cdnlivetv.tv/api/v1/channels/player/?name=beIN%20SPORTS%204%20HEVC%C2%B0&code=&user=cdnlivetv&plan=free
+#EXTINF:-1 tvg-id="Sport.TV.3.PT" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/Torino_vs_Cagliari.png",[Soccer] 2026-12-20 14:00 - Italy - Serie A - Torino vs Cagliari (Sport TV 3 PT)
+https://cdnlivetv.tv/api/v1/channels/player/?name=Sport%20TV%203%20PT&code=pt&user=cdnlivetv&plan=free
+#EXTINF:-1 tvg-id="Eleven.Sports.2.FHD" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/Freiburg_vs_Stuttgart.png",[Soccer] 2026-12-20 14:30 - Germany - Bundesliga - Freiburg vs Stuttgart (Eleven Sports 2 FHD)
+https://cdnlivetv.tv/api/v1/channels/player/?name=Eleven%20Sports%202%20FHD&code=pl&user=cdnlivetv&plan=free
+#EXTINF:-1 tvg-id="Magenta.Sport.3.HD.GR" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/Omonia_Nicosia_vs_Aris.png",[Soccer] 2026-12-20 15:00 - Cyprus - First Division - Omonia Nicosia vs Aris (Magenta Sport 3 HD GR)
+https://cdnlivetv.tv/api/v1/channels/player/?name=Magenta%20Sport%203%20HD%20GR&code=gr&user=cdnlivetv&plan=free
+#EXTINF:-1 tvg-id="Sport.2.[THAI]" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/Go_Ahead_Eagles_vs_Ajax.png",[Soccer] 2026-12-20 15:45 - Netherlands - Eredivisie - Go Ahead Eagles vs Ajax (Sport 2 [THAI])
+https://cdnlivetv.tv/api/v1/channels/player/?name=Sport%202%20%5BTHAI%5D&code=il&user=cdnlivetv&plan=free
+#EXTINF:-1 tvg-id="beIN.SPORTS.1.FHD.TR.(Yedek)" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/Besiktas_vs_Rizespor.png",[Soccer] 2026-12-20 16:00 - Turkey - Super Lig - Beşiktaş vs Rizespor (beIN SPORTS 1 FHD TR (Yedek))
+https://cdnlivetv.tv/api/v1/channels/player/?name=beIN%20SPORTS%201%20FHD%20TR%20(Yedek)&code=tr&user=cdnlivetv&plan=free
+#EXTINF:-1 tvg-id="Sky.Sport.Austria.1.FHD.AT" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/Arsenal_vs_Manchester_United.png",[Soccer] 2026-12-20 16:30 - England - Premier League - Arsenal 󠁧󠁢󠁥󠁮󠁧󠁿 vs Manchester United 󠁧󠁢󠁥󠁮󠁧󠁿 (Sky Sport Austria 1 FHD AT)
+https://cdnlivetv.tv/api/v1/channels/player/?name=Sky%20Sport%20Austria%201%20FHD%20AT&code=at&user=cdnlivetv&plan=free
+#EXTINF:-1 tvg-id="See.HD.DK" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/Arsenal_vs_Manchester_United.png",[Soccer] 2026-12-20 16:30 - England - Premier League - Arsenal 󠁧󠁢󠁥󠁮󠁧󠁿 vs Manchester United 󠁧󠁢󠁥󠁮󠁧󠁿 (See HD DK)
+https://cdnlivetv.tv/api/v1/channels/player/?name=See%20HD%20DK&code=dk&user=cdnlivetv&plan=free
+#EXTINF:-1 tvg-id="beIN.SPORTS.Global.FHD" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/Riviera_vs_Monaco.png",[Soccer] 2026-12-20 16:30 - Coupe de France - Riviera vs Monaco (beIN SPORTS Global FHD)
+https://cdnlivetv.tv/api/v1/channels/player/?name=beIN%20SPORTS%20Global%20FHD&code=us&user=cdnlivetv&plan=free
+#EXTINF:-1 tvg-id="beIN.SPORTS.4.HEVC°" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/Riviera_vs_Monaco.png",[Soccer] 2026-12-20 16:30 - Coupe de France - Riviera vs Monaco (beIN SPORTS 4 HEVC°)
+https://cdnlivetv.tv/api/v1/channels/player/?name=beIN%20SPORTS%204%20HEVC%C2%B0&code=tr&user=cdnlivetv&plan=free
+#EXTINF:-1 tvg-id="beIN.SPORTS.4.HEVC°" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/Getafe_vs_Levante.png",[Soccer] 2026-12-20 17:30 - Spain - La Liga - Getafe vs Levante (beIN SPORTS 4 HEVC°)
+https://cdnlivetv.tv/api/v1/channels/player/?name=beIN%20SPORTS%204%20HEVC%C2%B0&code=&user=cdnlivetv&plan=free
+#EXTINF:-1 tvg-id="Sport.TV.3.PT" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/Torreense_vs_Feirense.png",[Soccer] 2026-12-20 18:00 - Portugal - Segunda liga - Torreense vs Feirense (Sport TV 3 PT)
+https://cdnlivetv.tv/api/v1/channels/player/?name=Sport%20TV%203%20PT&code=pt&user=cdnlivetv&plan=free
+#EXTINF:-1 tvg-id="Sport.2.[THAI]" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/Hapoel_Be_er_Sheva_vs_Hapoel_Ramat_Gan.png",[Soccer] 2026-12-20 18:15 - Israel - Ligat Ha'Al - Hapoel Be'er Sheva vs Hapoel Ramat Gan (Sport 2 [THAI])
+https://cdnlivetv.tv/api/v1/channels/player/?name=Sport%202%20%5BTHAI%5D&code=il&user=cdnlivetv&plan=free
+#EXTINF:-1 tvg-id="Eleven.Sports.2.FHD" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/Schalke_04_vs_Borussia_M_gladbach.png",[Soccer] 2026-12-20 18:30 - Germany - Bundesliga - Schalke 04 vs Borussia M'gladbach (Eleven Sports 2 FHD)
+https://cdnlivetv.tv/api/v1/channels/player/?name=Eleven%20Sports%202%20FHD&code=pl&user=cdnlivetv&plan=free
+#EXTINF:-1 tvg-id="beIN.SPORTS.Global.FHD" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/Lens_vs_Reipertswiller.png",[Soccer] 2026-12-20 20:00 - Coupe de France - Lens vs Reipertswiller (beIN SPORTS Global FHD)
+https://cdnlivetv.tv/api/v1/channels/player/?name=beIN%20SPORTS%20Global%20FHD&code=us&user=cdnlivetv&plan=free
+#EXTINF:-1 tvg-id="beIN.SPORTS.4.HEVC°" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/Lens_vs_Reipertswiller.png",[Soccer] 2026-12-20 20:00 - Coupe de France - Lens vs Reipertswiller (beIN SPORTS 4 HEVC°)
+https://cdnlivetv.tv/api/v1/channels/player/?name=beIN%20SPORTS%204%20HEVC%C2%B0&code=tr&user=cdnlivetv&plan=free
+#EXTINF:-1 tvg-id="Sport.2.[THAI]" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/Valencia_vs_Tenerife.png",[Basketball] 2026-12-20 11:30 - ACB - Valencia vs Tenerife (Sport 2 [THAI])
+https://cdnlivetv.tv/api/v1/channels/player/?name=Sport%202%20%5BTHAI%5D&code=il&user=cdnlivetv&plan=free
+#EXTINF:-1 tvg-id="ABC.7.New.York" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/LSU_vs_UConn.png",[Basketball] 2026-12-20 18:00 - NCAAB W - LSU vs UConn (ABC 7 New York)
+https://cdnlivetv.tv/api/v1/channels/player/?name=ABC%207%20New%20York&code=&user=cdnlivetv&plan=free
+#EXTINF:-1 tvg-id="NBC.Sports.California.HD.US" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/Sacramento_Kings_vs_Miami_Heat.png",[Basketball] 2026-12-20 23:00 - NBA - Sacramento Kings vs Miami Heat (NBC Sports California HD US)
+https://cdnlivetv.tv/api/v1/channels/player/?name=NBC%20Sports%20California%20HD%20US&code=us&user=cdnlivetv&plan=free
+#EXTINF:-1 tvg-id="ABC.7.New.York" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/Louisville_vs_Pittsburgh.png",[Volleyball] 2026-12-20 20:30 - Women's College Volleyball NCAA Tournament  Championship Match FINAL - Louisville vs Pittsburgh (ABC 7 New York)
+https://cdnlivetv.tv/api/v1/channels/player/?name=ABC%207%20New%20York&code=&user=cdnlivetv&plan=free
+#EXTINF:-1 tvg-id="Sport.2.[THAI]" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/Hannover_Burgdorf_vs_SC_Magdeburg.png",[Handball] 2026-12-20 15:30 - Handball-Bundesliga - Hannover-Burgdorf vs SC Magdeburg (Sport 2 [THAI])
+https://cdnlivetv.tv/api/v1/channels/player/?name=Sport%202%20%5BTHAI%5D&code=hu&user=cdnlivetv&plan=free
