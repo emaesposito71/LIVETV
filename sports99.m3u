@@ -1,13 +1,29 @@
 #EXTM3U url-tvg="https://epgshare01.online/epgshare01/epg_ripper_IT1.xml.gz,https://github.com/leanhhu061206/LIVETV/raw/refs/heads/main/epg.xml.gz"
-#EXTINF:-1 tvg-id="Max.Sport.4.FHD.BG" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/Barcelona_vs_Real_Sociedad.png",[Soccer] 2026-12-19 20:00 - Spain La Liga - Barcelona vs Real Sociedad (Max Sport 4 FHD BG)
-https://cdnlivetv.tv/api/v1/channels/player/?name=Max%20Sport%204%20FHD%20BG&code=bg&user=cdnlivetv&plan=free
-#EXTINF:-1 tvg-id="Premier.Sports.2.Ireland.FHD.UK" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/Belgrano_vs_River_Plate.png",[Soccer] 2026-12-19 22:00 - Argentina Super League Champions Trophy - Belgrano vs River Plate (Premier Sports 2 Ireland FHD UK)
-https://cdnlivetv.tv/api/v1/channels/player/?name=Premier%20Sports%202%20Ireland%20FHD%20UK&code=&user=cdnlivetv&plan=free
-#EXTINF:-1 tvg-id="ECHOSTAR.WWE.HD.KRD" group-title="Eventi Live SPORTS99 ENG" tvg-logo="",[WWE] 2026-12-28 00:00 - WWE -  vs  (ECHOSTAR WWE HD KRD)
-https://cdnlivetv.tv/api/v1/channels/player/?name=ECHOSTAR%20WWE%20HD%20KRD&code=&user=cdnlivetv&plan=free
-#EXTINF:-1 tvg-id="NEWROZ.WWE.HD.KRD" group-title="Eventi Live SPORTS99 ENG" tvg-logo="",[WWE] 2026-12-28 00:00 - WWE -  vs  (NEWROZ WWE HD KRD)
-https://cdnlivetv.tv/api/v1/channels/player/?name=NEWROZ%20WWE%20HD%20KRD&code=&user=cdnlivetv&plan=free
-#EXTINF:-1 tvg-id="UFC.24/7.HD.US" group-title="Eventi Live SPORTS99 ENG" tvg-logo="",[MMA] 2026-12-19 20:30 - MMA -  vs  (UFC 24/7 HD US)
-https://cdnlivetv.tv/api/v1/channels/player/?name=UFC%2024%2F7%20HD%20US&code=&user=cdnlivetv&plan=free
-#EXTINF:-1 tvg-id="UFC.24/7.HD.US" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/Devin_Haney_vs_Liam_Paro.png",[MMA] 2026-12-19 22:00 - Boxing - Devin Haney vs Liam Paro (UFC 24/7 HD US)
-https://cdnlivetv.tv/api/v1/channels/player/?name=UFC%2024%2F7%20HD%20US&code=&user=cdnlivetv&plan=free
+#EXTINF:-1 tvg-id="TV4.Fotboll.SE" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/Fiorentina_vs_Bologna.png",[Soccer] 2026-12-20 11:30 - Italy - Serie A - Fiorentina vs Bologna (TV4 Fotboll SE)
+https://cdnlivetv.tv/api/v1/channels/player/?name=TV4%20Fotboll%20SE&code=se&user=cdnlivetv&plan=free
+#EXTINF:-1 tvg-id="ERT.2.HD.GR" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/Panserraikos_vs_Marko.png",[Soccer] 2026-12-20 12:45 - Greece - Super League 2 - Panserraikos vs Marko (ERT 2 HD GR)
+https://cdnlivetv.tv/api/v1/channels/player/?name=ERT%202%20HD%20GR&code=gr&user=cdnlivetv&plan=free
+#EXTINF:-1 tvg-id="TV4.Fotboll.SE" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/Torino_vs_Cagliari.png",[Soccer] 2026-12-20 14:00 - Italy - Serie A - Torino vs Cagliari (TV4 Fotboll SE)
+https://cdnlivetv.tv/api/v1/channels/player/?name=TV4%20Fotboll%20SE&code=se&user=cdnlivetv&plan=free
+#EXTINF:-1 tvg-id="MatchTV.RU" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/Torino_vs_Cagliari.png",[Soccer] 2026-12-20 14:00 - Italy - Serie A - Torino vs Cagliari (MatchTV RU)
+https://cdnlivetv.tv/api/v1/channels/player/?name=MatchTV%20RU&code=ru&user=cdnlivetv&plan=free
+#EXTINF:-1 tvg-id="Sporting.TV.PT" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/Sporting_CP_W_vs_Racing_Power_W.png",[Soccer] 2026-12-20 15:00 - Portugal - Campeonato Nacional Feminino - Sporting CP W vs Racing Power W (Sporting TV PT)
+https://cdnlivetv.tv/api/v1/channels/player/?name=Sporting%20TV%20PT&code=pt&user=cdnlivetv&plan=free
+#EXTINF:-1 tvg-id="Fox.Soccer.Plus.HD.US" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/Palermo_vs_Virtus_Entella.png",[Soccer] 2026-12-20 16:15 - Italy - Serie B - Palermo vs Virtus Entella (Fox Soccer Plus HD US)
+https://cdnlivetv.tv/api/v1/channels/player/?name=Fox%20Soccer%20Plus%20HD%20US&code=&user=cdnlivetv&plan=free
+#EXTINF:-1 tvg-id="TV4.Fotboll.SE" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/Genoa_vs_Udinese.png",[Soccer] 2026-12-20 17:00 - Italy - Serie A - Genoa vs Udinese (TV4 Fotboll SE)
+https://cdnlivetv.tv/api/v1/channels/player/?name=TV4%20Fotboll%20SE&code=se&user=cdnlivetv&plan=free
+#EXTINF:-1 tvg-id="TV4.Fotboll.SE" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/Atalanta_vs_Napoli.png",[Soccer] 2026-12-20 19:45 - Italy - Serie A - Atalanta vs Napoli (TV4 Fotboll SE)
+https://cdnlivetv.tv/api/v1/channels/player/?name=TV4%20Fotboll%20SE&code=se&user=cdnlivetv&plan=free
+#EXTINF:-1 tvg-id="MatchTV.RU" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/Deportivo_La_Coruna_vs_Real_Madrid.png",[Soccer] 2026-12-20 20:00 - Spain - Segunda Division - Deportivo La Coruña vs Real Madrid (MatchTV RU)
+https://cdnlivetv.tv/api/v1/channels/player/?name=MatchTV%20RU&code=ru&user=cdnlivetv&plan=free
+#EXTINF:-1 tvg-id="ERT.2.HD.GR" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/Houston_Texans_vs_Jacksonville_Jaguars.png",[NFL] 2026-12-20 18:00 - NFL - Houston Texans vs Jacksonville Jaguars (ERT 2 HD GR)
+https://cdnlivetv.tv/api/v1/channels/player/?name=ERT%202%20HD%20GR&code=gr&user=cdnlivetv&plan=free
+#EXTINF:-1 tvg-id="MatchTV.RU" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/Uralmash_Ekaterinburg_vs_Unics_Kazan.png",[Basketball] 2026-12-20 11:00 - VTB United League - Uralmash Ekaterinburg vs Unics Kazan (MatchTV RU)
+https://cdnlivetv.tv/api/v1/channels/player/?name=MatchTV%20RU&code=ru&user=cdnlivetv&plan=free
+#EXTINF:-1 tvg-id="UFC.1.(Solo.Eventos)" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/Yuito_Yanagawa_vs_Otabek_Rajabov.png",[MMA] 2026-12-20 04:30 - Pancrase 369 - Yuito Yanagawa vs Otabek Rajabov (UFC 1 (Solo Eventos))
+https://cdnlivetv.tv/api/v1/channels/player/?name=UFC%201%20(Solo%20Eventos)&code=&user=cdnlivetv&plan=free
+#EXTINF:-1 tvg-id="UFC.1.(Solo.Eventos)" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/Jarrell_Miller_vs_Tony_Yoka.png",[MMA] 2026-12-20 19:00 - Boxing - Jarrell Miller vs Tony Yoka (UFC 1 (Solo Eventos))
+https://cdnlivetv.tv/api/v1/channels/player/?name=UFC%201%20(Solo%20Eventos)&code=&user=cdnlivetv&plan=free
+#EXTINF:-1 tvg-id="ERT.2.HD.GR" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/GSS_Panionios_W_vs_AO_Thiras_W.png",[Volleyball] 2026-12-20 15:00 - Greece A1  Women - GSS Panionios W vs AO Thiras W (ERT 2 HD GR)
+https://cdnlivetv.tv/api/v1/channels/player/?name=ERT%202%20HD%20GR&code=gr&user=cdnlivetv&plan=free
