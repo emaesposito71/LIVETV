@@ -1,9 +1,27 @@
 #EXTM3U url-tvg="https://epgshare01.online/epgshare01/epg_ripper_IT1.xml.gz,https://github.com/leanhhu061206/LIVETV/raw/refs/heads/main/epg.xml.gz"
-#EXTINF:-1 tvg-id="Ziggo.Sport.HD.NL" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/Inter_Milan_vs_Lazio.png",[Soccer] 2026-12-22 20:00 - Supercoppa Italiana - Inter Milan vs Lazio (Ziggo Sport HD NL)
-https://cdnlivetv.tv/api/v1/channels/player/?name=Ziggo%20Sport%20HD%20NL&code=nl&user=cdnlivetv&plan=free
-#EXTINF:-1 tvg-id="Max.Sport.3.HD.BG" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/Inter_Milan_vs_Lazio.png",[Soccer] 2026-12-22 20:00 - Supercoppa Italiana - Inter Milan vs Lazio (Max Sport 3 HD BG)
-https://cdnlivetv.tv/api/v1/channels/player/?name=Max%20Sport%203%20HD%20BG&code=bg&user=cdnlivetv&plan=free
-#EXTINF:-1 tvg-id="Sport.1.IL" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/Inter_Milan_vs_Lazio.png",[Soccer] 2026-12-22 20:00 - Supercoppa Italiana - Inter Milan vs Lazio (Sport 1 IL)
-https://cdnlivetv.tv/api/v1/channels/player/?name=Sport%201%20IL&code=il&user=cdnlivetv&plan=free
-#EXTINF:-1 tvg-id="Max.Sport.3.HD.BG" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/Besiktas_vs_Fenerbahce.png",[Basketball] 2026-12-22 17:00 - Euroleague - Besiktas vs Fenerbahce (Max Sport 3 HD BG)
-https://cdnlivetv.tv/api/v1/channels/player/?name=Max%20Sport%203%20HD%20BG&code=bg&user=cdnlivetv&plan=free
+#EXTINF:-1 tvg-id="Eleven.Sports.1.HD.PL" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/Sporting_CP_vs_Estoril.png",[Soccer] 2026-12-22 20:45 - Portugal - Primeira Liga - Sporting CP vs Estoril (Eleven Sports 1 HD PL)
+https://cdnlivetv.tv/api/v1/channels/player/?name=Eleven%20Sports%201%20HD%20PL&code=pl&user=cdnlivetv&plan=free
+#EXTINF:-1 tvg-id="ESPN.FHD.US" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/Delaware_Fightin_vs_Miami_RedHawks.png",[NFL] 2026-12-22 18:30 - NCAAF - Delaware Fightin vs Miami RedHawks (ESPN FHD US)
+https://cdnlivetv.tv/api/v1/channels/player/?name=ESPN%20FHD%20US&code=us&user=cdnlivetv&plan=free
+#EXTINF:-1 tvg-id="ESPN.3.FHD.BR" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/Delaware_Fightin_vs_Miami_RedHawks.png",[NFL] 2026-12-22 18:30 - NCAAF - Delaware Fightin vs Miami RedHawks (ESPN 3 FHD BR)
+https://cdnlivetv.tv/api/v1/channels/player/?name=ESPN%203%20FHD%20BR&code=br&user=cdnlivetv&plan=free
+#EXTINF:-1 tvg-id="ESPN.FHD.US" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/Toledo_vs_Georgia_Southern.png",[NFL] 2026-12-22 22:00 - NCAAF - Toledo vs Georgia Southern (ESPN FHD US)
+https://cdnlivetv.tv/api/v1/channels/player/?name=ESPN%20FHD%20US&code=us&user=cdnlivetv&plan=free
+#EXTINF:-1 tvg-id="ESPN.3.FHD.BR" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/Toledo_vs_Georgia_Southern.png",[NFL] 2026-12-22 22:00 - NCAAF - Toledo vs Georgia Southern (ESPN 3 FHD BR)
+https://cdnlivetv.tv/api/v1/channels/player/?name=ESPN%203%20FHD%20BR&code=br&user=cdnlivetv&plan=free
+#EXTINF:-1 tvg-id="beIN.Sports.Max.4.SD.FR" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/Besiktas_vs_Fenerbahce.png",[Basketball] 2026-12-22 17:00 - Euroleague - Besiktas vs Fenerbahce (beIN Sports Max 4 SD FR)
+https://cdnlivetv.tv/api/v1/channels/player/?name=beIN%20Sports%20Max%204%20SD%20FR&code=fr&user=cdnlivetv&plan=free
+#EXTINF:-1 tvg-id="beIN.Sports.2.HD.FR.FR" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/ASVEL_Lyon_Villeurbanne_vs_Barcelona.png",[Basketball] 2026-12-22 19:00 - Euroleague - ASVEL Lyon-Villeurbanne vs Barcelona (beIN Sports 2 HD FR FR)
+https://cdnlivetv.tv/api/v1/channels/player/?name=beIN%20Sports%202%20HD%20FR%20FR&code=fr&user=cdnlivetv&plan=free
+#EXTINF:-1 tvg-id="Movistar.Deportes.FHD" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/Valencia_W_vs_Jairis_W.png",[Basketball] 2026-12-22 19:45 - Spain - Liga Femenina - Valencia W vs Jairis W (Movistar Deportes FHD)
+https://cdnlivetv.tv/api/v1/channels/player/?name=Movistar%20Deportes%20FHD&code=es&user=cdnlivetv&plan=free
+#EXTINF:-1 tvg-id="USA.Fox.Sports.1" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/Providence_vs_Villanova.png",[Basketball] 2026-12-22 23:30 - NCAAB - Providence vs Villanova (USA Fox Sports 1)
+https://cdnlivetv.tv/api/v1/channels/player/?name=USA%20Fox%20Sports%201&code=us&user=cdnlivetv&plan=free
+#EXTINF:-1 tvg-id="ORF.Sport+.HD.AT" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/HC_Innsbruck_vs_Ferencvaros_Esmtk.png",[Hockey] 2026-12-22 18:15 - Austria ICE Hockey League - HC Innsbruck vs Ferencvaros-Esmtk (ORF Sport+ HD AT)
+https://cdnlivetv.tv/api/v1/channels/player/?name=ORF%20Sport%2B%20HD%20AT&code=&user=cdnlivetv&plan=free
+#EXTINF:-1 tvg-id="TSN.1.FHD.CA" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/Canada_U20_vs_Sweden_U20.png",[Hockey] 2026-12-22 23:00 - International Friendly - Canada U20 vs Sweden U20 (TSN 1 FHD CA)
+https://cdnlivetv.tv/api/v1/channels/player/?name=TSN%201%20FHD%20CA&code=ca&user=cdnlivetv&plan=free
+#EXTINF:-1 tvg-id="Sport.en.France.FR" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/Neptunes_de_Nantes_W_vs_Volero_Le_Cannet_W.png",[Volleyball] 2026-12-22 19:00 - France Ligue A  Women - Neptunes de Nantes W vs Volero Le Cannet W (Sport en France FR)
+https://cdnlivetv.tv/api/v1/channels/player/?name=Sport%20en%20France%20FR&code=fr&user=cdnlivetv&plan=free
+#EXTINF:-1 tvg-id="Max.Sport.1.FHD.BG" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/Chks_Chelm_vs_MKS_Slepsk_Suwalki.png",[Volleyball] 2026-12-22 19:30 - PlusLiga - Chks Chelm vs MKS Slepsk Suwalki (Max Sport 1 FHD BG)
+https://cdnlivetv.tv/api/v1/channels/player/?name=Max%20Sport%201%20FHD%20BG&code=bg&user=cdnlivetv&plan=free
