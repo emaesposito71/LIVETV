@@ -2,6 +2,21 @@
 #EXTINF:-1 tvg-name="DADDYLIVE" group-title="Eventi Live DLHD",DADDYLIVE
 https://example.com.m3u8
 
+#EXTINF:-1 tvg-id="englandefltrophynottscountyvsblackpool" x-event-date="2026-12-22" tvg-name="England - EFL Trophy ⚽ | ⚽ England - EFL Trophy : Notts County 🏴󠁧󠁢󠁥󠁮󠁧󠁿 vs Blackpool 🏴󠁧󠁢󠁥󠁮󠁧󠁿 (19:00)" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/Notts_County_vs_Blackpool.png" group-title="Eventi Live DLHD",England - EFL Trophy ⚽ | ⚽ England - EFL Trophy : Notts County 🏴󠁧󠁢󠁥󠁮󠁧󠁿 vs Blackpool 🏴󠁧󠁢󠁥󠁮󠁧󠁿 (19:00)
+https://dlstreams.pk/watch.php?id=55
+
+#EXTINF:-1 tvg-id="englandefltrophywycombewanderersvsarsenalu21" x-event-date="2026-12-22" tvg-name="England - EFL Trophy ⚽ | ⚽ England - EFL Trophy : Wycombe Wanderers 🏴󠁧󠁢󠁥󠁮󠁧󠁿 vs Arsenal U21 🏴󠁧󠁢󠁥󠁮󠁧󠁿 (19:00)" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/Wycombe_Wanderers_vs_Arsenal_U21.png" group-title="Eventi Live DLHD",England - EFL Trophy ⚽ | ⚽ England - EFL Trophy : Wycombe Wanderers 🏴󠁧󠁢󠁥󠁮󠁧󠁿 vs Arsenal U21 🏴󠁧󠁢󠁥󠁮󠁧󠁿 (19:00)
+https://dlstreams.pk/watch.php?id=59
+
+#EXTINF:-1 tvg-id="englandefltrophybarnetvsleicestercity" x-event-date="2026-12-22" tvg-name="England - EFL Trophy ⚽ | ⚽ England - EFL Trophy : Barnet 🏴󠁧󠁢󠁥󠁮󠁧󠁿 vs Leicester City 🏴󠁧󠁢󠁥󠁮󠁧󠁿 (19:00)" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/Barnet_vs_Leicester_City.png" group-title="Eventi Live DLHD",England - EFL Trophy ⚽ | ⚽ England - EFL Trophy : Barnet 🏴󠁧󠁢󠁥󠁮󠁧󠁿 vs Leicester City 🏴󠁧󠁢󠁥󠁮󠁧󠁿 (19:00)
+https://dlstreams.pk/watch.php?id=36
+
+#EXTINF:-1 tvg-id="englandefltrophylutontownvscrystalpalaceu21" x-event-date="2026-12-22" tvg-name="England - EFL Trophy ⚽ | ⚽ England - EFL Trophy : Luton Town 🏴󠁧󠁢󠁥󠁮󠁧󠁿 vs Crystal Palace U21 🏴󠁧󠁢󠁥󠁮󠁧󠁿 (19:00)" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/Luton_Town_vs_Crystal_Palace_U21.png" group-title="Eventi Live DLHD",England - EFL Trophy ⚽ | ⚽ England - EFL Trophy : Luton Town 🏴󠁧󠁢󠁥󠁮󠁧󠁿 vs Crystal Palace U21 🏴󠁧󠁢󠁥󠁮󠁧󠁿 (19:00)
+https://dlstreams.pk/watch.php?id=68
+
+#EXTINF:-1 tvg-id="englandleagueonemansfieldtownvsleytonorient" x-event-date="2026-12-22" tvg-name="England - League One ⚽ | ⚽ England - League One : Mansfield Town 🏴󠁧󠁢󠁥󠁮󠁧󠁿 vs Leyton Orient 🏴󠁧󠁢󠁥󠁮󠁧󠁿 (19:45)" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/Mansfield_Town_vs_Leyton_Orient.png" group-title="Eventi Live DLHD",England - League One ⚽ | ⚽ England - League One : Mansfield Town 🏴󠁧󠁢󠁥󠁮󠁧󠁿 vs Leyton Orient 🏴󠁧󠁢󠁥󠁮󠁧󠁿 (19:45)
+https://dlstreams.pk/watch.php?id=69
+
 #EXTINF:-1 tvg-id="turkeyturkishcupkonyasporvsümraniyespor" x-event-date="2026-12-22" tvg-name="All Soccer Events ⚽ | ⚽ Turkey - Turkish Cup : Konyaspor 🇹🇷 vs Ümraniyespor 🇹🇷 (11:30)" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/Konyaspor_vs_Umraniyespor.png" group-title="Eventi Live DLHD",All Soccer Events ⚽ | ⚽ Turkey - Turkish Cup : Konyaspor 🇹🇷 vs Ümraniyespor 🇹🇷 (11:30)
 https://dlstreams.pk/watch.php?id=1011
 
@@ -260,20 +275,26 @@ https://dlstreams.pk/watch.php?id=368
 #EXTINF:-1 tvg-id="onedayinternationalwomennewzealandwvsbangladeshw" x-event-date="2026-12-22" tvg-name="Cricket 🏏 | 🏏 One Day International Women : New Zealand W 🇳🇿 vs Bangladesh W 🇧🇩 (22:00)" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/New_Zealand_W_vs_Bangladesh_W.png" group-title="Eventi Live DLHD",Cricket 🏏 | 🏏 One Day International Women : New Zealand W 🇳🇿 vs Bangladesh W 🇧🇩 (22:00)
 https://dlstreams.pk/watch.php?id=412
 
-#EXTINF:-1 tvg-id="erc2026europeanrallychampionship" x-event-date="2026-12-22" tvg-name="Motorsport 🏎️🏁 | 🏎️ ERC 2026 European Rally Championship (08:30)" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/evento_ERC_2026_European_Rally_Championship.png" group-title="Eventi Live DLHD",Motorsport 🏎️🏁 | 🏎️ ERC 2026 European Rally Championship (08:30)
-https://dlstreams.pk/watch.php?id=626
+#EXTINF:-1 tvg-id="fihproleaguewomennetherlandswvsgermanyw" x-event-date="2026-12-22" tvg-name="Field Hockey 🏑 | 🏑 FIH Pro League Women : Netherlands W 🇳🇱 vs Germany W 🇩🇪 (08:00)" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/Netherlands_W_vs_Germany_W.png" group-title="Eventi Live DLHD",Field Hockey 🏑 | 🏑 FIH Pro League Women : Netherlands W 🇳🇱 vs Germany W 🇩🇪 (08:00)
+https://dlstreams.pk/watch.php?id=4
 
-#EXTINF:-1 tvg-id="wwemondaynightraw" x-event-date="2026-12-23" tvg-name="Wrestling (RAW) 🤼 | 🤼 WWE Monday Night Raw (00:00)" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/evento_WWE_Monday_Night_Raw.png" group-title="Eventi Live DLHD",Wrestling (RAW) 🤼 | 🤼 WWE Monday Night Raw (00:00)
-https://dlstreams.pk/watch.php?id=2
+#EXTINF:-1 tvg-id="fihproleaguenetherlandsvsgermany" x-event-date="2026-12-22" tvg-name="Field Hockey 🏑 | 🏑 FIH Pro League : Netherlands 🇳🇱 vs Germany 🇩🇪 (10:30)" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/Netherlands_vs_Germany.png" group-title="Eventi Live DLHD",Field Hockey 🏑 | 🏑 FIH Pro League : Netherlands 🇳🇱 vs Germany 🇩🇪 (10:30)
+https://dlstreams.pk/watch.php?id=4
 
-#EXTINF:-1 tvg-id="wwemondaynightraw" x-event-date="2026-12-23" tvg-name="Wrestling (RAW) 🤼 | 🤼 WWE Monday Night Raw (00:00)" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/evento_WWE_Monday_Night_Raw.png" group-title="Eventi Live DLHD",Wrestling (RAW) 🤼 | 🤼 WWE Monday Night Raw (00:00)
-https://dlstreams.pk/watch.php?id=419
+#EXTINF:-1 tvg-id="wwenxt" x-event-date="2026-12-23" tvg-name="Wrestling (NXT) 🤼 | 🤼 WWE NXT (01:00)" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/evento_WWE_NXT.png" group-title="Eventi Live DLHD",Wrestling (NXT) 🤼 | 🤼 WWE NXT (01:00)
+https://dlstreams.pk/watch.php?id=300
 
-#EXTINF:-1 tvg-id="wwemondaynightraw" x-event-date="2026-12-23" tvg-name="Wrestling (RAW) 🤼 | 🤼 WWE Monday Night Raw (00:00)" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/evento_WWE_Monday_Night_Raw.png" group-title="Eventi Live DLHD",Wrestling (RAW) 🤼 | 🤼 WWE Monday Night Raw (00:00)
+#EXTINF:-1 tvg-id="wwenxt" x-event-date="2026-12-23" tvg-name="Wrestling (NXT) 🤼 | 🤼 WWE NXT (01:00)" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/evento_WWE_NXT.png" group-title="Eventi Live DLHD",Wrestling (NXT) 🤼 | 🤼 WWE NXT (01:00)
+https://dlstreams.pk/watch.php?id=280
+
+#EXTINF:-1 tvg-id="wwenxt" x-event-date="2026-12-23" tvg-name="Wrestling (NXT) 🤼 | 🤼 WWE NXT (01:00)" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/evento_WWE_NXT.png" group-title="Eventi Live DLHD",Wrestling (NXT) 🤼 | 🤼 WWE NXT (01:00)
+https://dlstreams.pk/watch.php?id=80
+
+#EXTINF:-1 tvg-id="wwenxt" x-event-date="2026-12-23" tvg-name="Wrestling (NXT) 🤼 | 🤼 WWE NXT (01:00)" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/evento_WWE_NXT.png" group-title="Eventi Live DLHD",Wrestling (NXT) 🤼 | 🤼 WWE NXT (01:00)
+https://dlstreams.pk/watch.php?id=418
+
+#EXTINF:-1 tvg-id="wwenxt" x-event-date="2026-12-23" tvg-name="Wrestling (NXT) 🤼 | 🤼 WWE NXT (01:00)" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/evento_WWE_NXT.png" group-title="Eventi Live DLHD",Wrestling (NXT) 🤼 | 🤼 WWE NXT (01:00)
 https://dlstreams.pk/watch.php?id=412
-
-#EXTINF:-1 tvg-id="wwemondaynightraw" x-event-date="2026-12-23" tvg-name="Wrestling (RAW) 🤼 | 🤼 WWE Monday Night Raw (00:00)" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/evento_WWE_Monday_Night_Raw.png" group-title="Eventi Live DLHD",Wrestling (RAW) 🤼 | 🤼 WWE Monday Night Raw (00:00)
-https://dlstreams.pk/watch.php?id=420
 
 #EXTINF:-1 tvg-id="collegewrestlingbrownvsindiana" x-event-date="2026-12-22" tvg-name="College Wrestling 🤼 | 🤼 College Wrestling : Brown 🇺🇸 vs Indiana 🇺🇸 (16:00)" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/Brown_vs_Indiana.png" group-title="Eventi Live DLHD",College Wrestling 🤼 | 🤼 College Wrestling : Brown 🇺🇸 vs Indiana 🇺🇸 (16:00)
 https://dlstreams.pk/watch.php?id=00
@@ -292,15 +313,6 @@ https://dlstreams.pk/watch.php?id=589
 
 #EXTINF:-1 tvg-id="womenstomorrowsgolfleaguefinalsmatch1" x-event-date="2026-12-23" tvg-name="Golf ⛳ | ⛳ Women's Tomorrow's Golf League Finals Match 1 (01:00)" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/evento_Women_s_Tomorrow_s_Golf_League_Finals_Match_1.png" group-title="Eventi Live DLHD",Golf ⛳ | ⛳ Women's Tomorrow's Golf League Finals Match 1 (01:00)
 https://dlstreams.pk/watch.php?id=901
-
-#EXTINF:-1 tvg-id="championshipleaguesnookertable1" x-event-date="2026-12-22" tvg-name="Snooker 🎱 | 🎱 Championship League Snooker – Table 1 (12:00)" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/evento_Championship_League_Snooker_Table_1.png" group-title="Eventi Live DLHD",Snooker 🎱 | 🎱 Championship League Snooker – Table 1 (12:00)
-https://dlstreams.pk/watch.php?id=1295
-
-#EXTINF:-1 tvg-id="championshipleaguesnookertable2" x-event-date="2026-12-22" tvg-name="Snooker 🎱 | 🎱 Championship League Snooker – Table 2 (12:00)" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/evento_Championship_League_Snooker_Table_2.png" group-title="Eventi Live DLHD",Snooker 🎱 | 🎱 Championship League Snooker – Table 2 (12:00)
-https://dlstreams.pk/watch.php?id=1296
-
-#EXTINF:-1 tvg-id="ultimatepoolmixedpairsfinalsnight" x-event-date="2026-12-22" tvg-name="Snooker 🎱 | 🎱 Ultimate Pool Mixed Pairs | Finals Night (18:00)" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/evento_Ultimate_Pool_Mixed_Pairs_Finals_Night.png" group-title="Eventi Live DLHD",Snooker 🎱 | 🎱 Ultimate Pool Mixed Pairs | Finals Night (18:00)
-https://dlstreams.pk/watch.php?id=32
 
 #EXTINF:-1 tvg-id="slalomcourchevelladies" x-event-date="2026-12-22" tvg-name="Alpine Ski ⛷️🎿 | ⛷️ Slalom | Courchevel Ladies 🇫🇷 (16:30)" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/evento_Slalom_Courchevel_Ladies.png" group-title="Eventi Live DLHD",Alpine Ski ⛷️🎿 | ⛷️ Slalom | Courchevel Ladies 🇫🇷 (16:30)
 https://dlstreams.pk/watch.php?id=32
@@ -404,87 +416,6 @@ https://dlstreams.pk/watch.php?id=115
 #EXTINF:-1 tvg-id="ncaafarizonastatevswashingtonhuskies" x-event-date="2026-12-23" tvg-name="Am. Football (NCAAF) 🏈 | 🏈 NCAAF : Arizona State 🇺🇸 vs Washington Huskies 🇺🇸 (01:30)" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/Arizona_State_vs_Washington_Huskies.png" group-title="Eventi Live DLHD",Am. Football (NCAAF) 🏈 | 🏈 NCAAF : Arizona State 🇺🇸 vs Washington Huskies 🇺🇸 (01:30)
 https://dlstreams.pk/watch.php?id=83
 
-#EXTINF:-1 tvg-id="nflkansascitychiefsvsnewenglandpatriots" x-event-date="2026-12-23" tvg-name="Am. Football (NFL) 🏈 | 🏈 NFL : Kansas City Chiefs 🇺🇸 vs New England Patriots 🇺🇸 (01:15)" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/Kansas_City_Chiefs_vs_New_England_Patriots.png" group-title="Eventi Live DLHD",Am. Football (NFL) 🏈 | 🏈 NFL : Kansas City Chiefs 🇺🇸 vs New England Patriots 🇺🇸 (01:15)
-https://dlstreams.pk/watch.php?id=1
-
-#EXTINF:-1 tvg-id="nflkansascitychiefsvsnewenglandpatriots" x-event-date="2026-12-23" tvg-name="Am. Football (NFL) 🏈 | 🏈 NFL : Kansas City Chiefs 🇺🇸 vs New England Patriots 🇺🇸 (01:15)" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/Kansas_City_Chiefs_vs_New_England_Patriots.png" group-title="Eventi Live DLHD",Am. Football (NFL) 🏈 | 🏈 NFL : Kansas City Chiefs 🇺🇸 vs New England Patriots 🇺🇸 (01:15)
-https://dlstreams.pk/watch.php?id=37
-
-#EXTINF:-1 tvg-id="nflkansascitychiefsvsnewenglandpatriots" x-event-date="2026-12-23" tvg-name="Am. Football (NFL) 🏈 | 🏈 NFL : Kansas City Chiefs 🇺🇸 vs New England Patriots 🇺🇸 (01:15)" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/Kansas_City_Chiefs_vs_New_England_Patriots.png" group-title="Eventi Live DLHD",Am. Football (NFL) 🏈 | 🏈 NFL : Kansas City Chiefs 🇺🇸 vs New England Patriots 🇺🇸 (01:15)
-https://dlstreams.pk/watch.php?id=51
-
-#EXTINF:-1 tvg-id="nflkansascitychiefsvsnewenglandpatriots" x-event-date="2026-12-23" tvg-name="Am. Football (NFL) 🏈 | 🏈 NFL : Kansas City Chiefs 🇺🇸 vs New England Patriots 🇺🇸 (01:15)" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/Kansas_City_Chiefs_vs_New_England_Patriots.png" group-title="Eventi Live DLHD",Am. Football (NFL) 🏈 | 🏈 NFL : Kansas City Chiefs 🇺🇸 vs New England Patriots 🇺🇸 (01:15)
-https://dlstreams.pk/watch.php?id=766
-
-#EXTINF:-1 tvg-id="nflkansascitychiefsvsnewenglandpatriots" x-event-date="2026-12-23" tvg-name="Am. Football (NFL) 🏈 | 🏈 NFL : Kansas City Chiefs 🇺🇸 vs New England Patriots 🇺🇸 (01:15)" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/Kansas_City_Chiefs_vs_New_England_Patriots.png" group-title="Eventi Live DLHD",Am. Football (NFL) 🏈 | 🏈 NFL : Kansas City Chiefs 🇺🇸 vs New England Patriots 🇺🇸 (01:15)
-https://dlstreams.pk/watch.php?id=316
-
-#EXTINF:-1 tvg-id="nflkansascitychiefsvsnewenglandpatriots" x-event-date="2026-12-23" tvg-name="Am. Football (NFL) 🏈 | 🏈 NFL : Kansas City Chiefs 🇺🇸 vs New England Patriots 🇺🇸 (01:15)" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/Kansas_City_Chiefs_vs_New_England_Patriots.png" group-title="Eventi Live DLHD",Am. Football (NFL) 🏈 | 🏈 NFL : Kansas City Chiefs 🇺🇸 vs New England Patriots 🇺🇸 (01:15)
-https://dlstreams.pk/watch.php?id=44
-
-#EXTINF:-1 tvg-id="nflkansascitychiefsvsnewenglandpatriots" x-event-date="2026-12-23" tvg-name="Am. Football (NFL) 🏈 | 🏈 NFL : Kansas City Chiefs 🇺🇸 vs New England Patriots 🇺🇸 (01:15)" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/Kansas_City_Chiefs_vs_New_England_Patriots.png" group-title="Eventi Live DLHD",Am. Football (NFL) 🏈 | 🏈 NFL : Kansas City Chiefs 🇺🇸 vs New England Patriots 🇺🇸 (01:15)
-https://dlstreams.pk/watch.php?id=45
-
-#EXTINF:-1 tvg-id="nflkansascitychiefsvsnewenglandpatriots" x-event-date="2026-12-23" tvg-name="Am. Football (NFL) 🏈 | 🏈 NFL : Kansas City Chiefs 🇺🇸 vs New England Patriots 🇺🇸 (01:15)" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/Kansas_City_Chiefs_vs_New_England_Patriots.png" group-title="Eventi Live DLHD",Am. Football (NFL) 🏈 | 🏈 NFL : Kansas City Chiefs 🇺🇸 vs New England Patriots 🇺🇸 (01:15)
-https://dlstreams.pk/watch.php?id=111
-
-#EXTINF:-1 tvg-id="nflkansascitychiefsvsnewenglandpatriots" x-event-date="2026-12-23" tvg-name="Am. Football (NFL) 🏈 | 🏈 NFL : Kansas City Chiefs 🇺🇸 vs New England Patriots 🇺🇸 (01:15)" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/Kansas_City_Chiefs_vs_New_England_Patriots.png" group-title="Eventi Live DLHD",Am. Football (NFL) 🏈 | 🏈 NFL : Kansas City Chiefs 🇺🇸 vs New England Patriots 🇺🇸 (01:15)
-https://dlstreams.pk/watch.php?id=113
-
-#EXTINF:-1 tvg-id="nflkansascitychiefsvsnewenglandpatriots" x-event-date="2026-12-23" tvg-name="Am. Football (NFL) 🏈 | 🏈 NFL : Kansas City Chiefs 🇺🇸 vs New England Patriots 🇺🇸 (01:15)" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/Kansas_City_Chiefs_vs_New_England_Patriots.png" group-title="Eventi Live DLHD",Am. Football (NFL) 🏈 | 🏈 NFL : Kansas City Chiefs 🇺🇸 vs New England Patriots 🇺🇸 (01:15)
-https://dlstreams.pk/watch.php?id=114
-
-#EXTINF:-1 tvg-id="nflkansascitychiefsvsnewenglandpatriots" x-event-date="2026-12-23" tvg-name="Am. Football (NFL) 🏈 | 🏈 NFL : Kansas City Chiefs 🇺🇸 vs New England Patriots 🇺🇸 (01:15)" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/Kansas_City_Chiefs_vs_New_England_Patriots.png" group-title="Eventi Live DLHD",Am. Football (NFL) 🏈 | 🏈 NFL : Kansas City Chiefs 🇺🇸 vs New England Patriots 🇺🇸 (01:15)
-https://dlstreams.pk/watch.php?id=115
-
-#EXTINF:-1 tvg-id="nflkansascitychiefsvsnewenglandpatriots" x-event-date="2026-12-23" tvg-name="Am. Football (NFL) 🏈 | 🏈 NFL : Kansas City Chiefs 🇺🇸 vs New England Patriots 🇺🇸 (01:15)" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/Kansas_City_Chiefs_vs_New_England_Patriots.png" group-title="Eventi Live DLHD",Am. Football (NFL) 🏈 | 🏈 NFL : Kansas City Chiefs 🇺🇸 vs New England Patriots 🇺🇸 (01:15)
-https://dlstreams.pk/watch.php?id=839
-
-#EXTINF:-1 tvg-id="nflkansascitychiefsvsnewenglandpatriots" x-event-date="2026-12-23" tvg-name="Am. Football (NFL) 🏈 | 🏈 NFL : Kansas City Chiefs 🇺🇸 vs New England Patriots 🇺🇸 (01:15)" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/Kansas_City_Chiefs_vs_New_England_Patriots.png" group-title="Eventi Live DLHD",Am. Football (NFL) 🏈 | 🏈 NFL : Kansas City Chiefs 🇺🇸 vs New England Patriots 🇺🇸 (01:15)
-https://dlstreams.pk/watch.php?id=405
-
-#EXTINF:-1 tvg-id="nflkansascitychiefsvsnewenglandpatriots" x-event-date="2026-12-23" tvg-name="Am. Football (NFL) 🏈 | 🏈 NFL : Kansas City Chiefs 🇺🇸 vs New England Patriots 🇺🇸 (01:15)" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/Kansas_City_Chiefs_vs_New_England_Patriots.png" group-title="Eventi Live DLHD",Am. Football (NFL) 🏈 | 🏈 NFL : Kansas City Chiefs 🇺🇸 vs New England Patriots 🇺🇸 (01:15)
-https://dlstreams.pk/watch.php?id=117
-
-#EXTINF:-1 tvg-id="nflkansascitychiefsvsnewenglandpatriots" x-event-date="2026-12-23" tvg-name="Am. Football (NFL) 🏈 | 🏈 NFL : Kansas City Chiefs 🇺🇸 vs New England Patriots 🇺🇸 (01:15)" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/Kansas_City_Chiefs_vs_New_England_Patriots.png" group-title="Eventi Live DLHD",Am. Football (NFL) 🏈 | 🏈 NFL : Kansas City Chiefs 🇺🇸 vs New England Patriots 🇺🇸 (01:15)
-https://dlstreams.pk/watch.php?id=386
-
-#EXTINF:-1 tvg-id="nflkansascitychiefsvsnewenglandpatriots" x-event-date="2026-12-23" tvg-name="Am. Football (NFL) 🏈 | 🏈 NFL : Kansas City Chiefs 🇺🇸 vs New England Patriots 🇺🇸 (01:15)" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/Kansas_City_Chiefs_vs_New_England_Patriots.png" group-title="Eventi Live DLHD",Am. Football (NFL) 🏈 | 🏈 NFL : Kansas City Chiefs 🇺🇸 vs New England Patriots 🇺🇸 (01:15)
-https://dlstreams.pk/watch.php?id=740
-
-#EXTINF:-1 tvg-id="nflkansascitychiefsvsnewenglandpatriots" x-event-date="2026-12-23" tvg-name="Am. Football (NFL) 🏈 | 🏈 NFL : Kansas City Chiefs 🇺🇸 vs New England Patriots 🇺🇸 (01:15)" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/Kansas_City_Chiefs_vs_New_England_Patriots.png" group-title="Eventi Live DLHD",Am. Football (NFL) 🏈 | 🏈 NFL : Kansas City Chiefs 🇺🇸 vs New England Patriots 🇺🇸 (01:15)
-https://dlstreams.pk/watch.php?id=556
-
-#EXTINF:-1 tvg-id="nflkansascitychiefsvsnewenglandpatriots" x-event-date="2026-12-23" tvg-name="Am. Football (NFL) 🏈 | 🏈 NFL : Kansas City Chiefs 🇺🇸 vs New England Patriots 🇺🇸 (01:15)" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/Kansas_City_Chiefs_vs_New_England_Patriots.png" group-title="Eventi Live DLHD",Am. Football (NFL) 🏈 | 🏈 NFL : Kansas City Chiefs 🇺🇸 vs New England Patriots 🇺🇸 (01:15)
-https://dlstreams.pk/watch.php?id=135
-
-#EXTINF:-1 tvg-id="nflkansascitychiefsvsnewenglandpatriots" x-event-date="2026-12-23" tvg-name="Am. Football (NFL) 🏈 | 🏈 NFL : Kansas City Chiefs 🇺🇸 vs New England Patriots 🇺🇸 (01:15)" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/Kansas_City_Chiefs_vs_New_England_Patriots.png" group-title="Eventi Live DLHD",Am. Football (NFL) 🏈 | 🏈 NFL : Kansas City Chiefs 🇺🇸 vs New England Patriots 🇺🇸 (01:15)
-https://dlstreams.pk/watch.php?id=150
-
-#EXTINF:-1 tvg-id="nflkansascitychiefsvsnewenglandpatriots" x-event-date="2026-12-23" tvg-name="Am. Football (NFL) 🏈 | 🏈 NFL : Kansas City Chiefs 🇺🇸 vs New England Patriots 🇺🇸 (01:15)" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/Kansas_City_Chiefs_vs_New_England_Patriots.png" group-title="Eventi Live DLHD",Am. Football (NFL) 🏈 | 🏈 NFL : Kansas City Chiefs 🇺🇸 vs New England Patriots 🇺🇸 (01:15)
-https://dlstreams.pk/watch.php?id=82
-
-#EXTINF:-1 tvg-id="nflkansascitychiefsvsnewenglandpatriots" x-event-date="2026-12-23" tvg-name="Am. Football (NFL) 🏈 | 🏈 NFL : Kansas City Chiefs 🇺🇸 vs New England Patriots 🇺🇸 (01:15)" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/Kansas_City_Chiefs_vs_New_England_Patriots.png" group-title="Eventi Live DLHD",Am. Football (NFL) 🏈 | 🏈 NFL : Kansas City Chiefs 🇺🇸 vs New England Patriots 🇺🇸 (01:15)
-https://dlstreams.pk/watch.php?id=83
-
-#EXTINF:-1 tvg-id="nflkansascitychiefsvsnewenglandpatriots" x-event-date="2026-12-23" tvg-name="Am. Football (NFL) 🏈 | 🏈 NFL : Kansas City Chiefs 🇺🇸 vs New England Patriots 🇺🇸 (01:15)" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/Kansas_City_Chiefs_vs_New_England_Patriots.png" group-title="Eventi Live DLHD",Am. Football (NFL) 🏈 | 🏈 NFL : Kansas City Chiefs 🇺🇸 vs New England Patriots 🇺🇸 (01:15)
-https://dlstreams.pk/watch.php?id=1022
-
-#EXTINF:-1 tvg-id="nflkansascitychiefsvsnewenglandpatriots" x-event-date="2026-12-23" tvg-name="Am. Football (NFL) 🏈 | 🏈 NFL : Kansas City Chiefs 🇺🇸 vs New England Patriots 🇺🇸 (01:15)" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/Kansas_City_Chiefs_vs_New_England_Patriots.png" group-title="Eventi Live DLHD",Am. Football (NFL) 🏈 | 🏈 NFL : Kansas City Chiefs 🇺🇸 vs New England Patriots 🇺🇸 (01:15)
-https://dlstreams.pk/watch.php?id=375
-
-#EXTINF:-1 tvg-id="nflkansascitychiefsvsnewenglandpatriots" x-event-date="2026-12-23" tvg-name="Am. Football (NFL) 🏈 | 🏈 NFL : Kansas City Chiefs 🇺🇸 vs New England Patriots 🇺🇸 (01:15)" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/Kansas_City_Chiefs_vs_New_England_Patriots.png" group-title="Eventi Live DLHD",Am. Football (NFL) 🏈 | 🏈 NFL : Kansas City Chiefs 🇺🇸 vs New England Patriots 🇺🇸 (01:15)
-https://dlstreams.pk/watch.php?id=4030
-
-#EXTINF:-1 tvg-id="nflkansascitychiefsvsnewenglandpatriots" x-event-date="2026-12-23" tvg-name="Am. Football (NFL) 🏈 | 🏈 NFL : Kansas City Chiefs 🇺🇸 vs New England Patriots 🇺🇸 (01:15)" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/Kansas_City_Chiefs_vs_New_England_Patriots.png" group-title="Eventi Live DLHD",Am. Football (NFL) 🏈 | 🏈 NFL : Kansas City Chiefs 🇺🇸 vs New England Patriots 🇺🇸 (01:15)
-https://dlstreams.pk/watch.php?id=4030
-
-#EXTINF:-1 tvg-id="nflkansascitychiefsvsnewenglandpatriots" x-event-date="2026-12-23" tvg-name="Am. Football (NFL) 🏈 | 🏈 NFL : Kansas City Chiefs 🇺🇸 vs New England Patriots 🇺🇸 (01:15)" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/Kansas_City_Chiefs_vs_New_England_Patriots.png" group-title="Eventi Live DLHD",Am. Football (NFL) 🏈 | 🏈 NFL : Kansas City Chiefs 🇺🇸 vs New England Patriots 🇺🇸 (01:15)
-https://dlstreams.pk/watch.php?id=5011
-
-#EXTINF:-1 tvg-id="nflkansascitychiefsvsnewenglandpatriots" x-event-date="2026-12-23" tvg-name="Am. Football (NFL) 🏈 | 🏈 NFL : Kansas City Chiefs 🇺🇸 vs New England Patriots 🇺🇸 (01:15)" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/Kansas_City_Chiefs_vs_New_England_Patriots.png" group-title="Eventi Live DLHD",Am. Football (NFL) 🏈 | 🏈 NFL : Kansas City Chiefs 🇺🇸 vs New England Patriots 🇺🇸 (01:15)
-https://dlstreams.pk/watch.php?id=5040
-
 #EXTINF:-1 tvg-id="vtbunitedleaguecskamoscowvsbcsamara" x-event-date="2026-12-22" tvg-name="Basketball 🏀 | 🏀 VTB United League : CSKA Moscow 🇷🇺 vs BC Samara 🇷🇺 (16:00)" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/CSKA_Moscow_vs_BC_Samara.png" group-title="Eventi Live DLHD",Basketball 🏀 | 🏀 VTB United League : CSKA Moscow 🇷🇺 vs BC Samara 🇷🇺 (16:00)
 https://dlstreams.pk/watch.php?id=429
 
@@ -583,6 +514,210 @@ https://dlstreams.pk/watch.php?id=82
 
 #EXTINF:-1 tvg-id="argentinaliganacionalclubatléticolanúsvssanlorenzodealmagro" x-event-date="2026-12-23" tvg-name="Basketball 🏀 | 🏀 Argentina Liga Nacional : Club Atlético Lanús 🇦🇷 vs San Lorenzo de Almagro 🇦🇷 (01:00)" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/Club_Atletico_Lanus_vs_San_Lorenzo_de_Almagro.png" group-title="Eventi Live DLHD",Basketball 🏀 | 🏀 Argentina Liga Nacional : Club Atlético Lanús 🇦🇷 vs San Lorenzo de Almagro 🇦🇷 (01:00)
 https://dlstreams.pk/watch.php?id=746
+
+#EXTINF:-1 tvg-id="eurocupbahcesehirkolejivsbosna" x-event-date="2026-12-22" tvg-name="Eurocup Basketball 🏀 | 🏀 Eurocup : Bahcesehir Koleji 🇹🇷 vs Bosna 🇧🇦 (16:00)" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/Bahcesehir_Koleji_vs_Bosna.png" group-title="Eventi Live DLHD",Eurocup Basketball 🏀 | 🏀 Eurocup : Bahcesehir Koleji 🇹🇷 vs Bosna 🇧🇦 (16:00)
+https://dlstreams.pk/watch.php?id=889
+
+#EXTINF:-1 tvg-id="eurocupbahcesehirkolejivsbosna" x-event-date="2026-12-22" tvg-name="Eurocup Basketball 🏀 | 🏀 Eurocup : Bahcesehir Koleji 🇹🇷 vs Bosna 🇧🇦 (16:00)" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/Bahcesehir_Koleji_vs_Bosna.png" group-title="Eventi Live DLHD",Eurocup Basketball 🏀 | 🏀 Eurocup : Bahcesehir Koleji 🇹🇷 vs Bosna 🇧🇦 (16:00)
+https://dlstreams.pk/watch.php?id=139
+
+#EXTINF:-1 tvg-id="eurocupbahcesehirkolejivsbosna" x-event-date="2026-12-22" tvg-name="Eurocup Basketball 🏀 | 🏀 Eurocup : Bahcesehir Koleji 🇹🇷 vs Bosna 🇧🇦 (16:00)" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/Bahcesehir_Koleji_vs_Bosna.png" group-title="Eventi Live DLHD",Eurocup Basketball 🏀 | 🏀 Eurocup : Bahcesehir Koleji 🇹🇷 vs Bosna 🇧🇦 (16:00)
+https://dlstreams.pk/watch.php?id=105
+
+#EXTINF:-1 tvg-id="eurocupbahcesehirkolejivsbosna" x-event-date="2026-12-22" tvg-name="Eurocup Basketball 🏀 | 🏀 Eurocup : Bahcesehir Koleji 🇹🇷 vs Bosna 🇧🇦 (16:00)" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/Bahcesehir_Koleji_vs_Bosna.png" group-title="Eventi Live DLHD",Eurocup Basketball 🏀 | 🏀 Eurocup : Bahcesehir Koleji 🇹🇷 vs Bosna 🇧🇦 (16:00)
+https://dlstreams.pk/watch.php?id=102
+
+#EXTINF:-1 tvg-id="eurocupneptunasvsbuducnost" x-event-date="2026-12-22" tvg-name="Eurocup Basketball 🏀 | 🏀 Eurocup : Neptunas 🇱🇹 vs Buducnost 🇲🇪 (17:00)" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/Neptunas_vs_Buducnost.png" group-title="Eventi Live DLHD",Eurocup Basketball 🏀 | 🏀 Eurocup : Neptunas 🇱🇹 vs Buducnost 🇲🇪 (17:00)
+https://dlstreams.pk/watch.php?id=581
+
+#EXTINF:-1 tvg-id="eurocupneptunasvsbuducnost" x-event-date="2026-12-22" tvg-name="Eurocup Basketball 🏀 | 🏀 Eurocup : Neptunas 🇱🇹 vs Buducnost 🇲🇪 (17:00)" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/Neptunas_vs_Buducnost.png" group-title="Eventi Live DLHD",Eurocup Basketball 🏀 | 🏀 Eurocup : Neptunas 🇱🇹 vs Buducnost 🇲🇪 (17:00)
+https://dlstreams.pk/watch.php?id=106
+
+#EXTINF:-1 tvg-id="eurocupneptunasvsbuducnost" x-event-date="2026-12-22" tvg-name="Eurocup Basketball 🏀 | 🏀 Eurocup : Neptunas 🇱🇹 vs Buducnost 🇲🇪 (17:00)" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/Neptunas_vs_Buducnost.png" group-title="Eventi Live DLHD",Eurocup Basketball 🏀 | 🏀 Eurocup : Neptunas 🇱🇹 vs Buducnost 🇲🇪 (17:00)
+https://dlstreams.pk/watch.php?id=23
+
+#EXTINF:-1 tvg-id="eurocuplietkabelisvsbalkan" x-event-date="2026-12-22" tvg-name="Eurocup Basketball 🏀 | 🏀 Eurocup : Lietkabelis 🇱🇹 vs Balkan 🇧🇬 (17:00)" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/Lietkabelis_vs_Balkan.png" group-title="Eventi Live DLHD",Eurocup Basketball 🏀 | 🏀 Eurocup : Lietkabelis 🇱🇹 vs Balkan 🇧🇬 (17:00)
+https://dlstreams.pk/watch.php?id=430
+
+#EXTINF:-1 tvg-id="eurocuplietkabelisvsbalkan" x-event-date="2026-12-22" tvg-name="Eurocup Basketball 🏀 | 🏀 Eurocup : Lietkabelis 🇱🇹 vs Balkan 🇧🇬 (17:00)" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/Lietkabelis_vs_Balkan.png" group-title="Eventi Live DLHD",Eurocup Basketball 🏀 | 🏀 Eurocup : Lietkabelis 🇱🇹 vs Balkan 🇧🇬 (17:00)
+https://dlstreams.pk/watch.php?id=473
+
+#EXTINF:-1 tvg-id="eurocuplietkabelisvsbalkan" x-event-date="2026-12-22" tvg-name="Eurocup Basketball 🏀 | 🏀 Eurocup : Lietkabelis 🇱🇹 vs Balkan 🇧🇬 (17:00)" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/Lietkabelis_vs_Balkan.png" group-title="Eventi Live DLHD",Eurocup Basketball 🏀 | 🏀 Eurocup : Lietkabelis 🇱🇹 vs Balkan 🇧🇬 (17:00)
+https://dlstreams.pk/watch.php?id=107
+
+#EXTINF:-1 tvg-id="eurocuplietkabelisvsbalkan" x-event-date="2026-12-22" tvg-name="Eurocup Basketball 🏀 | 🏀 Eurocup : Lietkabelis 🇱🇹 vs Balkan 🇧🇬 (17:00)" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/Lietkabelis_vs_Balkan.png" group-title="Eventi Live DLHD",Eurocup Basketball 🏀 | 🏀 Eurocup : Lietkabelis 🇱🇹 vs Balkan 🇧🇬 (17:00)
+https://dlstreams.pk/watch.php?id=25
+
+#EXTINF:-1 tvg-id="eurocuparisvsrostock" x-event-date="2026-12-22" tvg-name="Eurocup Basketball 🏀 | 🏀 Eurocup : Aris 🇬🇷 vs Rostock 🇩🇪 (18:00)" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/Aris_vs_Rostock.png" group-title="Eventi Live DLHD",Eurocup Basketball 🏀 | 🏀 Eurocup : Aris 🇬🇷 vs Rostock 🇩🇪 (18:00)
+https://dlstreams.pk/watch.php?id=9
+
+#EXTINF:-1 tvg-id="eurocuparisvsrostock" x-event-date="2026-12-22" tvg-name="Eurocup Basketball 🏀 | 🏀 Eurocup : Aris 🇬🇷 vs Rostock 🇩🇪 (18:00)" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/Aris_vs_Rostock.png" group-title="Eventi Live DLHD",Eurocup Basketball 🏀 | 🏀 Eurocup : Aris 🇬🇷 vs Rostock 🇩🇪 (18:00)
+https://dlstreams.pk/watch.php?id=634
+
+#EXTINF:-1 tvg-id="eurocuparisvsrostock" x-event-date="2026-12-22" tvg-name="Eurocup Basketball 🏀 | 🏀 Eurocup : Aris 🇬🇷 vs Rostock 🇩🇪 (18:00)" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/Aris_vs_Rostock.png" group-title="Eventi Live DLHD",Eurocup Basketball 🏀 | 🏀 Eurocup : Aris 🇬🇷 vs Rostock 🇩🇪 (18:00)
+https://dlstreams.pk/watch.php?id=28
+
+#EXTINF:-1 tvg-id="eurocuparisvsrostock" x-event-date="2026-12-22" tvg-name="Eurocup Basketball 🏀 | 🏀 Eurocup : Aris 🇬🇷 vs Rostock 🇩🇪 (18:00)" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/Aris_vs_Rostock.png" group-title="Eventi Live DLHD",Eurocup Basketball 🏀 | 🏀 Eurocup : Aris 🇬🇷 vs Rostock 🇩🇪 (18:00)
+https://dlstreams.pk/watch.php?id=141
+
+#EXTINF:-1 tvg-id="eurocuptrentovsjlbourg" x-event-date="2026-12-22" tvg-name="Eurocup Basketball 🏀 | 🏀 Eurocup : Trento 🇮🇹 vs JL Bourg 🇫🇷 (18:00)" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/Trento_vs_JL_Bourg.png" group-title="Eventi Live DLHD",Eurocup Basketball 🏀 | 🏀 Eurocup : Trento 🇮🇹 vs JL Bourg 🇫🇷 (18:00)
+https://dlstreams.pk/watch.php?id=431
+
+#EXTINF:-1 tvg-id="eurocuptrentovsjlbourg" x-event-date="2026-12-22" tvg-name="Eurocup Basketball 🏀 | 🏀 Eurocup : Trento 🇮🇹 vs JL Bourg 🇫🇷 (18:00)" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/Trento_vs_JL_Bourg.png" group-title="Eventi Live DLHD",Eurocup Basketball 🏀 | 🏀 Eurocup : Trento 🇮🇹 vs JL Bourg 🇫🇷 (18:00)
+https://dlstreams.pk/watch.php?id=24
+
+#EXTINF:-1 tvg-id="eurocupslaskwroclawvschemnitz" x-event-date="2026-12-22" tvg-name="Eurocup Basketball 🏀 | 🏀 Eurocup : Slask Wroclaw 🇵🇱 vs Chemnitz 🇩🇪 (18:00)" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/Slask_Wroclaw_vs_Chemnitz.png" group-title="Eventi Live DLHD",Eurocup Basketball 🏀 | 🏀 Eurocup : Slask Wroclaw 🇵🇱 vs Chemnitz 🇩🇪 (18:00)
+https://dlstreams.pk/watch.php?id=10
+
+#EXTINF:-1 tvg-id="eurocupslaskwroclawvschemnitz" x-event-date="2026-12-22" tvg-name="Eurocup Basketball 🏀 | 🏀 Eurocup : Slask Wroclaw 🇵🇱 vs Chemnitz 🇩🇪 (18:00)" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/Slask_Wroclaw_vs_Chemnitz.png" group-title="Eventi Live DLHD",Eurocup Basketball 🏀 | 🏀 Eurocup : Slask Wroclaw 🇵🇱 vs Chemnitz 🇩🇪 (18:00)
+https://dlstreams.pk/watch.php?id=129
+
+#EXTINF:-1 tvg-id="eurocupsanpabloburgosvstortona" x-event-date="2026-12-22" tvg-name="Eurocup Basketball 🏀 | 🏀 Eurocup : San Pablo Burgos 🇪🇸 vs Tortona 🇮🇹 (19:30)" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/San_Pablo_Burgos_vs_Tortona.png" group-title="Eventi Live DLHD",Eurocup Basketball 🏀 | 🏀 Eurocup : San Pablo Burgos 🇪🇸 vs Tortona 🇮🇹 (19:30)
+https://dlstreams.pk/watch.php?id=106
+
+#EXTINF:-1 tvg-id="eurocupsanpabloburgosvstortona" x-event-date="2026-12-22" tvg-name="Eurocup Basketball 🏀 | 🏀 Eurocup : San Pablo Burgos 🇪🇸 vs Tortona 🇮🇹 (19:30)" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/San_Pablo_Burgos_vs_Tortona.png" group-title="Eventi Live DLHD",Eurocup Basketball 🏀 | 🏀 Eurocup : San Pablo Burgos 🇪🇸 vs Tortona 🇮🇹 (19:30)
+https://dlstreams.pk/watch.php?id=108
+
+#EXTINF:-1 tvg-id="eurocupsanpabloburgosvstortona" x-event-date="2026-12-22" tvg-name="Eurocup Basketball 🏀 | 🏀 Eurocup : San Pablo Burgos 🇪🇸 vs Tortona 🇮🇹 (19:30)" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/San_Pablo_Burgos_vs_Tortona.png" group-title="Eventi Live DLHD",Eurocup Basketball 🏀 | 🏀 Eurocup : San Pablo Burgos 🇪🇸 vs Tortona 🇮🇹 (19:30)
+https://dlstreams.pk/watch.php?id=23
+
+#EXTINF:-1 tvg-id="eurocupbcromavsmanresa" x-event-date="2026-12-22" tvg-name="Eurocup Basketball 🏀 | 🏀 Eurocup : BC Roma 🇮🇹 vs Manresa 🇪🇸 (20:00)" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/BC_Roma_vs_Manresa.png" group-title="Eventi Live DLHD",Eurocup Basketball 🏀 | 🏀 Eurocup : BC Roma 🇮🇹 vs Manresa 🇪🇸 (20:00)
+https://dlstreams.pk/watch.php?id=521
+
+#EXTINF:-1 tvg-id="eurocupbcromavsmanresa" x-event-date="2026-12-22" tvg-name="Eurocup Basketball 🏀 | 🏀 Eurocup : BC Roma 🇮🇹 vs Manresa 🇪🇸 (20:00)" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/BC_Roma_vs_Manresa.png" group-title="Eventi Live DLHD",Eurocup Basketball 🏀 | 🏀 Eurocup : BC Roma 🇮🇹 vs Manresa 🇪🇸 (20:00)
+https://dlstreams.pk/watch.php?id=431
+
+#EXTINF:-1 tvg-id="eurocupbcromavsmanresa" x-event-date="2026-12-22" tvg-name="Eurocup Basketball 🏀 | 🏀 Eurocup : BC Roma 🇮🇹 vs Manresa 🇪🇸 (20:00)" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/BC_Roma_vs_Manresa.png" group-title="Eventi Live DLHD",Eurocup Basketball 🏀 | 🏀 Eurocup : BC Roma 🇮🇹 vs Manresa 🇪🇸 (20:00)
+https://dlstreams.pk/watch.php?id=107
+
+#EXTINF:-1 tvg-id="eurocupbcromavsmanresa" x-event-date="2026-12-22" tvg-name="Eurocup Basketball 🏀 | 🏀 Eurocup : BC Roma 🇮🇹 vs Manresa 🇪🇸 (20:00)" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/BC_Roma_vs_Manresa.png" group-title="Eventi Live DLHD",Eurocup Basketball 🏀 | 🏀 Eurocup : BC Roma 🇮🇹 vs Manresa 🇪🇸 (20:00)
+https://dlstreams.pk/watch.php?id=24
+
+#EXTINF:-1 tvg-id="eurocupbcromavsmanresa" x-event-date="2026-12-22" tvg-name="Eurocup Basketball 🏀 | 🏀 Eurocup : BC Roma 🇮🇹 vs Manresa 🇪🇸 (20:00)" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/BC_Roma_vs_Manresa.png" group-title="Eventi Live DLHD",Eurocup Basketball 🏀 | 🏀 Eurocup : BC Roma 🇮🇹 vs Manresa 🇪🇸 (20:00)
+https://dlstreams.pk/watch.php?id=141
+
+#EXTINF:-1 tvg-id="euroleaguebesiktasvsfenerbahce" x-event-date="2026-12-22" tvg-name="Euroleague Basketball 🏀 | 🏀 Euroleague : Besiktas 🇹🇷 vs Fenerbahce 🇹🇷 (17:00)" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/Besiktas_vs_Fenerbahce.png" group-title="Eventi Live DLHD",Euroleague Basketball 🏀 | 🏀 Euroleague : Besiktas 🇹🇷 vs Fenerbahce 🇹🇷 (17:00)
+https://dlstreams.pk/watch.php?id=11
+
+#EXTINF:-1 tvg-id="euroleaguebesiktasvsfenerbahce" x-event-date="2026-12-22" tvg-name="Euroleague Basketball 🏀 | 🏀 Euroleague : Besiktas 🇹🇷 vs Fenerbahce 🇹🇷 (17:00)" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/Besiktas_vs_Fenerbahce.png" group-title="Eventi Live DLHD",Euroleague Basketball 🏀 | 🏀 Euroleague : Besiktas 🇹🇷 vs Fenerbahce 🇹🇷 (17:00)
+https://dlstreams.pk/watch.php?id=996
+
+#EXTINF:-1 tvg-id="euroleaguebesiktasvsfenerbahce" x-event-date="2026-12-22" tvg-name="Euroleague Basketball 🏀 | 🏀 Euroleague : Besiktas 🇹🇷 vs Fenerbahce 🇹🇷 (17:00)" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/Besiktas_vs_Fenerbahce.png" group-title="Eventi Live DLHD",Euroleague Basketball 🏀 | 🏀 Euroleague : Besiktas 🇹🇷 vs Fenerbahce 🇹🇷 (17:00)
+https://dlstreams.pk/watch.php?id=108
+
+#EXTINF:-1 tvg-id="euroleaguebesiktasvsfenerbahce" x-event-date="2026-12-22" tvg-name="Euroleague Basketball 🏀 | 🏀 Euroleague : Besiktas 🇹🇷 vs Fenerbahce 🇹🇷 (17:00)" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/Besiktas_vs_Fenerbahce.png" group-title="Eventi Live DLHD",Euroleague Basketball 🏀 | 🏀 Euroleague : Besiktas 🇹🇷 vs Fenerbahce 🇹🇷 (17:00)
+https://dlstreams.pk/watch.php?id=635
+
+#EXTINF:-1 tvg-id="euroleaguebesiktasvsfenerbahce" x-event-date="2026-12-22" tvg-name="Euroleague Basketball 🏀 | 🏀 Euroleague : Besiktas 🇹🇷 vs Fenerbahce 🇹🇷 (17:00)" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/Besiktas_vs_Fenerbahce.png" group-title="Eventi Live DLHD",Euroleague Basketball 🏀 | 🏀 Euroleague : Besiktas 🇹🇷 vs Fenerbahce 🇹🇷 (17:00)
+https://dlstreams.pk/watch.php?id=494
+
+#EXTINF:-1 tvg-id="euroleaguebesiktasvsfenerbahce" x-event-date="2026-12-22" tvg-name="Euroleague Basketball 🏀 | 🏀 Euroleague : Besiktas 🇹🇷 vs Fenerbahce 🇹🇷 (17:00)" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/Besiktas_vs_Fenerbahce.png" group-title="Eventi Live DLHD",Euroleague Basketball 🏀 | 🏀 Euroleague : Besiktas 🇹🇷 vs Fenerbahce 🇹🇷 (17:00)
+https://dlstreams.pk/watch.php?id=135
+
+#EXTINF:-1 tvg-id="euroleaguebesiktasvsfenerbahce" x-event-date="2026-12-22" tvg-name="Euroleague Basketball 🏀 | 🏀 Euroleague : Besiktas 🇹🇷 vs Fenerbahce 🇹🇷 (17:00)" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/Besiktas_vs_Fenerbahce.png" group-title="Eventi Live DLHD",Euroleague Basketball 🏀 | 🏀 Euroleague : Besiktas 🇹🇷 vs Fenerbahce 🇹🇷 (17:00)
+https://dlstreams.pk/watch.php?id=1027
+
+#EXTINF:-1 tvg-id="euroleaguebesiktasvsfenerbahce" x-event-date="2026-12-22" tvg-name="Euroleague Basketball 🏀 | 🏀 Euroleague : Besiktas 🇹🇷 vs Fenerbahce 🇹🇷 (17:00)" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/Besiktas_vs_Fenerbahce.png" group-title="Eventi Live DLHD",Euroleague Basketball 🏀 | 🏀 Euroleague : Besiktas 🇹🇷 vs Fenerbahce 🇹🇷 (17:00)
+https://dlstreams.pk/watch.php?id=1029
+
+#EXTINF:-1 tvg-id="euroleaguebesiktasvsfenerbahce" x-event-date="2026-12-22" tvg-name="Euroleague Basketball 🏀 | 🏀 Euroleague : Besiktas 🇹🇷 vs Fenerbahce 🇹🇷 (17:00)" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/Besiktas_vs_Fenerbahce.png" group-title="Eventi Live DLHD",Euroleague Basketball 🏀 | 🏀 Euroleague : Besiktas 🇹🇷 vs Fenerbahce 🇹🇷 (17:00)
+https://dlstreams.pk/watch.php?id=621
+
+#EXTINF:-1 tvg-id="euroleaguebesiktasvsfenerbahce" x-event-date="2026-12-22" tvg-name="Euroleague Basketball 🏀 | 🏀 Euroleague : Besiktas 🇹🇷 vs Fenerbahce 🇹🇷 (17:00)" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/Besiktas_vs_Fenerbahce.png" group-title="Eventi Live DLHD",Euroleague Basketball 🏀 | 🏀 Euroleague : Besiktas 🇹🇷 vs Fenerbahce 🇹🇷 (17:00)
+https://dlstreams.pk/watch.php?id=474
+
+#EXTINF:-1 tvg-id="euroleaguebesiktasvsfenerbahce" x-event-date="2026-12-22" tvg-name="Euroleague Basketball 🏀 | 🏀 Euroleague : Besiktas 🇹🇷 vs Fenerbahce 🇹🇷 (17:00)" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/Besiktas_vs_Fenerbahce.png" group-title="Eventi Live DLHD",Euroleague Basketball 🏀 | 🏀 Euroleague : Besiktas 🇹🇷 vs Fenerbahce 🇹🇷 (17:00)
+https://dlstreams.pk/watch.php?id=101
+
+#EXTINF:-1 tvg-id="euroleaguebesiktasvsfenerbahce" x-event-date="2026-12-22" tvg-name="Euroleague Basketball 🏀 | 🏀 Euroleague : Besiktas 🇹🇷 vs Fenerbahce 🇹🇷 (17:00)" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/Besiktas_vs_Fenerbahce.png" group-title="Eventi Live DLHD",Euroleague Basketball 🏀 | 🏀 Euroleague : Besiktas 🇹🇷 vs Fenerbahce 🇹🇷 (17:00)
+https://dlstreams.pk/watch.php?id=146
+
+#EXTINF:-1 tvg-id="euroleaguekonferenz" x-event-date="2026-12-22" tvg-name="Euroleague Basketball 🏀 | 🏀 Euroleague : Konferenz (18:45)" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/evento_Euroleague_Konferenz.png" group-title="Eventi Live DLHD",Euroleague Basketball 🏀 | 🏀 Euroleague : Konferenz (18:45)
+https://dlstreams.pk/watch.php?id=12
+
+#EXTINF:-1 tvg-id="euroleaguehapoeltelavivvspartizan" x-event-date="2026-12-22" tvg-name="Euroleague Basketball 🏀 | 🏀 Euroleague : Hapoel Tel-Aviv 🇮🇱 vs Partizan 🇷🇸 (18:45)" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/Hapoel_Tel_Aviv_vs_Partizan.png" group-title="Eventi Live DLHD",Euroleague Basketball 🏀 | 🏀 Euroleague : Hapoel Tel-Aviv 🇮🇱 vs Partizan 🇷🇸 (18:45)
+https://dlstreams.pk/watch.php?id=13
+
+#EXTINF:-1 tvg-id="euroleaguehapoeltelavivvspartizan" x-event-date="2026-12-22" tvg-name="Euroleague Basketball 🏀 | 🏀 Euroleague : Hapoel Tel-Aviv 🇮🇱 vs Partizan 🇷🇸 (18:45)" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/Hapoel_Tel_Aviv_vs_Partizan.png" group-title="Eventi Live DLHD",Euroleague Basketball 🏀 | 🏀 Euroleague : Hapoel Tel-Aviv 🇮🇱 vs Partizan 🇷🇸 (18:45)
+https://dlstreams.pk/watch.php?id=17
+
+#EXTINF:-1 tvg-id="euroleaguehapoeltelavivvspartizan" x-event-date="2026-12-22" tvg-name="Euroleague Basketball 🏀 | 🏀 Euroleague : Hapoel Tel-Aviv 🇮🇱 vs Partizan 🇷🇸 (18:45)" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/Hapoel_Tel_Aviv_vs_Partizan.png" group-title="Eventi Live DLHD",Euroleague Basketball 🏀 | 🏀 Euroleague : Hapoel Tel-Aviv 🇮🇱 vs Partizan 🇷🇸 (18:45)
+https://dlstreams.pk/watch.php?id=637
+
+#EXTINF:-1 tvg-id="euroleaguehapoeltelavivvspartizan" x-event-date="2026-12-22" tvg-name="Euroleague Basketball 🏀 | 🏀 Euroleague : Hapoel Tel-Aviv 🇮🇱 vs Partizan 🇷🇸 (18:45)" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/Hapoel_Tel_Aviv_vs_Partizan.png" group-title="Eventi Live DLHD",Euroleague Basketball 🏀 | 🏀 Euroleague : Hapoel Tel-Aviv 🇮🇱 vs Partizan 🇷🇸 (18:45)
+https://dlstreams.pk/watch.php?id=134
+
+#EXTINF:-1 tvg-id="euroleaguehapoeltelavivvspartizan" x-event-date="2026-12-22" tvg-name="Euroleague Basketball 🏀 | 🏀 Euroleague : Hapoel Tel-Aviv 🇮🇱 vs Partizan 🇷🇸 (18:45)" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/Hapoel_Tel_Aviv_vs_Partizan.png" group-title="Eventi Live DLHD",Euroleague Basketball 🏀 | 🏀 Euroleague : Hapoel Tel-Aviv 🇮🇱 vs Partizan 🇷🇸 (18:45)
+https://dlstreams.pk/watch.php?id=102
+
+#EXTINF:-1 tvg-id="euroleaguehapoeltelavivvspartizan" x-event-date="2026-12-22" tvg-name="Euroleague Basketball 🏀 | 🏀 Euroleague : Hapoel Tel-Aviv 🇮🇱 vs Partizan 🇷🇸 (18:45)" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/Hapoel_Tel_Aviv_vs_Partizan.png" group-title="Eventi Live DLHD",Euroleague Basketball 🏀 | 🏀 Euroleague : Hapoel Tel-Aviv 🇮🇱 vs Partizan 🇷🇸 (18:45)
+https://dlstreams.pk/watch.php?id=144
+
+#EXTINF:-1 tvg-id="euroleaguebayernvsolympiakos" x-event-date="2026-12-22" tvg-name="Euroleague Basketball 🏀 | 🏀 Euroleague : Bayern 🇩🇪 vs Olympiakos 🇬🇷 (19:00)" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/Bayern_vs_Olympiakos.png" group-title="Eventi Live DLHD",Euroleague Basketball 🏀 | 🏀 Euroleague : Bayern 🇩🇪 vs Olympiakos 🇬🇷 (19:00)
+https://dlstreams.pk/watch.php?id=14
+
+#EXTINF:-1 tvg-id="euroleaguebayernvsolympiakos" x-event-date="2026-12-22" tvg-name="Euroleague Basketball 🏀 | 🏀 Euroleague : Bayern 🇩🇪 vs Olympiakos 🇬🇷 (19:00)" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/Bayern_vs_Olympiakos.png" group-title="Eventi Live DLHD",Euroleague Basketball 🏀 | 🏀 Euroleague : Bayern 🇩🇪 vs Olympiakos 🇬🇷 (19:00)
+https://dlstreams.pk/watch.php?id=18
+
+#EXTINF:-1 tvg-id="euroleaguebayernvsolympiakos" x-event-date="2026-12-22" tvg-name="Euroleague Basketball 🏀 | 🏀 Euroleague : Bayern 🇩🇪 vs Olympiakos 🇬🇷 (19:00)" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/Bayern_vs_Olympiakos.png" group-title="Eventi Live DLHD",Euroleague Basketball 🏀 | 🏀 Euroleague : Bayern 🇩🇪 vs Olympiakos 🇬🇷 (19:00)
+https://dlstreams.pk/watch.php?id=638
+
+#EXTINF:-1 tvg-id="euroleaguebayernvsolympiakos" x-event-date="2026-12-22" tvg-name="Euroleague Basketball 🏀 | 🏀 Euroleague : Bayern 🇩🇪 vs Olympiakos 🇬🇷 (19:00)" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/Bayern_vs_Olympiakos.png" group-title="Eventi Live DLHD",Euroleague Basketball 🏀 | 🏀 Euroleague : Bayern 🇩🇪 vs Olympiakos 🇬🇷 (19:00)
+https://dlstreams.pk/watch.php?id=139
+
+#EXTINF:-1 tvg-id="euroleaguebayernvsolympiakos" x-event-date="2026-12-22" tvg-name="Euroleague Basketball 🏀 | 🏀 Euroleague : Bayern 🇩🇪 vs Olympiakos 🇬🇷 (19:00)" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/Bayern_vs_Olympiakos.png" group-title="Eventi Live DLHD",Euroleague Basketball 🏀 | 🏀 Euroleague : Bayern 🇩🇪 vs Olympiakos 🇬🇷 (19:00)
+https://dlstreams.pk/watch.php?id=103
+
+#EXTINF:-1 tvg-id="euroleagueasvellyonvilleurbannevsbarcelona" x-event-date="2026-12-22" tvg-name="Euroleague Basketball 🏀 | 🏀 Euroleague : ASVEL Lyon-Villeurbanne 🇫🇷 vs Barcelona 🇪🇸 (19:00)" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/ASVEL_Lyon_Villeurbanne_vs_Barcelona.png" group-title="Eventi Live DLHD",Euroleague Basketball 🏀 | 🏀 Euroleague : ASVEL Lyon-Villeurbanne 🇫🇷 vs Barcelona 🇪🇸 (19:00)
+https://dlstreams.pk/watch.php?id=15
+
+#EXTINF:-1 tvg-id="euroleagueasvellyonvilleurbannevsbarcelona" x-event-date="2026-12-22" tvg-name="Euroleague Basketball 🏀 | 🏀 Euroleague : ASVEL Lyon-Villeurbanne 🇫🇷 vs Barcelona 🇪🇸 (19:00)" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/ASVEL_Lyon_Villeurbanne_vs_Barcelona.png" group-title="Eventi Live DLHD",Euroleague Basketball 🏀 | 🏀 Euroleague : ASVEL Lyon-Villeurbanne 🇫🇷 vs Barcelona 🇪🇸 (19:00)
+https://dlstreams.pk/watch.php?id=19
+
+#EXTINF:-1 tvg-id="euroleagueasvellyonvilleurbannevsbarcelona" x-event-date="2026-12-22" tvg-name="Euroleague Basketball 🏀 | 🏀 Euroleague : ASVEL Lyon-Villeurbanne 🇫🇷 vs Barcelona 🇪🇸 (19:00)" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/ASVEL_Lyon_Villeurbanne_vs_Barcelona.png" group-title="Eventi Live DLHD",Euroleague Basketball 🏀 | 🏀 Euroleague : ASVEL Lyon-Villeurbanne 🇫🇷 vs Barcelona 🇪🇸 (19:00)
+https://dlstreams.pk/watch.php?id=996
+
+#EXTINF:-1 tvg-id="euroleagueasvellyonvilleurbannevsbarcelona" x-event-date="2026-12-22" tvg-name="Euroleague Basketball 🏀 | 🏀 Euroleague : ASVEL Lyon-Villeurbanne 🇫🇷 vs Barcelona 🇪🇸 (19:00)" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/ASVEL_Lyon_Villeurbanne_vs_Barcelona.png" group-title="Eventi Live DLHD",Euroleague Basketball 🏀 | 🏀 Euroleague : ASVEL Lyon-Villeurbanne 🇫🇷 vs Barcelona 🇪🇸 (19:00)
+https://dlstreams.pk/watch.php?id=633
+
+#EXTINF:-1 tvg-id="euroleagueasvellyonvilleurbannevsbarcelona" x-event-date="2026-12-22" tvg-name="Euroleague Basketball 🏀 | 🏀 Euroleague : ASVEL Lyon-Villeurbanne 🇫🇷 vs Barcelona 🇪🇸 (19:00)" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/ASVEL_Lyon_Villeurbanne_vs_Barcelona.png" group-title="Eventi Live DLHD",Euroleague Basketball 🏀 | 🏀 Euroleague : ASVEL Lyon-Villeurbanne 🇫🇷 vs Barcelona 🇪🇸 (19:00)
+https://dlstreams.pk/watch.php?id=117
+
+#EXTINF:-1 tvg-id="euroleagueasvellyonvilleurbannevsbarcelona" x-event-date="2026-12-22" tvg-name="Euroleague Basketball 🏀 | 🏀 Euroleague : ASVEL Lyon-Villeurbanne 🇫🇷 vs Barcelona 🇪🇸 (19:00)" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/ASVEL_Lyon_Villeurbanne_vs_Barcelona.png" group-title="Eventi Live DLHD",Euroleague Basketball 🏀 | 🏀 Euroleague : ASVEL Lyon-Villeurbanne 🇫🇷 vs Barcelona 🇪🇸 (19:00)
+https://dlstreams.pk/watch.php?id=5
+
+#EXTINF:-1 tvg-id="euroleagueasvellyonvilleurbannevsbarcelona" x-event-date="2026-12-22" tvg-name="Euroleague Basketball 🏀 | 🏀 Euroleague : ASVEL Lyon-Villeurbanne 🇫🇷 vs Barcelona 🇪🇸 (19:00)" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/ASVEL_Lyon_Villeurbanne_vs_Barcelona.png" group-title="Eventi Live DLHD",Euroleague Basketball 🏀 | 🏀 Euroleague : ASVEL Lyon-Villeurbanne 🇫🇷 vs Barcelona 🇪🇸 (19:00)
+https://dlstreams.pk/watch.php?id=26
+
+#EXTINF:-1 tvg-id="euroleagueasvellyonvilleurbannevsbarcelona" x-event-date="2026-12-22" tvg-name="Euroleague Basketball 🏀 | 🏀 Euroleague : ASVEL Lyon-Villeurbanne 🇫🇷 vs Barcelona 🇪🇸 (19:00)" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/ASVEL_Lyon_Villeurbanne_vs_Barcelona.png" group-title="Eventi Live DLHD",Euroleague Basketball 🏀 | 🏀 Euroleague : ASVEL Lyon-Villeurbanne 🇫🇷 vs Barcelona 🇪🇸 (19:00)
+https://dlstreams.pk/watch.php?id=147
+
+#EXTINF:-1 tvg-id="euroleaguevirtusbolognavsrealmadrid" x-event-date="2026-12-22" tvg-name="Euroleague Basketball 🏀 | 🏀 Euroleague : Virtus Bologna 🇮🇹 vs Real Madrid 🇪🇸 (19:30)" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/Virtus_Bologna_vs_Real_Madrid.png" group-title="Eventi Live DLHD",Euroleague Basketball 🏀 | 🏀 Euroleague : Virtus Bologna 🇮🇹 vs Real Madrid 🇪🇸 (19:30)
+https://dlstreams.pk/watch.php?id=16
+
+#EXTINF:-1 tvg-id="euroleaguevirtusbolognavsrealmadrid" x-event-date="2026-12-22" tvg-name="Euroleague Basketball 🏀 | 🏀 Euroleague : Virtus Bologna 🇮🇹 vs Real Madrid 🇪🇸 (19:30)" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/Virtus_Bologna_vs_Real_Madrid.png" group-title="Eventi Live DLHD",Euroleague Basketball 🏀 | 🏀 Euroleague : Virtus Bologna 🇮🇹 vs Real Madrid 🇪🇸 (19:30)
+https://dlstreams.pk/watch.php?id=437
+
+#EXTINF:-1 tvg-id="euroleaguevirtusbolognavsrealmadrid" x-event-date="2026-12-22" tvg-name="Euroleague Basketball 🏀 | 🏀 Euroleague : Virtus Bologna 🇮🇹 vs Real Madrid 🇪🇸 (19:30)" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/Virtus_Bologna_vs_Real_Madrid.png" group-title="Eventi Live DLHD",Euroleague Basketball 🏀 | 🏀 Euroleague : Virtus Bologna 🇮🇹 vs Real Madrid 🇪🇸 (19:30)
+https://dlstreams.pk/watch.php?id=20
+
+#EXTINF:-1 tvg-id="euroleaguevirtusbolognavsrealmadrid" x-event-date="2026-12-22" tvg-name="Euroleague Basketball 🏀 | 🏀 Euroleague : Virtus Bologna 🇮🇹 vs Real Madrid 🇪🇸 (19:30)" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/Virtus_Bologna_vs_Real_Madrid.png" group-title="Eventi Live DLHD",Euroleague Basketball 🏀 | 🏀 Euroleague : Virtus Bologna 🇮🇹 vs Real Madrid 🇪🇸 (19:30)
+https://dlstreams.pk/watch.php?id=621
+
+#EXTINF:-1 tvg-id="euroleaguevirtusbolognavsrealmadrid" x-event-date="2026-12-22" tvg-name="Euroleague Basketball 🏀 | 🏀 Euroleague : Virtus Bologna 🇮🇹 vs Real Madrid 🇪🇸 (19:30)" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/Virtus_Bologna_vs_Real_Madrid.png" group-title="Eventi Live DLHD",Euroleague Basketball 🏀 | 🏀 Euroleague : Virtus Bologna 🇮🇹 vs Real Madrid 🇪🇸 (19:30)
+https://dlstreams.pk/watch.php?id=635
+
+#EXTINF:-1 tvg-id="euroleaguevirtusbolognavsrealmadrid" x-event-date="2026-12-22" tvg-name="Euroleague Basketball 🏀 | 🏀 Euroleague : Virtus Bologna 🇮🇹 vs Real Madrid 🇪🇸 (19:30)" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/Virtus_Bologna_vs_Real_Madrid.png" group-title="Eventi Live DLHD",Euroleague Basketball 🏀 | 🏀 Euroleague : Virtus Bologna 🇮🇹 vs Real Madrid 🇪🇸 (19:30)
+https://dlstreams.pk/watch.php?id=291
+
+#EXTINF:-1 tvg-id="euroleaguevirtusbolognavsrealmadrid" x-event-date="2026-12-22" tvg-name="Euroleague Basketball 🏀 | 🏀 Euroleague : Virtus Bologna 🇮🇹 vs Real Madrid 🇪🇸 (19:30)" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/Virtus_Bologna_vs_Real_Madrid.png" group-title="Eventi Live DLHD",Euroleague Basketball 🏀 | 🏀 Euroleague : Virtus Bologna 🇮🇹 vs Real Madrid 🇪🇸 (19:30)
+https://dlstreams.pk/watch.php?id=6
+
+#EXTINF:-1 tvg-id="euroleaguevirtusbolognavsrealmadrid" x-event-date="2026-12-22" tvg-name="Euroleague Basketball 🏀 | 🏀 Euroleague : Virtus Bologna 🇮🇹 vs Real Madrid 🇪🇸 (19:30)" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/Virtus_Bologna_vs_Real_Madrid.png" group-title="Eventi Live DLHD",Euroleague Basketball 🏀 | 🏀 Euroleague : Virtus Bologna 🇮🇹 vs Real Madrid 🇪🇸 (19:30)
+https://dlstreams.pk/watch.php?id=473
+
+#EXTINF:-1 tvg-id="euroleaguevirtusbolognavsrealmadrid" x-event-date="2026-12-22" tvg-name="Euroleague Basketball 🏀 | 🏀 Euroleague : Virtus Bologna 🇮🇹 vs Real Madrid 🇪🇸 (19:30)" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/Virtus_Bologna_vs_Real_Madrid.png" group-title="Eventi Live DLHD",Euroleague Basketball 🏀 | 🏀 Euroleague : Virtus Bologna 🇮🇹 vs Real Madrid 🇪🇸 (19:30)
+https://dlstreams.pk/watch.php?id=101
 
 #EXTINF:-1 tvg-id="nbatorontoraptorsvswashingtonwizards" x-event-date="2026-12-23" tvg-name="NBA Basketball 🏀 | 🏀 NBA : Toronto Raptors 🇨🇦 vs Washington Wizards 🇺🇸 (00:00)" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/Toronto_Raptors_vs_Washington_Wizards.png" group-title="Eventi Live DLHD",NBA Basketball 🏀 | 🏀 NBA : Toronto Raptors 🇨🇦 vs Washington Wizards 🇺🇸 (00:00)
 https://dlstreams.pk/watch.php?id=1
@@ -1034,134 +1169,59 @@ https://dlstreams.pk/watch.php?id=00
 #EXTINF:-1 tvg-id="womenscollegebasketballcoppinstatevsdayton" x-event-date="2026-12-23" tvg-name="Men's College Basketball 🏀 | 🏀 Women's College Basketball : Coppin State 🇺🇸 vs Dayton 🇺🇸 (00:00)" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/Coppin_State_vs_Dayton.png" group-title="Eventi Live DLHD",Men's College Basketball 🏀 | 🏀 Women's College Basketball : Coppin State 🇺🇸 vs Dayton 🇺🇸 (00:00)
 https://dlstreams.pk/watch.php?id=00
 
-#EXTINF:-1 tvg-id="womenscollegebasketballdelawarestatevshofstra" x-event-date="2026-12-22" tvg-name="Women's College Basketball 🏀 | 🏀 Women's College Basketball : Delaware State 🇺🇸 vs Hofstra 🇺🇸 (16:00)" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/Delaware_State_vs_Hofstra.png" group-title="Eventi Live DLHD",Women's College Basketball 🏀 | 🏀 Women's College Basketball : Delaware State 🇺🇸 vs Hofstra 🇺🇸 (16:00)
-https://dlstreams.pk/watch.php?id=00
+#EXTINF:-1 tvg-id="x2obathroomstrophyhofstadewomen" x-event-date="2026-12-22" tvg-name="Cycling 🚴 | 🚴 X2O Bathrooms Trophy | Hofstade Women 🇧🇪 (12:30)" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/evento_X2O_Bathrooms_Trophy_Hofstade_Women.png" group-title="Eventi Live DLHD",Cycling 🚴 | 🚴 X2O Bathrooms Trophy | Hofstade Women 🇧🇪 (12:30)
+https://dlstreams.pk/watch.php?id=32
 
-#EXTINF:-1 tvg-id="womenscollegebasketballquinnipiacvssiena" x-event-date="2026-12-22" tvg-name="Women's College Basketball 🏀 | 🏀 Women's College Basketball : Quinnipiac 🇺🇸 vs Siena 🇺🇸 (16:00)" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/Quinnipiac_vs_Siena.png" group-title="Eventi Live DLHD",Women's College Basketball 🏀 | 🏀 Women's College Basketball : Quinnipiac 🇺🇸 vs Siena 🇺🇸 (16:00)
-https://dlstreams.pk/watch.php?id=00
+#EXTINF:-1 tvg-id="x2obathroomstrophyhofstadewomen" x-event-date="2026-12-22" tvg-name="Cycling 🚴 | 🚴 X2O Bathrooms Trophy | Hofstade Women 🇧🇪 (12:30)" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/evento_X2O_Bathrooms_Trophy_Hofstade_Women.png" group-title="Eventi Live DLHD",Cycling 🚴 | 🚴 X2O Bathrooms Trophy | Hofstade Women 🇧🇪 (12:30)
+https://dlstreams.pk/watch.php?id=57
 
-#EXTINF:-1 tvg-id="womenscollegebasketballtowsonvsstetson" x-event-date="2026-12-22" tvg-name="Women's College Basketball 🏀 | 🏀 Women's College Basketball : Towson 🇺🇸 vs Stetson 🇺🇸 (16:30)" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/Towson_vs_Stetson.png" group-title="Eventi Live DLHD",Women's College Basketball 🏀 | 🏀 Women's College Basketball : Towson 🇺🇸 vs Stetson 🇺🇸 (16:30)
-https://dlstreams.pk/watch.php?id=00
+#EXTINF:-1 tvg-id="x2obathroomstrophyhofstadewomen" x-event-date="2026-12-22" tvg-name="Cycling 🚴 | 🚴 X2O Bathrooms Trophy | Hofstade Women 🇧🇪 (12:30)" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/evento_X2O_Bathrooms_Trophy_Hofstade_Women.png" group-title="Eventi Live DLHD",Cycling 🚴 | 🚴 X2O Bathrooms Trophy | Hofstade Women 🇧🇪 (12:30)
+https://dlstreams.pk/watch.php?id=524
 
-#EXTINF:-1 tvg-id="womenscollegebasketballsaintpetersvssacredheart" x-event-date="2026-12-22" tvg-name="Women's College Basketball 🏀 | 🏀 Women's College Basketball : Saint Peter's 🇺🇸 vs Sacred Heart 🇺🇸 (16:30)" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/Saint_Peter_s_vs_Sacred_Heart.png" group-title="Eventi Live DLHD",Women's College Basketball 🏀 | 🏀 Women's College Basketball : Saint Peter's 🇺🇸 vs Sacred Heart 🇺🇸 (16:30)
-https://dlstreams.pk/watch.php?id=00
+#EXTINF:-1 tvg-id="x2obathroomstrophyhofstadewomen" x-event-date="2026-12-22" tvg-name="Cycling 🚴 | 🚴 X2O Bathrooms Trophy | Hofstade Women 🇧🇪 (12:30)" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/evento_X2O_Bathrooms_Trophy_Hofstade_Women.png" group-title="Eventi Live DLHD",Cycling 🚴 | 🚴 X2O Bathrooms Trophy | Hofstade Women 🇧🇪 (12:30)
+https://dlstreams.pk/watch.php?id=772
 
-#EXTINF:-1 tvg-id="womenscollegebasketballdetroitmercyvsmichigan" x-event-date="2026-12-22" tvg-name="Women's College Basketball 🏀 | 🏀 Women's College Basketball : Detroit Mercy 🇺🇸 vs Michigan 🇺🇸 (17:00)" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/Detroit_Mercy_vs_Michigan.png" group-title="Eventi Live DLHD",Women's College Basketball 🏀 | 🏀 Women's College Basketball : Detroit Mercy 🇺🇸 vs Michigan 🇺🇸 (17:00)
-https://dlstreams.pk/watch.php?id=00
+#EXTINF:-1 tvg-id="x2obathroomstrophyhofstadewomen" x-event-date="2026-12-22" tvg-name="Cycling 🚴 | 🚴 X2O Bathrooms Trophy | Hofstade Women 🇧🇪 (12:30)" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/evento_X2O_Bathrooms_Trophy_Hofstade_Women.png" group-title="Eventi Live DLHD",Cycling 🚴 | 🚴 X2O Bathrooms Trophy | Hofstade Women 🇧🇪 (12:30)
+https://dlstreams.pk/watch.php?id=231
 
-#EXTINF:-1 tvg-id="womenscollegebasketballcolumbiacollegescvswesterncarolina" x-event-date="2026-12-22" tvg-name="Women's College Basketball 🏀 | 🏀 Women's College Basketball : Columbia College (SC) 🇺🇸 vs Western Carolina 🇺🇸 (17:00)" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/Columbia_College_SC_vs_Western_Carolina.png" group-title="Eventi Live DLHD",Women's College Basketball 🏀 | 🏀 Women's College Basketball : Columbia College (SC) 🇺🇸 vs Western Carolina 🇺🇸 (17:00)
-https://dlstreams.pk/watch.php?id=00
+#EXTINF:-1 tvg-id="x2obathroomstrophyhofstadewomen" x-event-date="2026-12-22" tvg-name="Cycling 🚴 | 🚴 X2O Bathrooms Trophy | Hofstade Women 🇧🇪 (12:30)" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/evento_X2O_Bathrooms_Trophy_Hofstade_Women.png" group-title="Eventi Live DLHD",Cycling 🚴 | 🚴 X2O Bathrooms Trophy | Hofstade Women 🇧🇪 (12:30)
+https://dlstreams.pk/watch.php?id=878
 
-#EXTINF:-1 tvg-id="womenscollegebasketballamericanvsumbc" x-event-date="2026-12-22" tvg-name="Women's College Basketball 🏀 | 🏀 Women's College Basketball : American 🇺🇸 vs UMBC 🇺🇸 (17:00)" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/American_vs_UMBC.png" group-title="Eventi Live DLHD",Women's College Basketball 🏀 | 🏀 Women's College Basketball : American 🇺🇸 vs UMBC 🇺🇸 (17:00)
-https://dlstreams.pk/watch.php?id=00
+#EXTINF:-1 tvg-id="x2obathroomstrophyhofstadewomen" x-event-date="2026-12-22" tvg-name="Cycling 🚴 | 🚴 X2O Bathrooms Trophy | Hofstade Women 🇧🇪 (12:30)" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/evento_X2O_Bathrooms_Trophy_Hofstade_Women.png" group-title="Eventi Live DLHD",Cycling 🚴 | 🚴 X2O Bathrooms Trophy | Hofstade Women 🇧🇪 (12:30)
+https://dlstreams.pk/watch.php?id=41
 
-#EXTINF:-1 tvg-id="womenscollegebasketballradfordvsvirginiatech" x-event-date="2026-12-22" tvg-name="Women's College Basketball 🏀 | 🏀 Women's College Basketball : Radford 🇺🇸 vs Virginia Tech 🇺🇸 (17:00)" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/Radford_vs_Virginia_Tech.png" group-title="Eventi Live DLHD",Women's College Basketball 🏀 | 🏀 Women's College Basketball : Radford 🇺🇸 vs Virginia Tech 🇺🇸 (17:00)
-https://dlstreams.pk/watch.php?id=00
+#EXTINF:-1 tvg-id="x2obathroomstrophyhofstadewomen" x-event-date="2026-12-22" tvg-name="Cycling 🚴 | 🚴 X2O Bathrooms Trophy | Hofstade Women 🇧🇪 (12:30)" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/evento_X2O_Bathrooms_Trophy_Hofstade_Women.png" group-title="Eventi Live DLHD",Cycling 🚴 | 🚴 X2O Bathrooms Trophy | Hofstade Women 🇧🇪 (12:30)
+https://dlstreams.pk/watch.php?id=903
 
-#EXTINF:-1 tvg-id="womenscollegebasketballtennesseestatevsvanderbilt" x-event-date="2026-12-22" tvg-name="Women's College Basketball 🏀 | 🏀 Women's College Basketball : Tennessee State 🇺🇸 vs Vanderbilt 🇺🇸 (18:00)" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/Tennessee_State_vs_Vanderbilt.png" group-title="Eventi Live DLHD",Women's College Basketball 🏀 | 🏀 Women's College Basketball : Tennessee State 🇺🇸 vs Vanderbilt 🇺🇸 (18:00)
-https://dlstreams.pk/watch.php?id=00
+#EXTINF:-1 tvg-id="x2obathroomstrophyhofstadewomen" x-event-date="2026-12-22" tvg-name="Cycling 🚴 | 🚴 X2O Bathrooms Trophy | Hofstade Women 🇧🇪 (12:30)" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/evento_X2O_Bathrooms_Trophy_Hofstade_Women.png" group-title="Eventi Live DLHD",Cycling 🚴 | 🚴 X2O Bathrooms Trophy | Hofstade Women 🇧🇪 (12:30)
+https://dlstreams.pk/watch.php?id=894
 
-#EXTINF:-1 tvg-id="womenscollegebasketballbuffalovsdrexel" x-event-date="2026-12-22" tvg-name="Women's College Basketball 🏀 | 🏀 Women's College Basketball : Buffalo 🇺🇸 vs Drexel 🇺🇸 (18:00)" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/Buffalo_vs_Drexel.png" group-title="Eventi Live DLHD",Women's College Basketball 🏀 | 🏀 Women's College Basketball : Buffalo 🇺🇸 vs Drexel 🇺🇸 (18:00)
-https://dlstreams.pk/watch.php?id=00
+#EXTINF:-1 tvg-id="x2obathroomstrophyhofstademen" x-event-date="2026-12-22" tvg-name="Cycling 🚴 | 🚴 X2O Bathrooms Trophy | Hofstade Men 🇧🇪 (14:00)" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/evento_X2O_Bathrooms_Trophy_Hofstade_Men.png" group-title="Eventi Live DLHD",Cycling 🚴 | 🚴 X2O Bathrooms Trophy | Hofstade Men 🇧🇪 (14:00)
+https://dlstreams.pk/watch.php?id=32
 
-#EXTINF:-1 tvg-id="womenscollegebasketballsouthernmississippivsvcu" x-event-date="2026-12-22" tvg-name="Women's College Basketball 🏀 | 🏀 Women's College Basketball : Southern Mississippi 🇺🇸 vs VCU 🇺🇸 (18:00)" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/Southern_Mississippi_vs_VCU.png" group-title="Eventi Live DLHD",Women's College Basketball 🏀 | 🏀 Women's College Basketball : Southern Mississippi 🇺🇸 vs VCU 🇺🇸 (18:00)
-https://dlstreams.pk/watch.php?id=00
+#EXTINF:-1 tvg-id="x2obathroomstrophyhofstademen" x-event-date="2026-12-22" tvg-name="Cycling 🚴 | 🚴 X2O Bathrooms Trophy | Hofstade Men 🇧🇪 (14:00)" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/evento_X2O_Bathrooms_Trophy_Hofstade_Men.png" group-title="Eventi Live DLHD",Cycling 🚴 | 🚴 X2O Bathrooms Trophy | Hofstade Men 🇧🇪 (14:00)
+https://dlstreams.pk/watch.php?id=57
 
-#EXTINF:-1 tvg-id="womenscollegebasketballwestgeorgiavsgeorgiatech" x-event-date="2026-12-22" tvg-name="Women's College Basketball 🏀 | 🏀 Women's College Basketball : West Georgia 🇺🇸 vs Georgia Tech 🇺🇸 (18:00)" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/West_Georgia_vs_Georgia_Tech.png" group-title="Eventi Live DLHD",Women's College Basketball 🏀 | 🏀 Women's College Basketball : West Georgia 🇺🇸 vs Georgia Tech 🇺🇸 (18:00)
-https://dlstreams.pk/watch.php?id=00
+#EXTINF:-1 tvg-id="x2obathroomstrophyhofstademen" x-event-date="2026-12-22" tvg-name="Cycling 🚴 | 🚴 X2O Bathrooms Trophy | Hofstade Men 🇧🇪 (14:00)" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/evento_X2O_Bathrooms_Trophy_Hofstade_Men.png" group-title="Eventi Live DLHD",Cycling 🚴 | 🚴 X2O Bathrooms Trophy | Hofstade Men 🇧🇪 (14:00)
+https://dlstreams.pk/watch.php?id=524
 
-#EXTINF:-1 tvg-id="womenscollegebasketballmainevsgeorgewashington" x-event-date="2026-12-22" tvg-name="Women's College Basketball 🏀 | 🏀 Women's College Basketball : Maine 🇺🇸 vs George Washington 🇺🇸 (18:00)" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/Maine_vs_George_Washington.png" group-title="Eventi Live DLHD",Women's College Basketball 🏀 | 🏀 Women's College Basketball : Maine 🇺🇸 vs George Washington 🇺🇸 (18:00)
-https://dlstreams.pk/watch.php?id=00
+#EXTINF:-1 tvg-id="x2obathroomstrophyhofstademen" x-event-date="2026-12-22" tvg-name="Cycling 🚴 | 🚴 X2O Bathrooms Trophy | Hofstade Men 🇧🇪 (14:00)" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/evento_X2O_Bathrooms_Trophy_Hofstade_Men.png" group-title="Eventi Live DLHD",Cycling 🚴 | 🚴 X2O Bathrooms Trophy | Hofstade Men 🇧🇪 (14:00)
+https://dlstreams.pk/watch.php?id=772
 
-#EXTINF:-1 tvg-id="womenscollegebasketballlemoynevsstbonaventure" x-event-date="2026-12-22" tvg-name="Women's College Basketball 🏀 | 🏀 Women's College Basketball : Le Moyne 🇺🇸 vs St. Bonaventure 🇺🇸 (18:00)" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/Le_Moyne_vs_St_Bonaventure.png" group-title="Eventi Live DLHD",Women's College Basketball 🏀 | 🏀 Women's College Basketball : Le Moyne 🇺🇸 vs St. Bonaventure 🇺🇸 (18:00)
-https://dlstreams.pk/watch.php?id=00
+#EXTINF:-1 tvg-id="x2obathroomstrophyhofstademen" x-event-date="2026-12-22" tvg-name="Cycling 🚴 | 🚴 X2O Bathrooms Trophy | Hofstade Men 🇧🇪 (14:00)" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/evento_X2O_Bathrooms_Trophy_Hofstade_Men.png" group-title="Eventi Live DLHD",Cycling 🚴 | 🚴 X2O Bathrooms Trophy | Hofstade Men 🇧🇪 (14:00)
+https://dlstreams.pk/watch.php?id=231
 
-#EXTINF:-1 tvg-id="womenscollegebasketballwinthropvseastcarolina" x-event-date="2026-12-22" tvg-name="Women's College Basketball 🏀 | 🏀 Women's College Basketball : Winthrop 🇺🇸 vs East Carolina 🇺🇸 (18:00)" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/Winthrop_vs_East_Carolina.png" group-title="Eventi Live DLHD",Women's College Basketball 🏀 | 🏀 Women's College Basketball : Winthrop 🇺🇸 vs East Carolina 🇺🇸 (18:00)
-https://dlstreams.pk/watch.php?id=00
+#EXTINF:-1 tvg-id="x2obathroomstrophyhofstademen" x-event-date="2026-12-22" tvg-name="Cycling 🚴 | 🚴 X2O Bathrooms Trophy | Hofstade Men 🇧🇪 (14:00)" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/evento_X2O_Bathrooms_Trophy_Hofstade_Men.png" group-title="Eventi Live DLHD",Cycling 🚴 | 🚴 X2O Bathrooms Trophy | Hofstade Men 🇧🇪 (14:00)
+https://dlstreams.pk/watch.php?id=878
 
-#EXTINF:-1 tvg-id="womenscollegebasketballfloridagulfcoastvsabilenechristian" x-event-date="2026-12-22" tvg-name="Women's College Basketball 🏀 | 🏀 Women's College Basketball : Florida Gulf Coast 🇺🇸 vs Abilene Christian 🇺🇸 (18:00)" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/Florida_Gulf_Coast_vs_Abilene_Christian.png" group-title="Eventi Live DLHD",Women's College Basketball 🏀 | 🏀 Women's College Basketball : Florida Gulf Coast 🇺🇸 vs Abilene Christian 🇺🇸 (18:00)
-https://dlstreams.pk/watch.php?id=00
+#EXTINF:-1 tvg-id="x2obathroomstrophyhofstademen" x-event-date="2026-12-22" tvg-name="Cycling 🚴 | 🚴 X2O Bathrooms Trophy | Hofstade Men 🇧🇪 (14:00)" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/evento_X2O_Bathrooms_Trophy_Hofstade_Men.png" group-title="Eventi Live DLHD",Cycling 🚴 | 🚴 X2O Bathrooms Trophy | Hofstade Men 🇧🇪 (14:00)
+https://dlstreams.pk/watch.php?id=41
 
-#EXTINF:-1 tvg-id="womenscollegebasketballcanisiusvsmountstmarys" x-event-date="2026-12-22" tvg-name="Women's College Basketball 🏀 | 🏀 Women's College Basketball : Canisius 🇺🇸 vs Mount St. Mary's 🇺🇸 (18:00)" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/Canisius_vs_Mount_St_Mary_s.png" group-title="Eventi Live DLHD",Women's College Basketball 🏀 | 🏀 Women's College Basketball : Canisius 🇺🇸 vs Mount St. Mary's 🇺🇸 (18:00)
-https://dlstreams.pk/watch.php?id=00
+#EXTINF:-1 tvg-id="x2obathroomstrophyhofstademen" x-event-date="2026-12-22" tvg-name="Cycling 🚴 | 🚴 X2O Bathrooms Trophy | Hofstade Men 🇧🇪 (14:00)" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/evento_X2O_Bathrooms_Trophy_Hofstade_Men.png" group-title="Eventi Live DLHD",Cycling 🚴 | 🚴 X2O Bathrooms Trophy | Hofstade Men 🇧🇪 (14:00)
+https://dlstreams.pk/watch.php?id=903
 
-#EXTINF:-1 tvg-id="womenscollegebasketballualbanyvsumassamherst" x-event-date="2026-12-22" tvg-name="Women's College Basketball 🏀 | 🏀 Women's College Basketball : UAlbany 🇺🇸 vs UMass Amherst 🇺🇸 (18:30)" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/UAlbany_vs_UMass_Amherst.png" group-title="Eventi Live DLHD",Women's College Basketball 🏀 | 🏀 Women's College Basketball : UAlbany 🇺🇸 vs UMass Amherst 🇺🇸 (18:30)
-https://dlstreams.pk/watch.php?id=00
-
-#EXTINF:-1 tvg-id="womenscollegebasketballulmonroevsoklahoma" x-event-date="2026-12-22" tvg-name="Women's College Basketball 🏀 | 🏀 Women's College Basketball : UL Monroe 🇺🇸 vs Oklahoma 🇺🇸 (19:00)" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/UL_Monroe_vs_Oklahoma.png" group-title="Eventi Live DLHD",Women's College Basketball 🏀 | 🏀 Women's College Basketball : UL Monroe 🇺🇸 vs Oklahoma 🇺🇸 (19:00)
-https://dlstreams.pk/watch.php?id=00
-
-#EXTINF:-1 tvg-id="womenscollegebasketballuniversityofdelawarevsbucknell" x-event-date="2026-12-22" tvg-name="Women's College Basketball 🏀 | 🏀 Women's College Basketball : University of Delaware 🇺🇸 vs Bucknell 🇺🇸 (19:00)" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/University_of_Delaware_vs_Bucknell.png" group-title="Eventi Live DLHD",Women's College Basketball 🏀 | 🏀 Women's College Basketball : University of Delaware 🇺🇸 vs Bucknell 🇺🇸 (19:00)
-https://dlstreams.pk/watch.php?id=00
-
-#EXTINF:-1 tvg-id="womenscollegebasketballalabamastatevsuniversityofgeorgia" x-event-date="2026-12-22" tvg-name="Women's College Basketball 🏀 | 🏀 Women's College Basketball : Alabama State 🇺🇸 vs University of Georgia 🇺🇸 (19:00)" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/Alabama_State_vs_University_of_Georgia.png" group-title="Eventi Live DLHD",Women's College Basketball 🏀 | 🏀 Women's College Basketball : Alabama State 🇺🇸 vs University of Georgia 🇺🇸 (19:00)
-https://dlstreams.pk/watch.php?id=00
-
-#EXTINF:-1 tvg-id="womenscollegebasketballmoreheadstatevstennessee" x-event-date="2026-12-22" tvg-name="Women's College Basketball 🏀 | 🏀 Women's College Basketball : Morehead State 🇺🇸 vs Tennessee 🇺🇸 (19:00)" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/Morehead_State_vs_Tennessee.png" group-title="Eventi Live DLHD",Women's College Basketball 🏀 | 🏀 Women's College Basketball : Morehead State 🇺🇸 vs Tennessee 🇺🇸 (19:00)
-https://dlstreams.pk/watch.php?id=00
-
-#EXTINF:-1 tvg-id="womenscollegebasketballsoutheastmissouristatevscentralarkansas" x-event-date="2026-12-22" tvg-name="Women's College Basketball 🏀 | 🏀 Women's College Basketball : Southeast Missouri State 🇺🇸 vs Central Arkansas 🇺🇸 (19:00)" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/Southeast_Missouri_State_vs_Central_Arkansas.png" group-title="Eventi Live DLHD",Women's College Basketball 🏀 | 🏀 Women's College Basketball : Southeast Missouri State 🇺🇸 vs Central Arkansas 🇺🇸 (19:00)
-https://dlstreams.pk/watch.php?id=00
-
-#EXTINF:-1 tvg-id="womenscollegebasketballlasierravsutahtech" x-event-date="2026-12-22" tvg-name="Women's College Basketball 🏀 | 🏀 Women's College Basketball : La Sierra 🇺🇸 vs Utah Tech 🇺🇸 (20:00)" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/La_Sierra_vs_Utah_Tech.png" group-title="Eventi Live DLHD",Women's College Basketball 🏀 | 🏀 Women's College Basketball : La Sierra 🇺🇸 vs Utah Tech 🇺🇸 (20:00)
-https://dlstreams.pk/watch.php?id=00
-
-#EXTINF:-1 tvg-id="womenscollegebasketballutahvsarizonastate" x-event-date="2026-12-22" tvg-name="Women's College Basketball 🏀 | 🏀 Women's College Basketball : Utah 🇺🇸 vs Arizona State 🇺🇸 (20:00)" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/Utah_vs_Arizona_State.png" group-title="Eventi Live DLHD",Women's College Basketball 🏀 | 🏀 Women's College Basketball : Utah 🇺🇸 vs Arizona State 🇺🇸 (20:00)
-https://dlstreams.pk/watch.php?id=00
-
-#EXTINF:-1 tvg-id="womenscollegebasketballcoastalcarolinavsalabama" x-event-date="2026-12-22" tvg-name="Women's College Basketball 🏀 | 🏀 Women's College Basketball : Coastal Carolina 🇺🇸 vs Alabama 🇺🇸 (20:00)" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/Coastal_Carolina_vs_Alabama.png" group-title="Eventi Live DLHD",Women's College Basketball 🏀 | 🏀 Women's College Basketball : Coastal Carolina 🇺🇸 vs Alabama 🇺🇸 (20:00)
-https://dlstreams.pk/watch.php?id=00
-
-#EXTINF:-1 tvg-id="womenscollegebasketballnorfolkstatevsnorthcarolina" x-event-date="2026-12-22" tvg-name="Women's College Basketball 🏀 | 🏀 Women's College Basketball : Norfolk State 🇺🇸 vs North Carolina 🇺🇸 (21:00)" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/Norfolk_State_vs_North_Carolina.png" group-title="Eventi Live DLHD",Women's College Basketball 🏀 | 🏀 Women's College Basketball : Norfolk State 🇺🇸 vs North Carolina 🇺🇸 (21:00)
-https://dlstreams.pk/watch.php?id=664
-
-#EXTINF:-1 tvg-id="womenscollegebasketballsanjoséstatevssandiego" x-event-date="2026-12-22" tvg-name="Women's College Basketball 🏀 | 🏀 Women's College Basketball : San José State 🇺🇸 vs San Diego 🇺🇸 (21:00)" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/San_Jose_State_vs_San_Diego.png" group-title="Eventi Live DLHD",Women's College Basketball 🏀 | 🏀 Women's College Basketball : San José State 🇺🇸 vs San Diego 🇺🇸 (21:00)
-https://dlstreams.pk/watch.php?id=00
-
-#EXTINF:-1 tvg-id="womenscollegebasketballmontanastatevssantaclara" x-event-date="2026-12-22" tvg-name="Women's College Basketball 🏀 | 🏀 Women's College Basketball : Montana State 🇺🇸 vs Santa Clara 🇺🇸 (21:00)" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/Montana_State_vs_Santa_Clara.png" group-title="Eventi Live DLHD",Women's College Basketball 🏀 | 🏀 Women's College Basketball : Montana State 🇺🇸 vs Santa Clara 🇺🇸 (21:00)
-https://dlstreams.pk/watch.php?id=00
-
-#EXTINF:-1 tvg-id="womenscollegebasketballniagaravsrider" x-event-date="2026-12-22" tvg-name="Women's College Basketball 🏀 | 🏀 Women's College Basketball : Niagara 🇺🇸 vs Rider 🇺🇸 (21:00)" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/Niagara_vs_Rider.png" group-title="Eventi Live DLHD",Women's College Basketball 🏀 | 🏀 Women's College Basketball : Niagara 🇺🇸 vs Rider 🇺🇸 (21:00)
-https://dlstreams.pk/watch.php?id=00
-
-#EXTINF:-1 tvg-id="womenscollegebasketballseattleuvsidaho" x-event-date="2026-12-22" tvg-name="Women's College Basketball 🏀 | 🏀 Women's College Basketball : Seattle U 🇺🇸 vs Idaho 🇺🇸 (22:00)" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/Seattle_U_vs_Idaho.png" group-title="Eventi Live DLHD",Women's College Basketball 🏀 | 🏀 Women's College Basketball : Seattle U 🇺🇸 vs Idaho 🇺🇸 (22:00)
-https://dlstreams.pk/watch.php?id=00
-
-#EXTINF:-1 tvg-id="womenscollegebasketballnorthernarizonavslongbeachstate" x-event-date="2026-12-22" tvg-name="Women's College Basketball 🏀 | 🏀 Women's College Basketball : Northern Arizona 🇺🇸 vs Long Beach State 🇺🇸 (22:00)" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/Northern_Arizona_vs_Long_Beach_State.png" group-title="Eventi Live DLHD",Women's College Basketball 🏀 | 🏀 Women's College Basketball : Northern Arizona 🇺🇸 vs Long Beach State 🇺🇸 (22:00)
-https://dlstreams.pk/watch.php?id=00
-
-#EXTINF:-1 tvg-id="womenscollegebasketballbrownvsbryant" x-event-date="2026-12-22" tvg-name="Women's College Basketball 🏀 | 🏀 Women's College Basketball : Brown 🇺🇸 vs Bryant 🇺🇸 (23:00)" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/Brown_vs_Bryant.png" group-title="Eventi Live DLHD",Women's College Basketball 🏀 | 🏀 Women's College Basketball : Brown 🇺🇸 vs Bryant 🇺🇸 (23:00)
-https://dlstreams.pk/watch.php?id=00
-
-#EXTINF:-1 tvg-id="womenscollegebasketballeasternkentuckyvsbellarmine" x-event-date="2026-12-22" tvg-name="Women's College Basketball 🏀 | 🏀 Women's College Basketball : Eastern Kentucky 🇺🇸 vs Bellarmine 🇺🇸 (23:30)" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/Eastern_Kentucky_vs_Bellarmine.png" group-title="Eventi Live DLHD",Women's College Basketball 🏀 | 🏀 Women's College Basketball : Eastern Kentucky 🇺🇸 vs Bellarmine 🇺🇸 (23:30)
-https://dlstreams.pk/watch.php?id=00
-
-#EXTINF:-1 tvg-id="womenscollegebasketballbowlinggreenvspurduefortwayne" x-event-date="2026-12-23" tvg-name="Women's College Basketball 🏀 | 🏀 Women's College Basketball : Bowling Green 🇺🇸 vs Purdue Fort Wayne 🇺🇸 (00:00)" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/Bowling_Green_vs_Purdue_Fort_Wayne.png" group-title="Eventi Live DLHD",Women's College Basketball 🏀 | 🏀 Women's College Basketball : Bowling Green 🇺🇸 vs Purdue Fort Wayne 🇺🇸 (00:00)
-https://dlstreams.pk/watch.php?id=00
-
-#EXTINF:-1 tvg-id="womenscollegebasketballionavsmarist" x-event-date="2026-12-23" tvg-name="Women's College Basketball 🏀 | 🏀 Women's College Basketball : Iona 🇺🇸 vs Marist 🇺🇸 (00:00)" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/Iona_vs_Marist.png" group-title="Eventi Live DLHD",Women's College Basketball 🏀 | 🏀 Women's College Basketball : Iona 🇺🇸 vs Marist 🇺🇸 (00:00)
-https://dlstreams.pk/watch.php?id=00
-
-#EXTINF:-1 tvg-id="womenscollegebasketballmerrimackvsfairfield" x-event-date="2026-12-23" tvg-name="Women's College Basketball 🏀 | 🏀 Women's College Basketball : Merrimack 🇺🇸 vs Fairfield 🇺🇸 (00:00)" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/Merrimack_vs_Fairfield.png" group-title="Eventi Live DLHD",Women's College Basketball 🏀 | 🏀 Women's College Basketball : Merrimack 🇺🇸 vs Fairfield 🇺🇸 (00:00)
-https://dlstreams.pk/watch.php?id=00
-
-#EXTINF:-1 tvg-id="womenscollegebasketballnorthalabamavswestflorida" x-event-date="2026-12-23" tvg-name="Women's College Basketball 🏀 | 🏀 Women's College Basketball : North Alabama 🇺🇸 vs West Florida 🇺🇸 (00:00)" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/North_Alabama_vs_West_Florida.png" group-title="Eventi Live DLHD",Women's College Basketball 🏀 | 🏀 Women's College Basketball : North Alabama 🇺🇸 vs West Florida 🇺🇸 (00:00)
-https://dlstreams.pk/watch.php?id=00
-
-#EXTINF:-1 tvg-id="womenscollegebasketballeasternillinoisvsnorthwestern" x-event-date="2026-12-23" tvg-name="Women's College Basketball 🏀 | 🏀 Women's College Basketball : Eastern Illinois 🇺🇸 vs Northwestern 🇺🇸 (00:00)" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/Eastern_Illinois_vs_Northwestern.png" group-title="Eventi Live DLHD",Women's College Basketball 🏀 | 🏀 Women's College Basketball : Eastern Illinois 🇺🇸 vs Northwestern 🇺🇸 (00:00)
-https://dlstreams.pk/watch.php?id=00
-
-#EXTINF:-1 tvg-id="womenscollegebasketballcentralbaptistcollegevslouisianatech" x-event-date="2026-12-23" tvg-name="Women's College Basketball 🏀 | 🏀 Women's College Basketball : Central Baptist College 🇺🇸 vs Louisiana Tech 🇺🇸 (00:30)" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/Central_Baptist_College_vs_Louisiana_Tech.png" group-title="Eventi Live DLHD",Women's College Basketball 🏀 | 🏀 Women's College Basketball : Central Baptist College 🇺🇸 vs Louisiana Tech 🇺🇸 (00:30)
-https://dlstreams.pk/watch.php?id=00
-
-#EXTINF:-1 tvg-id="womenscollegebasketballnorthwesternstatevslamar" x-event-date="2026-12-23" tvg-name="Women's College Basketball 🏀 | 🏀 Women's College Basketball : Northwestern State 🇺🇸 vs Lamar 🇺🇸 (00:30)" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/Northwestern_State_vs_Lamar.png" group-title="Eventi Live DLHD",Women's College Basketball 🏀 | 🏀 Women's College Basketball : Northwestern State 🇺🇸 vs Lamar 🇺🇸 (00:30)
-https://dlstreams.pk/watch.php?id=00
-
-#EXTINF:-1 tvg-id="womenscollegebasketballhendrixvslittlerock" x-event-date="2026-12-23" tvg-name="Women's College Basketball 🏀 | 🏀 Women's College Basketball : Hendrix 🇺🇸 vs Little Rock 🇺🇸 (01:00)" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/Hendrix_vs_Little_Rock.png" group-title="Eventi Live DLHD",Women's College Basketball 🏀 | 🏀 Women's College Basketball : Hendrix 🇺🇸 vs Little Rock 🇺🇸 (01:00)
-https://dlstreams.pk/watch.php?id=00
-
-#EXTINF:-1 tvg-id="womenscollegebasketballbaylorvshouston" x-event-date="2026-12-23" tvg-name="Women's College Basketball 🏀 | 🏀 Women's College Basketball : Baylor 🇺🇸 vs Houston 🇺🇸 (01:00)" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/Baylor_vs_Houston.png" group-title="Eventi Live DLHD",Women's College Basketball 🏀 | 🏀 Women's College Basketball : Baylor 🇺🇸 vs Houston 🇺🇸 (01:00)
-https://dlstreams.pk/watch.php?id=00
+#EXTINF:-1 tvg-id="x2obathroomstrophyhofstademen" x-event-date="2026-12-22" tvg-name="Cycling 🚴 | 🚴 X2O Bathrooms Trophy | Hofstade Men 🇧🇪 (14:00)" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/evento_X2O_Bathrooms_Trophy_Hofstade_Men.png" group-title="Eventi Live DLHD",Cycling 🚴 | 🚴 X2O Bathrooms Trophy | Hofstade Men 🇧🇪 (14:00)
+https://dlstreams.pk/watch.php?id=894
 
 #EXTINF:-1 tvg-id="worlddartschampionship" x-event-date="2026-12-22" tvg-name="Darts 🎯 | 🎯 World Darts Championship 🏴󠁧󠁢󠁥󠁮󠁧󠁿 (12:30)" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/evento_World_Darts_Championship.png" group-title="Eventi Live DLHD",Darts 🎯 | 🎯 World Darts Championship 🏴󠁧󠁢󠁥󠁮󠁧󠁿 (12:30)
 https://dlstreams.pk/watch.php?id=60
@@ -1235,11 +1295,32 @@ https://dlstreams.pk/watch.php?id=412
 #EXTINF:-1 tvg-id="worlddartschampionship" x-event-date="2026-12-22" tvg-name="Darts 🎯 | 🎯 World Darts Championship 🏴󠁧󠁢󠁥󠁮󠁧󠁿 (19:00)" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/evento_World_Darts_Championship.png" group-title="Eventi Live DLHD",Darts 🎯 | 🎯 World Darts Championship 🏴󠁧󠁢󠁥󠁮󠁧󠁿 (19:00)
 https://dlstreams.pk/watch.php?id=940
 
+#EXTINF:-1 tvg-id="nationalchampionship1stdivisionhcbragavsfcporto" x-event-date="2026-12-22" tvg-name="Floorball 🏐🥍 | 🥍 National Championship 1st Division : HC Braga 🇵🇹 vs FC Porto 🇵🇹 (21:00)" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/HC_Braga_vs_FC_Porto.png" group-title="Eventi Live DLHD",Floorball 🏐🥍 | 🥍 National Championship 1st Division : HC Braga 🇵🇹 vs FC Porto 🇵🇹 (21:00)
+https://dlstreams.pk/watch.php?id=718
+
+#EXTINF:-1 tvg-id="nationalchampionship1stdivisionhcbragavsfcporto" x-event-date="2026-12-22" tvg-name="Floorball 🏐🥍 | 🥍 National Championship 1st Division : HC Braga 🇵🇹 vs FC Porto 🇵🇹 (21:00)" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/HC_Braga_vs_FC_Porto.png" group-title="Eventi Live DLHD",Floorball 🏐🥍 | 🥍 National Championship 1st Division : HC Braga 🇵🇹 vs FC Porto 🇵🇹 (21:00)
+https://dlstreams.pk/watch.php?id=455
+
 #EXTINF:-1 tvg-id="newbelgradechampionsleaguefinal" x-event-date="2026-12-22" tvg-name="Futsal ⚽ | ⚽ New Belgrade Champions League Final (09:00)" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/evento_New_Belgrade_Champions_League_Final.png" group-title="Eventi Live DLHD",Futsal ⚽ | ⚽ New Belgrade Champions League Final (09:00)
 https://dlstreams.pk/watch.php?id=134
 
 #EXTINF:-1 tvg-id="futsalsuperleagueaekvspaok" x-event-date="2026-12-22" tvg-name="Futsal ⚽ | ⚽ Futsal Super League : AEK 🇬🇷 vs PAOK 🇬🇷 (15:00)" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/AEK_vs_PAOK.png" group-title="Eventi Live DLHD",Futsal ⚽ | ⚽ Futsal Super League : AEK 🇬🇷 vs PAOK 🇬🇷 (15:00)
 https://dlstreams.pk/watch.php?id=774
+
+#EXTINF:-1 tvg-id="germanyhandballbundesligagummersbachvsfuchseberlin" x-event-date="2026-12-22" tvg-name="Bundesliga Handball 🤾 | 🤾 Germany - Handball-Bundesliga : Gummersbach 🇩🇪 vs Fuchse Berlin 🇩🇪 (19:00)" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/Gummersbach_vs_Fuchse_Berlin.png" group-title="Eventi Live DLHD",Bundesliga Handball 🤾 | 🤾 Germany - Handball-Bundesliga : Gummersbach 🇩🇪 vs Fuchse Berlin 🇩🇪 (19:00)
+https://dlstreams.pk/watch.php?id=430
+
+#EXTINF:-1 tvg-id="germanyhandballbundesligagummersbachvsfuchseberlin" x-event-date="2026-12-22" tvg-name="Bundesliga Handball 🤾 | 🤾 Germany - Handball-Bundesliga : Gummersbach 🇩🇪 vs Fuchse Berlin 🇩🇪 (19:00)" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/Gummersbach_vs_Fuchse_Berlin.png" group-title="Eventi Live DLHD",Bundesliga Handball 🤾 | 🤾 Germany - Handball-Bundesliga : Gummersbach 🇩🇪 vs Fuchse Berlin 🇩🇪 (19:00)
+https://dlstreams.pk/watch.php?id=809
+
+#EXTINF:-1 tvg-id="germanyhandballbundesligagummersbachvsfuchseberlin" x-event-date="2026-12-22" tvg-name="Bundesliga Handball 🤾 | 🤾 Germany - Handball-Bundesliga : Gummersbach 🇩🇪 vs Fuchse Berlin 🇩🇪 (19:00)" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/Gummersbach_vs_Fuchse_Berlin.png" group-title="Eventi Live DLHD",Bundesliga Handball 🤾 | 🤾 Germany - Handball-Bundesliga : Gummersbach 🇩🇪 vs Fuchse Berlin 🇩🇪 (19:00)
+https://dlstreams.pk/watch.php?id=1025
+
+#EXTINF:-1 tvg-id="germanyhandballbundesligagummersbachvsfuchseberlin" x-event-date="2026-12-22" tvg-name="Bundesliga Handball 🤾 | 🤾 Germany - Handball-Bundesliga : Gummersbach 🇩🇪 vs Fuchse Berlin 🇩🇪 (19:00)" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/Gummersbach_vs_Fuchse_Berlin.png" group-title="Eventi Live DLHD",Bundesliga Handball 🤾 | 🤾 Germany - Handball-Bundesliga : Gummersbach 🇩🇪 vs Fuchse Berlin 🇩🇪 (19:00)
+https://dlstreams.pk/watch.php?id=25
+
+#EXTINF:-1 tvg-id="germanyhandballbundesligagummersbachvsfuchseberlin" x-event-date="2026-12-22" tvg-name="Bundesliga Handball 🤾 | 🤾 Germany - Handball-Bundesliga : Gummersbach 🇩🇪 vs Fuchse Berlin 🇩🇪 (19:00)" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/Gummersbach_vs_Fuchse_Berlin.png" group-title="Eventi Live DLHD",Bundesliga Handball 🤾 | 🤾 Germany - Handball-Bundesliga : Gummersbach 🇩🇪 vs Fuchse Berlin 🇩🇪 (19:00)
+https://dlstreams.pk/watch.php?id=143
 
 #EXTINF:-1 tvg-id="888ligaensonderjyskevsfredericia" x-event-date="2026-12-22" tvg-name="Handball 🤾 | 🤾 888ligaen : Sonderjyske 🇩🇰 vs Fredericia 🇩🇰 (17:30)" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/Sonderjyske_vs_Fredericia.png" group-title="Eventi Live DLHD",Handball 🤾 | 🤾 888ligaen : Sonderjyske 🇩🇰 vs Fredericia 🇩🇰 (17:30)
 https://dlstreams.pk/watch.php?id=810
@@ -1256,16 +1337,10 @@ https://dlstreams.pk/watch.php?id=810
 #EXTINF:-1 tvg-id="francelnhstarliguehbcnantesvslimogeshandball87" x-event-date="2026-12-22" tvg-name="Handball 🤾 | 🤾 France LNH Starligue : HBC Nantes 🇫🇷 vs Limoges Handball 87 🇫🇷 (19:30)" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/HBC_Nantes_vs_Limoges_Handball_87.png" group-title="Eventi Live DLHD",Handball 🤾 | 🤾 France LNH Starligue : HBC Nantes 🇫🇷 vs Limoges Handball 87 🇫🇷 (19:30)
 https://dlstreams.pk/watch.php?id=116
 
-#EXTINF:-1 tvg-id="liveracingfromaroundtheuk" x-event-date="2026-12-22" tvg-name="Horse Racing 🏇 | 🏇 Live racing from around the UK (12:00)" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/evento_Live_racing_from_around_the_UK.png" group-title="Eventi Live DLHD",Horse Racing 🏇 | 🏇 Live racing from around the UK (12:00)
-https://dlstreams.pk/watch.php?id=554
-
-#EXTINF:-1 tvg-id="liveracingfromaroundtheuk" x-event-date="2026-12-22" tvg-name="Horse Racing 🏇 | 🏇 Live racing from around the UK (12:00)" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/evento_Live_racing_from_around_the_UK.png" group-title="Eventi Live DLHD",Horse Racing 🏇 | 🏇 Live racing from around the UK (12:00)
-https://dlstreams.pk/watch.php?id=1297
-
-#EXTINF:-1 tvg-id="russiakhlmhl" x-event-date="2026-12-23" tvg-name="KHL/MHL Ice Hockey 🏒 | Russia KHL/MHL (00:27)" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/evento_Russia_KHL_MHL.png" group-title="Eventi Live DLHD",KHL/MHL Ice Hockey 🏒 | Russia KHL/MHL (00:27)
+#EXTINF:-1 tvg-id="russiakhlmhl" x-event-date="2026-12-22" tvg-name="KHL/MHL Ice Hockey 🏒 | Russia KHL/MHL (07:50)" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/evento_Russia_KHL_MHL.png" group-title="Eventi Live DLHD",KHL/MHL Ice Hockey 🏒 | Russia KHL/MHL (07:50)
 https://dlstreams.pk/watch.php?id=938
 
-#EXTINF:-1 tvg-id="russiakhlmhl" x-event-date="2026-12-23" tvg-name="KHL/MHL Ice Hockey 🏒 | Russia KHL/MHL (00:27)" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/evento_Russia_KHL_MHL.png" group-title="Eventi Live DLHD",KHL/MHL Ice Hockey 🏒 | Russia KHL/MHL (00:27)
+#EXTINF:-1 tvg-id="russiakhlmhl" x-event-date="2026-12-22" tvg-name="KHL/MHL Ice Hockey 🏒 | Russia KHL/MHL (07:50)" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/evento_Russia_KHL_MHL.png" group-title="Eventi Live DLHD",KHL/MHL Ice Hockey 🏒 | Russia KHL/MHL (07:50)
 https://dlstreams.pk/watch.php?id=939
 
 #EXTINF:-1 tvg-id="russiakhlspartakmoscowvsdynamomoscow" x-event-date="2026-12-22" tvg-name="Ice Hockey 🏒 | 🏒 Russia KHL : Spartak Moscow 🇷🇺 vs Dynamo Moscow 🇷🇺 (16:30)" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/Spartak_Moscow_vs_Dynamo_Moscow.png" group-title="Eventi Live DLHD",Ice Hockey 🏒 | 🏒 Russia KHL : Spartak Moscow 🇷🇺 vs Dynamo Moscow 🇷🇺 (16:30)
@@ -1312,6 +1387,12 @@ https://dlstreams.pk/watch.php?id=111
 
 #EXTINF:-1 tvg-id="internationalfriendlycanadau20vsswedenu20" x-event-date="2026-12-22" tvg-name="Ice Hockey 🏒 | 🏒 International Friendly : Canada U20 🇨🇦 vs Sweden U20 🇸🇪 (23:00)" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/Canada_U20_vs_Sweden_U20.png" group-title="Eventi Live DLHD",Ice Hockey 🏒 | 🏒 International Friendly : Canada U20 🇨🇦 vs Sweden U20 🇸🇪 (23:00)
 https://dlstreams.pk/watch.php?id=840
+
+#EXTINF:-1 tvg-id="pwhltorontowvsnewyorkw" x-event-date="2026-12-23" tvg-name="PWHL Ice Hockey 🏒 | 🏒 PWHL : Toronto W 🇨🇦 vs New York W 🇺🇸 (00:00)" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/Toronto_W_vs_New_York_W.png" group-title="Eventi Live DLHD",PWHL Ice Hockey 🏒 | 🏒 PWHL : Toronto W 🇨🇦 vs New York W 🇺🇸 (00:00)
+https://dlstreams.pk/watch.php?id=1026
+
+#EXTINF:-1 tvg-id="pwhlvancouvergoldeneyeswvsbostonw" x-event-date="2026-12-23" tvg-name="PWHL Ice Hockey 🏒 | 🏒 PWHL : Vancouver Goldeneyes W 🇨🇦 vs Boston W 🇺🇸 (03:30)" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/Vancouver_Goldeneyes_W_vs_Boston_W.png" group-title="Eventi Live DLHD",PWHL Ice Hockey 🏒 | 🏒 PWHL : Vancouver Goldeneyes W 🇨🇦 vs Boston W 🇺🇸 (03:30)
+https://dlstreams.pk/watch.php?id=762
 
 #EXTINF:-1 tvg-id="nhlstlouisbluesvstampabaylightning" x-event-date="2026-12-23" tvg-name="NHL Ice Hockey 🏒 | 🏒 NHL : St. Louis Blues 🇺🇸 vs Tampa Bay Lightning 🇺🇸 (00:00)" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/St_Louis_Blues_vs_Tampa_Bay_Lightning.png" group-title="Eventi Live DLHD",NHL Ice Hockey 🏒 | 🏒 NHL : St. Louis Blues 🇺🇸 vs Tampa Bay Lightning 🇺🇸 (00:00)
 https://dlstreams.pk/watch.php?id=5
@@ -1439,15 +1520,6 @@ https://dlstreams.pk/watch.php?id=409
 #EXTINF:-1 tvg-id="nhlsanjosesharksvsseattlekraken" x-event-date="2026-12-23" tvg-name="NHL Ice Hockey 🏒 | 🏒 NHL : San Jose Sharks 🇺🇸 vs Seattle Kraken 🇺🇸 (02:40)" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/San_Jose_Sharks_vs_Seattle_Kraken.png" group-title="Eventi Live DLHD",NHL Ice Hockey 🏒 | 🏒 NHL : San Jose Sharks 🇺🇸 vs Seattle Kraken 🇺🇸 (02:40)
 https://dlstreams.pk/watch.php?id=1022
 
-#EXTINF:-1 tvg-id="girlshighschoolhockeychicagowolveslocalhockeyshowcasenhlallstargame" x-event-date="2026-12-23" tvg-name="Girls High School Hockey 🏒 | 🏒 Girls High School Hockey : Chicago Wolves Local Hockey Showcase: NHL All-Star Game 🇺🇸 (00:00)" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/evento_Girls_High_School_Hockey_Chicago_Wolves_Local_Hockey_Showcase_NHL_All_Star_Game.png" group-title="Eventi Live DLHD",Girls High School Hockey 🏒 | 🏒 Girls High School Hockey : Chicago Wolves Local Hockey Showcase: NHL All-Star Game 🇺🇸 (00:00)
-https://dlstreams.pk/watch.php?id=770
-
-#EXTINF:-1 tvg-id="girlshighschoolhockeychicagowolveslocalhockeyshowcasenhlallstargame" x-event-date="2026-12-23" tvg-name="Girls High School Hockey 🏒 | 🏒 Girls High School Hockey : Chicago Wolves Local Hockey Showcase: NHL All-Star Game 🇺🇸 (02:00)" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/evento_Girls_High_School_Hockey_Chicago_Wolves_Local_Hockey_Showcase_NHL_All_Star_Game.png" group-title="Eventi Live DLHD",Girls High School Hockey 🏒 | 🏒 Girls High School Hockey : Chicago Wolves Local Hockey Showcase: NHL All-Star Game 🇺🇸 (02:00)
-https://dlstreams.pk/watch.php?id=770
-
-#EXTINF:-1 tvg-id="ahluticacometsvsrochesteramericans" x-event-date="2026-12-23" tvg-name="AHL Ice Hockey 🏒 | 🏒 AHL : Utica Comets 🇺🇸 vs Rochester Americans 🇺🇸 (00:05)" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/Utica_Comets_vs_Rochester_Americans.png" group-title="Eventi Live DLHD",AHL Ice Hockey 🏒 | 🏒 AHL : Utica Comets 🇺🇸 vs Rochester Americans 🇺🇸 (00:05)
-https://dlstreams.pk/watch.php?id=00
-
 #EXTINF:-1 tvg-id="division1womenaraskargowvsfenerbahcew" x-event-date="2026-12-22" tvg-name="Volleyball 🏐 | 🏐 Division 1 Women : Aras Kargo W 🇹🇷 vs Fenerbahce W 🇹🇷 (10:00)" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/Aras_Kargo_W_vs_Fenerbahce_W.png" group-title="Eventi Live DLHD",Volleyball 🏐 | 🏐 Division 1 Women : Aras Kargo W 🇹🇷 vs Fenerbahce W 🇹🇷 (10:00)
 https://dlstreams.pk/watch.php?id=889
 
@@ -1480,327 +1552,6 @@ https://dlstreams.pk/watch.php?id=994
 
 #EXTINF:-1 tvg-id="plusligachkschelmvsmksslepsksuwalki" x-event-date="2026-12-22" tvg-name="Volleyball 🏐 | 🏐 PlusLiga : Chks Chelm 🇵🇱 vs MKS Slepsk Suwalki 🇵🇱 (19:30)" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/Chks_Chelm_vs_MKS_Slepsk_Suwalki.png" group-title="Eventi Live DLHD",Volleyball 🏐 | 🏐 PlusLiga : Chks Chelm 🇵🇱 vs MKS Slepsk Suwalki 🇵🇱 (19:30)
 https://dlstreams.pk/watch.php?id=472
-
-#EXTINF:-1 tvg-id="englandefltrophynottscountyvsblackpool" x-event-date="2026-12-22" tvg-name="England - EFL Trophy ⚽ | ⚽ England - EFL Trophy : Notts County 🏴󠁧󠁢󠁥󠁮󠁧󠁿 vs Blackpool 🏴󠁧󠁢󠁥󠁮󠁧󠁿 (19:00)" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/Notts_County_vs_Blackpool.png" group-title="Eventi Live DLHD",England - EFL Trophy ⚽ | ⚽ England - EFL Trophy : Notts County 🏴󠁧󠁢󠁥󠁮󠁧󠁿 vs Blackpool 🏴󠁧󠁢󠁥󠁮󠁧󠁿 (19:00)
-https://dlstreams.pk/watch.php?id=55
-
-#EXTINF:-1 tvg-id="englandefltrophywycombewanderersvsarsenalu21" x-event-date="2026-12-22" tvg-name="England - EFL Trophy ⚽ | ⚽ England - EFL Trophy : Wycombe Wanderers 🏴󠁧󠁢󠁥󠁮󠁧󠁿 vs Arsenal U21 🏴󠁧󠁢󠁥󠁮󠁧󠁿 (19:00)" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/Wycombe_Wanderers_vs_Arsenal_U21.png" group-title="Eventi Live DLHD",England - EFL Trophy ⚽ | ⚽ England - EFL Trophy : Wycombe Wanderers 🏴󠁧󠁢󠁥󠁮󠁧󠁿 vs Arsenal U21 🏴󠁧󠁢󠁥󠁮󠁧󠁿 (19:00)
-https://dlstreams.pk/watch.php?id=59
-
-#EXTINF:-1 tvg-id="englandefltrophybarnetvsleicestercity" x-event-date="2026-12-22" tvg-name="England - EFL Trophy ⚽ | ⚽ England - EFL Trophy : Barnet 🏴󠁧󠁢󠁥󠁮󠁧󠁿 vs Leicester City 🏴󠁧󠁢󠁥󠁮󠁧󠁿 (19:00)" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/Barnet_vs_Leicester_City.png" group-title="Eventi Live DLHD",England - EFL Trophy ⚽ | ⚽ England - EFL Trophy : Barnet 🏴󠁧󠁢󠁥󠁮󠁧󠁿 vs Leicester City 🏴󠁧󠁢󠁥󠁮󠁧󠁿 (19:00)
-https://dlstreams.pk/watch.php?id=36
-
-#EXTINF:-1 tvg-id="englandefltrophylutontownvscrystalpalaceu21" x-event-date="2026-12-22" tvg-name="England - EFL Trophy ⚽ | ⚽ England - EFL Trophy : Luton Town 🏴󠁧󠁢󠁥󠁮󠁧󠁿 vs Crystal Palace U21 🏴󠁧󠁢󠁥󠁮󠁧󠁿 (19:00)" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/Luton_Town_vs_Crystal_Palace_U21.png" group-title="Eventi Live DLHD",England - EFL Trophy ⚽ | ⚽ England - EFL Trophy : Luton Town 🏴󠁧󠁢󠁥󠁮󠁧󠁿 vs Crystal Palace U21 🏴󠁧󠁢󠁥󠁮󠁧󠁿 (19:00)
-https://dlstreams.pk/watch.php?id=68
-
-#EXTINF:-1 tvg-id="englandleagueonemansfieldtownvsleytonorient" x-event-date="2026-12-22" tvg-name="England - League One ⚽ | ⚽ England - League One : Mansfield Town 🏴󠁧󠁢󠁥󠁮󠁧󠁿 vs Leyton Orient 🏴󠁧󠁢󠁥󠁮󠁧󠁿 (19:45)" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/Mansfield_Town_vs_Leyton_Orient.png" group-title="Eventi Live DLHD",England - League One ⚽ | ⚽ England - League One : Mansfield Town 🏴󠁧󠁢󠁥󠁮󠁧󠁿 vs Leyton Orient 🏴󠁧󠁢󠁥󠁮󠁧󠁿 (19:45)
-https://dlstreams.pk/watch.php?id=69
-
-#EXTINF:-1 tvg-id="fihproleaguewomennetherlandswvsgermanyw" x-event-date="2026-12-22" tvg-name="Field Hockey 🏑 | 🏑 FIH Pro League Women : Netherlands W 🇳🇱 vs Germany W 🇩🇪 (08:00)" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/Netherlands_W_vs_Germany_W.png" group-title="Eventi Live DLHD",Field Hockey 🏑 | 🏑 FIH Pro League Women : Netherlands W 🇳🇱 vs Germany W 🇩🇪 (08:00)
-https://dlstreams.pk/watch.php?id=4
-
-#EXTINF:-1 tvg-id="fihproleaguenetherlandsvsgermany" x-event-date="2026-12-22" tvg-name="Field Hockey 🏑 | 🏑 FIH Pro League : Netherlands 🇳🇱 vs Germany 🇩🇪 (10:30)" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/Netherlands_vs_Germany.png" group-title="Eventi Live DLHD",Field Hockey 🏑 | 🏑 FIH Pro League : Netherlands 🇳🇱 vs Germany 🇩🇪 (10:30)
-https://dlstreams.pk/watch.php?id=4
-
-#EXTINF:-1 tvg-id="wwenxt" x-event-date="2026-12-23" tvg-name="Wrestling (NXT) 🤼 | 🤼 WWE NXT (01:00)" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/evento_WWE_NXT.png" group-title="Eventi Live DLHD",Wrestling (NXT) 🤼 | 🤼 WWE NXT (01:00)
-https://dlstreams.pk/watch.php?id=300
-
-#EXTINF:-1 tvg-id="wwenxt" x-event-date="2026-12-23" tvg-name="Wrestling (NXT) 🤼 | 🤼 WWE NXT (01:00)" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/evento_WWE_NXT.png" group-title="Eventi Live DLHD",Wrestling (NXT) 🤼 | 🤼 WWE NXT (01:00)
-https://dlstreams.pk/watch.php?id=280
-
-#EXTINF:-1 tvg-id="wwenxt" x-event-date="2026-12-23" tvg-name="Wrestling (NXT) 🤼 | 🤼 WWE NXT (01:00)" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/evento_WWE_NXT.png" group-title="Eventi Live DLHD",Wrestling (NXT) 🤼 | 🤼 WWE NXT (01:00)
-https://dlstreams.pk/watch.php?id=80
-
-#EXTINF:-1 tvg-id="wwenxt" x-event-date="2026-12-23" tvg-name="Wrestling (NXT) 🤼 | 🤼 WWE NXT (01:00)" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/evento_WWE_NXT.png" group-title="Eventi Live DLHD",Wrestling (NXT) 🤼 | 🤼 WWE NXT (01:00)
-https://dlstreams.pk/watch.php?id=418
-
-#EXTINF:-1 tvg-id="wwenxt" x-event-date="2026-12-23" tvg-name="Wrestling (NXT) 🤼 | 🤼 WWE NXT (01:00)" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/evento_WWE_NXT.png" group-title="Eventi Live DLHD",Wrestling (NXT) 🤼 | 🤼 WWE NXT (01:00)
-https://dlstreams.pk/watch.php?id=412
-
-#EXTINF:-1 tvg-id="eurocupbahcesehirkolejivsbosna" x-event-date="2026-12-22" tvg-name="Eurocup Basketball 🏀 | 🏀 Eurocup : Bahcesehir Koleji 🇹🇷 vs Bosna 🇧🇦 (16:00)" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/Bahcesehir_Koleji_vs_Bosna.png" group-title="Eventi Live DLHD",Eurocup Basketball 🏀 | 🏀 Eurocup : Bahcesehir Koleji 🇹🇷 vs Bosna 🇧🇦 (16:00)
-https://dlstreams.pk/watch.php?id=889
-
-#EXTINF:-1 tvg-id="eurocupbahcesehirkolejivsbosna" x-event-date="2026-12-22" tvg-name="Eurocup Basketball 🏀 | 🏀 Eurocup : Bahcesehir Koleji 🇹🇷 vs Bosna 🇧🇦 (16:00)" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/Bahcesehir_Koleji_vs_Bosna.png" group-title="Eventi Live DLHD",Eurocup Basketball 🏀 | 🏀 Eurocup : Bahcesehir Koleji 🇹🇷 vs Bosna 🇧🇦 (16:00)
-https://dlstreams.pk/watch.php?id=139
-
-#EXTINF:-1 tvg-id="eurocupbahcesehirkolejivsbosna" x-event-date="2026-12-22" tvg-name="Eurocup Basketball 🏀 | 🏀 Eurocup : Bahcesehir Koleji 🇹🇷 vs Bosna 🇧🇦 (16:00)" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/Bahcesehir_Koleji_vs_Bosna.png" group-title="Eventi Live DLHD",Eurocup Basketball 🏀 | 🏀 Eurocup : Bahcesehir Koleji 🇹🇷 vs Bosna 🇧🇦 (16:00)
-https://dlstreams.pk/watch.php?id=105
-
-#EXTINF:-1 tvg-id="eurocupbahcesehirkolejivsbosna" x-event-date="2026-12-22" tvg-name="Eurocup Basketball 🏀 | 🏀 Eurocup : Bahcesehir Koleji 🇹🇷 vs Bosna 🇧🇦 (16:00)" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/Bahcesehir_Koleji_vs_Bosna.png" group-title="Eventi Live DLHD",Eurocup Basketball 🏀 | 🏀 Eurocup : Bahcesehir Koleji 🇹🇷 vs Bosna 🇧🇦 (16:00)
-https://dlstreams.pk/watch.php?id=102
-
-#EXTINF:-1 tvg-id="eurocupneptunasvsbuducnost" x-event-date="2026-12-22" tvg-name="Eurocup Basketball 🏀 | 🏀 Eurocup : Neptunas 🇱🇹 vs Buducnost 🇲🇪 (17:00)" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/Neptunas_vs_Buducnost.png" group-title="Eventi Live DLHD",Eurocup Basketball 🏀 | 🏀 Eurocup : Neptunas 🇱🇹 vs Buducnost 🇲🇪 (17:00)
-https://dlstreams.pk/watch.php?id=581
-
-#EXTINF:-1 tvg-id="eurocupneptunasvsbuducnost" x-event-date="2026-12-22" tvg-name="Eurocup Basketball 🏀 | 🏀 Eurocup : Neptunas 🇱🇹 vs Buducnost 🇲🇪 (17:00)" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/Neptunas_vs_Buducnost.png" group-title="Eventi Live DLHD",Eurocup Basketball 🏀 | 🏀 Eurocup : Neptunas 🇱🇹 vs Buducnost 🇲🇪 (17:00)
-https://dlstreams.pk/watch.php?id=106
-
-#EXTINF:-1 tvg-id="eurocupneptunasvsbuducnost" x-event-date="2026-12-22" tvg-name="Eurocup Basketball 🏀 | 🏀 Eurocup : Neptunas 🇱🇹 vs Buducnost 🇲🇪 (17:00)" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/Neptunas_vs_Buducnost.png" group-title="Eventi Live DLHD",Eurocup Basketball 🏀 | 🏀 Eurocup : Neptunas 🇱🇹 vs Buducnost 🇲🇪 (17:00)
-https://dlstreams.pk/watch.php?id=23
-
-#EXTINF:-1 tvg-id="eurocuplietkabelisvsbalkan" x-event-date="2026-12-22" tvg-name="Eurocup Basketball 🏀 | 🏀 Eurocup : Lietkabelis 🇱🇹 vs Balkan 🇧🇬 (17:00)" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/Lietkabelis_vs_Balkan.png" group-title="Eventi Live DLHD",Eurocup Basketball 🏀 | 🏀 Eurocup : Lietkabelis 🇱🇹 vs Balkan 🇧🇬 (17:00)
-https://dlstreams.pk/watch.php?id=430
-
-#EXTINF:-1 tvg-id="eurocuplietkabelisvsbalkan" x-event-date="2026-12-22" tvg-name="Eurocup Basketball 🏀 | 🏀 Eurocup : Lietkabelis 🇱🇹 vs Balkan 🇧🇬 (17:00)" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/Lietkabelis_vs_Balkan.png" group-title="Eventi Live DLHD",Eurocup Basketball 🏀 | 🏀 Eurocup : Lietkabelis 🇱🇹 vs Balkan 🇧🇬 (17:00)
-https://dlstreams.pk/watch.php?id=473
-
-#EXTINF:-1 tvg-id="eurocuplietkabelisvsbalkan" x-event-date="2026-12-22" tvg-name="Eurocup Basketball 🏀 | 🏀 Eurocup : Lietkabelis 🇱🇹 vs Balkan 🇧🇬 (17:00)" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/Lietkabelis_vs_Balkan.png" group-title="Eventi Live DLHD",Eurocup Basketball 🏀 | 🏀 Eurocup : Lietkabelis 🇱🇹 vs Balkan 🇧🇬 (17:00)
-https://dlstreams.pk/watch.php?id=107
-
-#EXTINF:-1 tvg-id="eurocuplietkabelisvsbalkan" x-event-date="2026-12-22" tvg-name="Eurocup Basketball 🏀 | 🏀 Eurocup : Lietkabelis 🇱🇹 vs Balkan 🇧🇬 (17:00)" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/Lietkabelis_vs_Balkan.png" group-title="Eventi Live DLHD",Eurocup Basketball 🏀 | 🏀 Eurocup : Lietkabelis 🇱🇹 vs Balkan 🇧🇬 (17:00)
-https://dlstreams.pk/watch.php?id=25
-
-#EXTINF:-1 tvg-id="eurocuparisvsrostock" x-event-date="2026-12-22" tvg-name="Eurocup Basketball 🏀 | 🏀 Eurocup : Aris 🇬🇷 vs Rostock 🇩🇪 (18:00)" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/Aris_vs_Rostock.png" group-title="Eventi Live DLHD",Eurocup Basketball 🏀 | 🏀 Eurocup : Aris 🇬🇷 vs Rostock 🇩🇪 (18:00)
-https://dlstreams.pk/watch.php?id=9
-
-#EXTINF:-1 tvg-id="eurocuparisvsrostock" x-event-date="2026-12-22" tvg-name="Eurocup Basketball 🏀 | 🏀 Eurocup : Aris 🇬🇷 vs Rostock 🇩🇪 (18:00)" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/Aris_vs_Rostock.png" group-title="Eventi Live DLHD",Eurocup Basketball 🏀 | 🏀 Eurocup : Aris 🇬🇷 vs Rostock 🇩🇪 (18:00)
-https://dlstreams.pk/watch.php?id=634
-
-#EXTINF:-1 tvg-id="eurocuparisvsrostock" x-event-date="2026-12-22" tvg-name="Eurocup Basketball 🏀 | 🏀 Eurocup : Aris 🇬🇷 vs Rostock 🇩🇪 (18:00)" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/Aris_vs_Rostock.png" group-title="Eventi Live DLHD",Eurocup Basketball 🏀 | 🏀 Eurocup : Aris 🇬🇷 vs Rostock 🇩🇪 (18:00)
-https://dlstreams.pk/watch.php?id=28
-
-#EXTINF:-1 tvg-id="eurocuparisvsrostock" x-event-date="2026-12-22" tvg-name="Eurocup Basketball 🏀 | 🏀 Eurocup : Aris 🇬🇷 vs Rostock 🇩🇪 (18:00)" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/Aris_vs_Rostock.png" group-title="Eventi Live DLHD",Eurocup Basketball 🏀 | 🏀 Eurocup : Aris 🇬🇷 vs Rostock 🇩🇪 (18:00)
-https://dlstreams.pk/watch.php?id=141
-
-#EXTINF:-1 tvg-id="eurocuptrentovsjlbourg" x-event-date="2026-12-22" tvg-name="Eurocup Basketball 🏀 | 🏀 Eurocup : Trento 🇮🇹 vs JL Bourg 🇫🇷 (18:00)" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/Trento_vs_JL_Bourg.png" group-title="Eventi Live DLHD",Eurocup Basketball 🏀 | 🏀 Eurocup : Trento 🇮🇹 vs JL Bourg 🇫🇷 (18:00)
-https://dlstreams.pk/watch.php?id=431
-
-#EXTINF:-1 tvg-id="eurocuptrentovsjlbourg" x-event-date="2026-12-22" tvg-name="Eurocup Basketball 🏀 | 🏀 Eurocup : Trento 🇮🇹 vs JL Bourg 🇫🇷 (18:00)" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/Trento_vs_JL_Bourg.png" group-title="Eventi Live DLHD",Eurocup Basketball 🏀 | 🏀 Eurocup : Trento 🇮🇹 vs JL Bourg 🇫🇷 (18:00)
-https://dlstreams.pk/watch.php?id=24
-
-#EXTINF:-1 tvg-id="eurocupslaskwroclawvschemnitz" x-event-date="2026-12-22" tvg-name="Eurocup Basketball 🏀 | 🏀 Eurocup : Slask Wroclaw 🇵🇱 vs Chemnitz 🇩🇪 (18:00)" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/Slask_Wroclaw_vs_Chemnitz.png" group-title="Eventi Live DLHD",Eurocup Basketball 🏀 | 🏀 Eurocup : Slask Wroclaw 🇵🇱 vs Chemnitz 🇩🇪 (18:00)
-https://dlstreams.pk/watch.php?id=10
-
-#EXTINF:-1 tvg-id="eurocupslaskwroclawvschemnitz" x-event-date="2026-12-22" tvg-name="Eurocup Basketball 🏀 | 🏀 Eurocup : Slask Wroclaw 🇵🇱 vs Chemnitz 🇩🇪 (18:00)" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/Slask_Wroclaw_vs_Chemnitz.png" group-title="Eventi Live DLHD",Eurocup Basketball 🏀 | 🏀 Eurocup : Slask Wroclaw 🇵🇱 vs Chemnitz 🇩🇪 (18:00)
-https://dlstreams.pk/watch.php?id=129
-
-#EXTINF:-1 tvg-id="eurocupsanpabloburgosvstortona" x-event-date="2026-12-22" tvg-name="Eurocup Basketball 🏀 | 🏀 Eurocup : San Pablo Burgos 🇪🇸 vs Tortona 🇮🇹 (19:30)" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/San_Pablo_Burgos_vs_Tortona.png" group-title="Eventi Live DLHD",Eurocup Basketball 🏀 | 🏀 Eurocup : San Pablo Burgos 🇪🇸 vs Tortona 🇮🇹 (19:30)
-https://dlstreams.pk/watch.php?id=106
-
-#EXTINF:-1 tvg-id="eurocupsanpabloburgosvstortona" x-event-date="2026-12-22" tvg-name="Eurocup Basketball 🏀 | 🏀 Eurocup : San Pablo Burgos 🇪🇸 vs Tortona 🇮🇹 (19:30)" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/San_Pablo_Burgos_vs_Tortona.png" group-title="Eventi Live DLHD",Eurocup Basketball 🏀 | 🏀 Eurocup : San Pablo Burgos 🇪🇸 vs Tortona 🇮🇹 (19:30)
-https://dlstreams.pk/watch.php?id=108
-
-#EXTINF:-1 tvg-id="eurocupsanpabloburgosvstortona" x-event-date="2026-12-22" tvg-name="Eurocup Basketball 🏀 | 🏀 Eurocup : San Pablo Burgos 🇪🇸 vs Tortona 🇮🇹 (19:30)" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/San_Pablo_Burgos_vs_Tortona.png" group-title="Eventi Live DLHD",Eurocup Basketball 🏀 | 🏀 Eurocup : San Pablo Burgos 🇪🇸 vs Tortona 🇮🇹 (19:30)
-https://dlstreams.pk/watch.php?id=23
-
-#EXTINF:-1 tvg-id="eurocupbcromavsmanresa" x-event-date="2026-12-22" tvg-name="Eurocup Basketball 🏀 | 🏀 Eurocup : BC Roma 🇮🇹 vs Manresa 🇪🇸 (20:00)" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/BC_Roma_vs_Manresa.png" group-title="Eventi Live DLHD",Eurocup Basketball 🏀 | 🏀 Eurocup : BC Roma 🇮🇹 vs Manresa 🇪🇸 (20:00)
-https://dlstreams.pk/watch.php?id=521
-
-#EXTINF:-1 tvg-id="eurocupbcromavsmanresa" x-event-date="2026-12-22" tvg-name="Eurocup Basketball 🏀 | 🏀 Eurocup : BC Roma 🇮🇹 vs Manresa 🇪🇸 (20:00)" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/BC_Roma_vs_Manresa.png" group-title="Eventi Live DLHD",Eurocup Basketball 🏀 | 🏀 Eurocup : BC Roma 🇮🇹 vs Manresa 🇪🇸 (20:00)
-https://dlstreams.pk/watch.php?id=431
-
-#EXTINF:-1 tvg-id="eurocupbcromavsmanresa" x-event-date="2026-12-22" tvg-name="Eurocup Basketball 🏀 | 🏀 Eurocup : BC Roma 🇮🇹 vs Manresa 🇪🇸 (20:00)" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/BC_Roma_vs_Manresa.png" group-title="Eventi Live DLHD",Eurocup Basketball 🏀 | 🏀 Eurocup : BC Roma 🇮🇹 vs Manresa 🇪🇸 (20:00)
-https://dlstreams.pk/watch.php?id=107
-
-#EXTINF:-1 tvg-id="eurocupbcromavsmanresa" x-event-date="2026-12-22" tvg-name="Eurocup Basketball 🏀 | 🏀 Eurocup : BC Roma 🇮🇹 vs Manresa 🇪🇸 (20:00)" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/BC_Roma_vs_Manresa.png" group-title="Eventi Live DLHD",Eurocup Basketball 🏀 | 🏀 Eurocup : BC Roma 🇮🇹 vs Manresa 🇪🇸 (20:00)
-https://dlstreams.pk/watch.php?id=24
-
-#EXTINF:-1 tvg-id="eurocupbcromavsmanresa" x-event-date="2026-12-22" tvg-name="Eurocup Basketball 🏀 | 🏀 Eurocup : BC Roma 🇮🇹 vs Manresa 🇪🇸 (20:00)" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/BC_Roma_vs_Manresa.png" group-title="Eventi Live DLHD",Eurocup Basketball 🏀 | 🏀 Eurocup : BC Roma 🇮🇹 vs Manresa 🇪🇸 (20:00)
-https://dlstreams.pk/watch.php?id=141
-
-#EXTINF:-1 tvg-id="euroleaguebesiktasvsfenerbahce" x-event-date="2026-12-22" tvg-name="Euroleague Basketball 🏀 | 🏀 Euroleague : Besiktas 🇹🇷 vs Fenerbahce 🇹🇷 (17:00)" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/Besiktas_vs_Fenerbahce.png" group-title="Eventi Live DLHD",Euroleague Basketball 🏀 | 🏀 Euroleague : Besiktas 🇹🇷 vs Fenerbahce 🇹🇷 (17:00)
-https://dlstreams.pk/watch.php?id=11
-
-#EXTINF:-1 tvg-id="euroleaguebesiktasvsfenerbahce" x-event-date="2026-12-22" tvg-name="Euroleague Basketball 🏀 | 🏀 Euroleague : Besiktas 🇹🇷 vs Fenerbahce 🇹🇷 (17:00)" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/Besiktas_vs_Fenerbahce.png" group-title="Eventi Live DLHD",Euroleague Basketball 🏀 | 🏀 Euroleague : Besiktas 🇹🇷 vs Fenerbahce 🇹🇷 (17:00)
-https://dlstreams.pk/watch.php?id=996
-
-#EXTINF:-1 tvg-id="euroleaguebesiktasvsfenerbahce" x-event-date="2026-12-22" tvg-name="Euroleague Basketball 🏀 | 🏀 Euroleague : Besiktas 🇹🇷 vs Fenerbahce 🇹🇷 (17:00)" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/Besiktas_vs_Fenerbahce.png" group-title="Eventi Live DLHD",Euroleague Basketball 🏀 | 🏀 Euroleague : Besiktas 🇹🇷 vs Fenerbahce 🇹🇷 (17:00)
-https://dlstreams.pk/watch.php?id=108
-
-#EXTINF:-1 tvg-id="euroleaguebesiktasvsfenerbahce" x-event-date="2026-12-22" tvg-name="Euroleague Basketball 🏀 | 🏀 Euroleague : Besiktas 🇹🇷 vs Fenerbahce 🇹🇷 (17:00)" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/Besiktas_vs_Fenerbahce.png" group-title="Eventi Live DLHD",Euroleague Basketball 🏀 | 🏀 Euroleague : Besiktas 🇹🇷 vs Fenerbahce 🇹🇷 (17:00)
-https://dlstreams.pk/watch.php?id=635
-
-#EXTINF:-1 tvg-id="euroleaguebesiktasvsfenerbahce" x-event-date="2026-12-22" tvg-name="Euroleague Basketball 🏀 | 🏀 Euroleague : Besiktas 🇹🇷 vs Fenerbahce 🇹🇷 (17:00)" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/Besiktas_vs_Fenerbahce.png" group-title="Eventi Live DLHD",Euroleague Basketball 🏀 | 🏀 Euroleague : Besiktas 🇹🇷 vs Fenerbahce 🇹🇷 (17:00)
-https://dlstreams.pk/watch.php?id=494
-
-#EXTINF:-1 tvg-id="euroleaguebesiktasvsfenerbahce" x-event-date="2026-12-22" tvg-name="Euroleague Basketball 🏀 | 🏀 Euroleague : Besiktas 🇹🇷 vs Fenerbahce 🇹🇷 (17:00)" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/Besiktas_vs_Fenerbahce.png" group-title="Eventi Live DLHD",Euroleague Basketball 🏀 | 🏀 Euroleague : Besiktas 🇹🇷 vs Fenerbahce 🇹🇷 (17:00)
-https://dlstreams.pk/watch.php?id=135
-
-#EXTINF:-1 tvg-id="euroleaguebesiktasvsfenerbahce" x-event-date="2026-12-22" tvg-name="Euroleague Basketball 🏀 | 🏀 Euroleague : Besiktas 🇹🇷 vs Fenerbahce 🇹🇷 (17:00)" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/Besiktas_vs_Fenerbahce.png" group-title="Eventi Live DLHD",Euroleague Basketball 🏀 | 🏀 Euroleague : Besiktas 🇹🇷 vs Fenerbahce 🇹🇷 (17:00)
-https://dlstreams.pk/watch.php?id=1027
-
-#EXTINF:-1 tvg-id="euroleaguebesiktasvsfenerbahce" x-event-date="2026-12-22" tvg-name="Euroleague Basketball 🏀 | 🏀 Euroleague : Besiktas 🇹🇷 vs Fenerbahce 🇹🇷 (17:00)" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/Besiktas_vs_Fenerbahce.png" group-title="Eventi Live DLHD",Euroleague Basketball 🏀 | 🏀 Euroleague : Besiktas 🇹🇷 vs Fenerbahce 🇹🇷 (17:00)
-https://dlstreams.pk/watch.php?id=1029
-
-#EXTINF:-1 tvg-id="euroleaguebesiktasvsfenerbahce" x-event-date="2026-12-22" tvg-name="Euroleague Basketball 🏀 | 🏀 Euroleague : Besiktas 🇹🇷 vs Fenerbahce 🇹🇷 (17:00)" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/Besiktas_vs_Fenerbahce.png" group-title="Eventi Live DLHD",Euroleague Basketball 🏀 | 🏀 Euroleague : Besiktas 🇹🇷 vs Fenerbahce 🇹🇷 (17:00)
-https://dlstreams.pk/watch.php?id=621
-
-#EXTINF:-1 tvg-id="euroleaguebesiktasvsfenerbahce" x-event-date="2026-12-22" tvg-name="Euroleague Basketball 🏀 | 🏀 Euroleague : Besiktas 🇹🇷 vs Fenerbahce 🇹🇷 (17:00)" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/Besiktas_vs_Fenerbahce.png" group-title="Eventi Live DLHD",Euroleague Basketball 🏀 | 🏀 Euroleague : Besiktas 🇹🇷 vs Fenerbahce 🇹🇷 (17:00)
-https://dlstreams.pk/watch.php?id=474
-
-#EXTINF:-1 tvg-id="euroleaguebesiktasvsfenerbahce" x-event-date="2026-12-22" tvg-name="Euroleague Basketball 🏀 | 🏀 Euroleague : Besiktas 🇹🇷 vs Fenerbahce 🇹🇷 (17:00)" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/Besiktas_vs_Fenerbahce.png" group-title="Eventi Live DLHD",Euroleague Basketball 🏀 | 🏀 Euroleague : Besiktas 🇹🇷 vs Fenerbahce 🇹🇷 (17:00)
-https://dlstreams.pk/watch.php?id=101
-
-#EXTINF:-1 tvg-id="euroleaguebesiktasvsfenerbahce" x-event-date="2026-12-22" tvg-name="Euroleague Basketball 🏀 | 🏀 Euroleague : Besiktas 🇹🇷 vs Fenerbahce 🇹🇷 (17:00)" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/Besiktas_vs_Fenerbahce.png" group-title="Eventi Live DLHD",Euroleague Basketball 🏀 | 🏀 Euroleague : Besiktas 🇹🇷 vs Fenerbahce 🇹🇷 (17:00)
-https://dlstreams.pk/watch.php?id=146
-
-#EXTINF:-1 tvg-id="euroleaguekonferenz" x-event-date="2026-12-22" tvg-name="Euroleague Basketball 🏀 | 🏀 Euroleague : Konferenz (18:45)" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/evento_Euroleague_Konferenz.png" group-title="Eventi Live DLHD",Euroleague Basketball 🏀 | 🏀 Euroleague : Konferenz (18:45)
-https://dlstreams.pk/watch.php?id=12
-
-#EXTINF:-1 tvg-id="euroleaguehapoeltelavivvspartizan" x-event-date="2026-12-22" tvg-name="Euroleague Basketball 🏀 | 🏀 Euroleague : Hapoel Tel-Aviv 🇮🇱 vs Partizan 🇷🇸 (18:45)" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/Hapoel_Tel_Aviv_vs_Partizan.png" group-title="Eventi Live DLHD",Euroleague Basketball 🏀 | 🏀 Euroleague : Hapoel Tel-Aviv 🇮🇱 vs Partizan 🇷🇸 (18:45)
-https://dlstreams.pk/watch.php?id=13
-
-#EXTINF:-1 tvg-id="euroleaguehapoeltelavivvspartizan" x-event-date="2026-12-22" tvg-name="Euroleague Basketball 🏀 | 🏀 Euroleague : Hapoel Tel-Aviv 🇮🇱 vs Partizan 🇷🇸 (18:45)" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/Hapoel_Tel_Aviv_vs_Partizan.png" group-title="Eventi Live DLHD",Euroleague Basketball 🏀 | 🏀 Euroleague : Hapoel Tel-Aviv 🇮🇱 vs Partizan 🇷🇸 (18:45)
-https://dlstreams.pk/watch.php?id=17
-
-#EXTINF:-1 tvg-id="euroleaguehapoeltelavivvspartizan" x-event-date="2026-12-22" tvg-name="Euroleague Basketball 🏀 | 🏀 Euroleague : Hapoel Tel-Aviv 🇮🇱 vs Partizan 🇷🇸 (18:45)" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/Hapoel_Tel_Aviv_vs_Partizan.png" group-title="Eventi Live DLHD",Euroleague Basketball 🏀 | 🏀 Euroleague : Hapoel Tel-Aviv 🇮🇱 vs Partizan 🇷🇸 (18:45)
-https://dlstreams.pk/watch.php?id=637
-
-#EXTINF:-1 tvg-id="euroleaguehapoeltelavivvspartizan" x-event-date="2026-12-22" tvg-name="Euroleague Basketball 🏀 | 🏀 Euroleague : Hapoel Tel-Aviv 🇮🇱 vs Partizan 🇷🇸 (18:45)" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/Hapoel_Tel_Aviv_vs_Partizan.png" group-title="Eventi Live DLHD",Euroleague Basketball 🏀 | 🏀 Euroleague : Hapoel Tel-Aviv 🇮🇱 vs Partizan 🇷🇸 (18:45)
-https://dlstreams.pk/watch.php?id=134
-
-#EXTINF:-1 tvg-id="euroleaguehapoeltelavivvspartizan" x-event-date="2026-12-22" tvg-name="Euroleague Basketball 🏀 | 🏀 Euroleague : Hapoel Tel-Aviv 🇮🇱 vs Partizan 🇷🇸 (18:45)" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/Hapoel_Tel_Aviv_vs_Partizan.png" group-title="Eventi Live DLHD",Euroleague Basketball 🏀 | 🏀 Euroleague : Hapoel Tel-Aviv 🇮🇱 vs Partizan 🇷🇸 (18:45)
-https://dlstreams.pk/watch.php?id=102
-
-#EXTINF:-1 tvg-id="euroleaguehapoeltelavivvspartizan" x-event-date="2026-12-22" tvg-name="Euroleague Basketball 🏀 | 🏀 Euroleague : Hapoel Tel-Aviv 🇮🇱 vs Partizan 🇷🇸 (18:45)" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/Hapoel_Tel_Aviv_vs_Partizan.png" group-title="Eventi Live DLHD",Euroleague Basketball 🏀 | 🏀 Euroleague : Hapoel Tel-Aviv 🇮🇱 vs Partizan 🇷🇸 (18:45)
-https://dlstreams.pk/watch.php?id=144
-
-#EXTINF:-1 tvg-id="euroleaguebayernvsolympiakos" x-event-date="2026-12-22" tvg-name="Euroleague Basketball 🏀 | 🏀 Euroleague : Bayern 🇩🇪 vs Olympiakos 🇬🇷 (19:00)" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/Bayern_vs_Olympiakos.png" group-title="Eventi Live DLHD",Euroleague Basketball 🏀 | 🏀 Euroleague : Bayern 🇩🇪 vs Olympiakos 🇬🇷 (19:00)
-https://dlstreams.pk/watch.php?id=14
-
-#EXTINF:-1 tvg-id="euroleaguebayernvsolympiakos" x-event-date="2026-12-22" tvg-name="Euroleague Basketball 🏀 | 🏀 Euroleague : Bayern 🇩🇪 vs Olympiakos 🇬🇷 (19:00)" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/Bayern_vs_Olympiakos.png" group-title="Eventi Live DLHD",Euroleague Basketball 🏀 | 🏀 Euroleague : Bayern 🇩🇪 vs Olympiakos 🇬🇷 (19:00)
-https://dlstreams.pk/watch.php?id=18
-
-#EXTINF:-1 tvg-id="euroleaguebayernvsolympiakos" x-event-date="2026-12-22" tvg-name="Euroleague Basketball 🏀 | 🏀 Euroleague : Bayern 🇩🇪 vs Olympiakos 🇬🇷 (19:00)" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/Bayern_vs_Olympiakos.png" group-title="Eventi Live DLHD",Euroleague Basketball 🏀 | 🏀 Euroleague : Bayern 🇩🇪 vs Olympiakos 🇬🇷 (19:00)
-https://dlstreams.pk/watch.php?id=638
-
-#EXTINF:-1 tvg-id="euroleaguebayernvsolympiakos" x-event-date="2026-12-22" tvg-name="Euroleague Basketball 🏀 | 🏀 Euroleague : Bayern 🇩🇪 vs Olympiakos 🇬🇷 (19:00)" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/Bayern_vs_Olympiakos.png" group-title="Eventi Live DLHD",Euroleague Basketball 🏀 | 🏀 Euroleague : Bayern 🇩🇪 vs Olympiakos 🇬🇷 (19:00)
-https://dlstreams.pk/watch.php?id=139
-
-#EXTINF:-1 tvg-id="euroleaguebayernvsolympiakos" x-event-date="2026-12-22" tvg-name="Euroleague Basketball 🏀 | 🏀 Euroleague : Bayern 🇩🇪 vs Olympiakos 🇬🇷 (19:00)" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/Bayern_vs_Olympiakos.png" group-title="Eventi Live DLHD",Euroleague Basketball 🏀 | 🏀 Euroleague : Bayern 🇩🇪 vs Olympiakos 🇬🇷 (19:00)
-https://dlstreams.pk/watch.php?id=103
-
-#EXTINF:-1 tvg-id="euroleagueasvellyonvilleurbannevsbarcelona" x-event-date="2026-12-22" tvg-name="Euroleague Basketball 🏀 | 🏀 Euroleague : ASVEL Lyon-Villeurbanne 🇫🇷 vs Barcelona 🇪🇸 (19:00)" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/ASVEL_Lyon_Villeurbanne_vs_Barcelona.png" group-title="Eventi Live DLHD",Euroleague Basketball 🏀 | 🏀 Euroleague : ASVEL Lyon-Villeurbanne 🇫🇷 vs Barcelona 🇪🇸 (19:00)
-https://dlstreams.pk/watch.php?id=15
-
-#EXTINF:-1 tvg-id="euroleagueasvellyonvilleurbannevsbarcelona" x-event-date="2026-12-22" tvg-name="Euroleague Basketball 🏀 | 🏀 Euroleague : ASVEL Lyon-Villeurbanne 🇫🇷 vs Barcelona 🇪🇸 (19:00)" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/ASVEL_Lyon_Villeurbanne_vs_Barcelona.png" group-title="Eventi Live DLHD",Euroleague Basketball 🏀 | 🏀 Euroleague : ASVEL Lyon-Villeurbanne 🇫🇷 vs Barcelona 🇪🇸 (19:00)
-https://dlstreams.pk/watch.php?id=19
-
-#EXTINF:-1 tvg-id="euroleagueasvellyonvilleurbannevsbarcelona" x-event-date="2026-12-22" tvg-name="Euroleague Basketball 🏀 | 🏀 Euroleague : ASVEL Lyon-Villeurbanne 🇫🇷 vs Barcelona 🇪🇸 (19:00)" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/ASVEL_Lyon_Villeurbanne_vs_Barcelona.png" group-title="Eventi Live DLHD",Euroleague Basketball 🏀 | 🏀 Euroleague : ASVEL Lyon-Villeurbanne 🇫🇷 vs Barcelona 🇪🇸 (19:00)
-https://dlstreams.pk/watch.php?id=996
-
-#EXTINF:-1 tvg-id="euroleagueasvellyonvilleurbannevsbarcelona" x-event-date="2026-12-22" tvg-name="Euroleague Basketball 🏀 | 🏀 Euroleague : ASVEL Lyon-Villeurbanne 🇫🇷 vs Barcelona 🇪🇸 (19:00)" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/ASVEL_Lyon_Villeurbanne_vs_Barcelona.png" group-title="Eventi Live DLHD",Euroleague Basketball 🏀 | 🏀 Euroleague : ASVEL Lyon-Villeurbanne 🇫🇷 vs Barcelona 🇪🇸 (19:00)
-https://dlstreams.pk/watch.php?id=633
-
-#EXTINF:-1 tvg-id="euroleagueasvellyonvilleurbannevsbarcelona" x-event-date="2026-12-22" tvg-name="Euroleague Basketball 🏀 | 🏀 Euroleague : ASVEL Lyon-Villeurbanne 🇫🇷 vs Barcelona 🇪🇸 (19:00)" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/ASVEL_Lyon_Villeurbanne_vs_Barcelona.png" group-title="Eventi Live DLHD",Euroleague Basketball 🏀 | 🏀 Euroleague : ASVEL Lyon-Villeurbanne 🇫🇷 vs Barcelona 🇪🇸 (19:00)
-https://dlstreams.pk/watch.php?id=117
-
-#EXTINF:-1 tvg-id="euroleagueasvellyonvilleurbannevsbarcelona" x-event-date="2026-12-22" tvg-name="Euroleague Basketball 🏀 | 🏀 Euroleague : ASVEL Lyon-Villeurbanne 🇫🇷 vs Barcelona 🇪🇸 (19:00)" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/ASVEL_Lyon_Villeurbanne_vs_Barcelona.png" group-title="Eventi Live DLHD",Euroleague Basketball 🏀 | 🏀 Euroleague : ASVEL Lyon-Villeurbanne 🇫🇷 vs Barcelona 🇪🇸 (19:00)
-https://dlstreams.pk/watch.php?id=5
-
-#EXTINF:-1 tvg-id="euroleagueasvellyonvilleurbannevsbarcelona" x-event-date="2026-12-22" tvg-name="Euroleague Basketball 🏀 | 🏀 Euroleague : ASVEL Lyon-Villeurbanne 🇫🇷 vs Barcelona 🇪🇸 (19:00)" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/ASVEL_Lyon_Villeurbanne_vs_Barcelona.png" group-title="Eventi Live DLHD",Euroleague Basketball 🏀 | 🏀 Euroleague : ASVEL Lyon-Villeurbanne 🇫🇷 vs Barcelona 🇪🇸 (19:00)
-https://dlstreams.pk/watch.php?id=26
-
-#EXTINF:-1 tvg-id="euroleagueasvellyonvilleurbannevsbarcelona" x-event-date="2026-12-22" tvg-name="Euroleague Basketball 🏀 | 🏀 Euroleague : ASVEL Lyon-Villeurbanne 🇫🇷 vs Barcelona 🇪🇸 (19:00)" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/ASVEL_Lyon_Villeurbanne_vs_Barcelona.png" group-title="Eventi Live DLHD",Euroleague Basketball 🏀 | 🏀 Euroleague : ASVEL Lyon-Villeurbanne 🇫🇷 vs Barcelona 🇪🇸 (19:00)
-https://dlstreams.pk/watch.php?id=147
-
-#EXTINF:-1 tvg-id="euroleaguevirtusbolognavsrealmadrid" x-event-date="2026-12-22" tvg-name="Euroleague Basketball 🏀 | 🏀 Euroleague : Virtus Bologna 🇮🇹 vs Real Madrid 🇪🇸 (19:30)" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/Virtus_Bologna_vs_Real_Madrid.png" group-title="Eventi Live DLHD",Euroleague Basketball 🏀 | 🏀 Euroleague : Virtus Bologna 🇮🇹 vs Real Madrid 🇪🇸 (19:30)
-https://dlstreams.pk/watch.php?id=16
-
-#EXTINF:-1 tvg-id="euroleaguevirtusbolognavsrealmadrid" x-event-date="2026-12-22" tvg-name="Euroleague Basketball 🏀 | 🏀 Euroleague : Virtus Bologna 🇮🇹 vs Real Madrid 🇪🇸 (19:30)" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/Virtus_Bologna_vs_Real_Madrid.png" group-title="Eventi Live DLHD",Euroleague Basketball 🏀 | 🏀 Euroleague : Virtus Bologna 🇮🇹 vs Real Madrid 🇪🇸 (19:30)
-https://dlstreams.pk/watch.php?id=437
-
-#EXTINF:-1 tvg-id="euroleaguevirtusbolognavsrealmadrid" x-event-date="2026-12-22" tvg-name="Euroleague Basketball 🏀 | 🏀 Euroleague : Virtus Bologna 🇮🇹 vs Real Madrid 🇪🇸 (19:30)" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/Virtus_Bologna_vs_Real_Madrid.png" group-title="Eventi Live DLHD",Euroleague Basketball 🏀 | 🏀 Euroleague : Virtus Bologna 🇮🇹 vs Real Madrid 🇪🇸 (19:30)
-https://dlstreams.pk/watch.php?id=20
-
-#EXTINF:-1 tvg-id="euroleaguevirtusbolognavsrealmadrid" x-event-date="2026-12-22" tvg-name="Euroleague Basketball 🏀 | 🏀 Euroleague : Virtus Bologna 🇮🇹 vs Real Madrid 🇪🇸 (19:30)" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/Virtus_Bologna_vs_Real_Madrid.png" group-title="Eventi Live DLHD",Euroleague Basketball 🏀 | 🏀 Euroleague : Virtus Bologna 🇮🇹 vs Real Madrid 🇪🇸 (19:30)
-https://dlstreams.pk/watch.php?id=621
-
-#EXTINF:-1 tvg-id="euroleaguevirtusbolognavsrealmadrid" x-event-date="2026-12-22" tvg-name="Euroleague Basketball 🏀 | 🏀 Euroleague : Virtus Bologna 🇮🇹 vs Real Madrid 🇪🇸 (19:30)" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/Virtus_Bologna_vs_Real_Madrid.png" group-title="Eventi Live DLHD",Euroleague Basketball 🏀 | 🏀 Euroleague : Virtus Bologna 🇮🇹 vs Real Madrid 🇪🇸 (19:30)
-https://dlstreams.pk/watch.php?id=635
-
-#EXTINF:-1 tvg-id="euroleaguevirtusbolognavsrealmadrid" x-event-date="2026-12-22" tvg-name="Euroleague Basketball 🏀 | 🏀 Euroleague : Virtus Bologna 🇮🇹 vs Real Madrid 🇪🇸 (19:30)" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/Virtus_Bologna_vs_Real_Madrid.png" group-title="Eventi Live DLHD",Euroleague Basketball 🏀 | 🏀 Euroleague : Virtus Bologna 🇮🇹 vs Real Madrid 🇪🇸 (19:30)
-https://dlstreams.pk/watch.php?id=291
-
-#EXTINF:-1 tvg-id="euroleaguevirtusbolognavsrealmadrid" x-event-date="2026-12-22" tvg-name="Euroleague Basketball 🏀 | 🏀 Euroleague : Virtus Bologna 🇮🇹 vs Real Madrid 🇪🇸 (19:30)" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/Virtus_Bologna_vs_Real_Madrid.png" group-title="Eventi Live DLHD",Euroleague Basketball 🏀 | 🏀 Euroleague : Virtus Bologna 🇮🇹 vs Real Madrid 🇪🇸 (19:30)
-https://dlstreams.pk/watch.php?id=6
-
-#EXTINF:-1 tvg-id="euroleaguevirtusbolognavsrealmadrid" x-event-date="2026-12-22" tvg-name="Euroleague Basketball 🏀 | 🏀 Euroleague : Virtus Bologna 🇮🇹 vs Real Madrid 🇪🇸 (19:30)" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/Virtus_Bologna_vs_Real_Madrid.png" group-title="Eventi Live DLHD",Euroleague Basketball 🏀 | 🏀 Euroleague : Virtus Bologna 🇮🇹 vs Real Madrid 🇪🇸 (19:30)
-https://dlstreams.pk/watch.php?id=473
-
-#EXTINF:-1 tvg-id="euroleaguevirtusbolognavsrealmadrid" x-event-date="2026-12-22" tvg-name="Euroleague Basketball 🏀 | 🏀 Euroleague : Virtus Bologna 🇮🇹 vs Real Madrid 🇪🇸 (19:30)" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/Virtus_Bologna_vs_Real_Madrid.png" group-title="Eventi Live DLHD",Euroleague Basketball 🏀 | 🏀 Euroleague : Virtus Bologna 🇮🇹 vs Real Madrid 🇪🇸 (19:30)
-https://dlstreams.pk/watch.php?id=101
-
-#EXTINF:-1 tvg-id="x2obathroomstrophyhofstadewomen" x-event-date="2026-12-22" tvg-name="Cycling 🚴 | 🚴 X2O Bathrooms Trophy | Hofstade Women 🇧🇪 (12:30)" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/evento_X2O_Bathrooms_Trophy_Hofstade_Women.png" group-title="Eventi Live DLHD",Cycling 🚴 | 🚴 X2O Bathrooms Trophy | Hofstade Women 🇧🇪 (12:30)
-https://dlstreams.pk/watch.php?id=32
-
-#EXTINF:-1 tvg-id="x2obathroomstrophyhofstadewomen" x-event-date="2026-12-22" tvg-name="Cycling 🚴 | 🚴 X2O Bathrooms Trophy | Hofstade Women 🇧🇪 (12:30)" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/evento_X2O_Bathrooms_Trophy_Hofstade_Women.png" group-title="Eventi Live DLHD",Cycling 🚴 | 🚴 X2O Bathrooms Trophy | Hofstade Women 🇧🇪 (12:30)
-https://dlstreams.pk/watch.php?id=57
-
-#EXTINF:-1 tvg-id="x2obathroomstrophyhofstadewomen" x-event-date="2026-12-22" tvg-name="Cycling 🚴 | 🚴 X2O Bathrooms Trophy | Hofstade Women 🇧🇪 (12:30)" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/evento_X2O_Bathrooms_Trophy_Hofstade_Women.png" group-title="Eventi Live DLHD",Cycling 🚴 | 🚴 X2O Bathrooms Trophy | Hofstade Women 🇧🇪 (12:30)
-https://dlstreams.pk/watch.php?id=524
-
-#EXTINF:-1 tvg-id="x2obathroomstrophyhofstadewomen" x-event-date="2026-12-22" tvg-name="Cycling 🚴 | 🚴 X2O Bathrooms Trophy | Hofstade Women 🇧🇪 (12:30)" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/evento_X2O_Bathrooms_Trophy_Hofstade_Women.png" group-title="Eventi Live DLHD",Cycling 🚴 | 🚴 X2O Bathrooms Trophy | Hofstade Women 🇧🇪 (12:30)
-https://dlstreams.pk/watch.php?id=772
-
-#EXTINF:-1 tvg-id="x2obathroomstrophyhofstadewomen" x-event-date="2026-12-22" tvg-name="Cycling 🚴 | 🚴 X2O Bathrooms Trophy | Hofstade Women 🇧🇪 (12:30)" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/evento_X2O_Bathrooms_Trophy_Hofstade_Women.png" group-title="Eventi Live DLHD",Cycling 🚴 | 🚴 X2O Bathrooms Trophy | Hofstade Women 🇧🇪 (12:30)
-https://dlstreams.pk/watch.php?id=231
-
-#EXTINF:-1 tvg-id="x2obathroomstrophyhofstadewomen" x-event-date="2026-12-22" tvg-name="Cycling 🚴 | 🚴 X2O Bathrooms Trophy | Hofstade Women 🇧🇪 (12:30)" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/evento_X2O_Bathrooms_Trophy_Hofstade_Women.png" group-title="Eventi Live DLHD",Cycling 🚴 | 🚴 X2O Bathrooms Trophy | Hofstade Women 🇧🇪 (12:30)
-https://dlstreams.pk/watch.php?id=878
-
-#EXTINF:-1 tvg-id="x2obathroomstrophyhofstadewomen" x-event-date="2026-12-22" tvg-name="Cycling 🚴 | 🚴 X2O Bathrooms Trophy | Hofstade Women 🇧🇪 (12:30)" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/evento_X2O_Bathrooms_Trophy_Hofstade_Women.png" group-title="Eventi Live DLHD",Cycling 🚴 | 🚴 X2O Bathrooms Trophy | Hofstade Women 🇧🇪 (12:30)
-https://dlstreams.pk/watch.php?id=41
-
-#EXTINF:-1 tvg-id="x2obathroomstrophyhofstadewomen" x-event-date="2026-12-22" tvg-name="Cycling 🚴 | 🚴 X2O Bathrooms Trophy | Hofstade Women 🇧🇪 (12:30)" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/evento_X2O_Bathrooms_Trophy_Hofstade_Women.png" group-title="Eventi Live DLHD",Cycling 🚴 | 🚴 X2O Bathrooms Trophy | Hofstade Women 🇧🇪 (12:30)
-https://dlstreams.pk/watch.php?id=903
-
-#EXTINF:-1 tvg-id="x2obathroomstrophyhofstadewomen" x-event-date="2026-12-22" tvg-name="Cycling 🚴 | 🚴 X2O Bathrooms Trophy | Hofstade Women 🇧🇪 (12:30)" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/evento_X2O_Bathrooms_Trophy_Hofstade_Women.png" group-title="Eventi Live DLHD",Cycling 🚴 | 🚴 X2O Bathrooms Trophy | Hofstade Women 🇧🇪 (12:30)
-https://dlstreams.pk/watch.php?id=894
-
-#EXTINF:-1 tvg-id="x2obathroomstrophyhofstademen" x-event-date="2026-12-22" tvg-name="Cycling 🚴 | 🚴 X2O Bathrooms Trophy | Hofstade Men 🇧🇪 (14:00)" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/evento_X2O_Bathrooms_Trophy_Hofstade_Men.png" group-title="Eventi Live DLHD",Cycling 🚴 | 🚴 X2O Bathrooms Trophy | Hofstade Men 🇧🇪 (14:00)
-https://dlstreams.pk/watch.php?id=32
-
-#EXTINF:-1 tvg-id="x2obathroomstrophyhofstademen" x-event-date="2026-12-22" tvg-name="Cycling 🚴 | 🚴 X2O Bathrooms Trophy | Hofstade Men 🇧🇪 (14:00)" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/evento_X2O_Bathrooms_Trophy_Hofstade_Men.png" group-title="Eventi Live DLHD",Cycling 🚴 | 🚴 X2O Bathrooms Trophy | Hofstade Men 🇧🇪 (14:00)
-https://dlstreams.pk/watch.php?id=57
-
-#EXTINF:-1 tvg-id="x2obathroomstrophyhofstademen" x-event-date="2026-12-22" tvg-name="Cycling 🚴 | 🚴 X2O Bathrooms Trophy | Hofstade Men 🇧🇪 (14:00)" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/evento_X2O_Bathrooms_Trophy_Hofstade_Men.png" group-title="Eventi Live DLHD",Cycling 🚴 | 🚴 X2O Bathrooms Trophy | Hofstade Men 🇧🇪 (14:00)
-https://dlstreams.pk/watch.php?id=524
-
-#EXTINF:-1 tvg-id="x2obathroomstrophyhofstademen" x-event-date="2026-12-22" tvg-name="Cycling 🚴 | 🚴 X2O Bathrooms Trophy | Hofstade Men 🇧🇪 (14:00)" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/evento_X2O_Bathrooms_Trophy_Hofstade_Men.png" group-title="Eventi Live DLHD",Cycling 🚴 | 🚴 X2O Bathrooms Trophy | Hofstade Men 🇧🇪 (14:00)
-https://dlstreams.pk/watch.php?id=772
-
-#EXTINF:-1 tvg-id="x2obathroomstrophyhofstademen" x-event-date="2026-12-22" tvg-name="Cycling 🚴 | 🚴 X2O Bathrooms Trophy | Hofstade Men 🇧🇪 (14:00)" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/evento_X2O_Bathrooms_Trophy_Hofstade_Men.png" group-title="Eventi Live DLHD",Cycling 🚴 | 🚴 X2O Bathrooms Trophy | Hofstade Men 🇧🇪 (14:00)
-https://dlstreams.pk/watch.php?id=231
-
-#EXTINF:-1 tvg-id="x2obathroomstrophyhofstademen" x-event-date="2026-12-22" tvg-name="Cycling 🚴 | 🚴 X2O Bathrooms Trophy | Hofstade Men 🇧🇪 (14:00)" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/evento_X2O_Bathrooms_Trophy_Hofstade_Men.png" group-title="Eventi Live DLHD",Cycling 🚴 | 🚴 X2O Bathrooms Trophy | Hofstade Men 🇧🇪 (14:00)
-https://dlstreams.pk/watch.php?id=878
-
-#EXTINF:-1 tvg-id="x2obathroomstrophyhofstademen" x-event-date="2026-12-22" tvg-name="Cycling 🚴 | 🚴 X2O Bathrooms Trophy | Hofstade Men 🇧🇪 (14:00)" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/evento_X2O_Bathrooms_Trophy_Hofstade_Men.png" group-title="Eventi Live DLHD",Cycling 🚴 | 🚴 X2O Bathrooms Trophy | Hofstade Men 🇧🇪 (14:00)
-https://dlstreams.pk/watch.php?id=41
-
-#EXTINF:-1 tvg-id="x2obathroomstrophyhofstademen" x-event-date="2026-12-22" tvg-name="Cycling 🚴 | 🚴 X2O Bathrooms Trophy | Hofstade Men 🇧🇪 (14:00)" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/evento_X2O_Bathrooms_Trophy_Hofstade_Men.png" group-title="Eventi Live DLHD",Cycling 🚴 | 🚴 X2O Bathrooms Trophy | Hofstade Men 🇧🇪 (14:00)
-https://dlstreams.pk/watch.php?id=903
-
-#EXTINF:-1 tvg-id="x2obathroomstrophyhofstademen" x-event-date="2026-12-22" tvg-name="Cycling 🚴 | 🚴 X2O Bathrooms Trophy | Hofstade Men 🇧🇪 (14:00)" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/evento_X2O_Bathrooms_Trophy_Hofstade_Men.png" group-title="Eventi Live DLHD",Cycling 🚴 | 🚴 X2O Bathrooms Trophy | Hofstade Men 🇧🇪 (14:00)
-https://dlstreams.pk/watch.php?id=894
-
-#EXTINF:-1 tvg-id="nationalchampionship1stdivisionhcbragavsfcporto" x-event-date="2026-12-22" tvg-name="Floorball 🏐🥍 | 🥍 National Championship 1st Division : HC Braga 🇵🇹 vs FC Porto 🇵🇹 (21:00)" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/HC_Braga_vs_FC_Porto.png" group-title="Eventi Live DLHD",Floorball 🏐🥍 | 🥍 National Championship 1st Division : HC Braga 🇵🇹 vs FC Porto 🇵🇹 (21:00)
-https://dlstreams.pk/watch.php?id=718
-
-#EXTINF:-1 tvg-id="nationalchampionship1stdivisionhcbragavsfcporto" x-event-date="2026-12-22" tvg-name="Floorball 🏐🥍 | 🥍 National Championship 1st Division : HC Braga 🇵🇹 vs FC Porto 🇵🇹 (21:00)" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/HC_Braga_vs_FC_Porto.png" group-title="Eventi Live DLHD",Floorball 🏐🥍 | 🥍 National Championship 1st Division : HC Braga 🇵🇹 vs FC Porto 🇵🇹 (21:00)
-https://dlstreams.pk/watch.php?id=455
-
-#EXTINF:-1 tvg-id="germanyhandballbundesligagummersbachvsfuchseberlin" x-event-date="2026-12-22" tvg-name="Bundesliga Handball 🤾 | 🤾 Germany - Handball-Bundesliga : Gummersbach 🇩🇪 vs Fuchse Berlin 🇩🇪 (19:00)" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/Gummersbach_vs_Fuchse_Berlin.png" group-title="Eventi Live DLHD",Bundesliga Handball 🤾 | 🤾 Germany - Handball-Bundesliga : Gummersbach 🇩🇪 vs Fuchse Berlin 🇩🇪 (19:00)
-https://dlstreams.pk/watch.php?id=430
-
-#EXTINF:-1 tvg-id="germanyhandballbundesligagummersbachvsfuchseberlin" x-event-date="2026-12-22" tvg-name="Bundesliga Handball 🤾 | 🤾 Germany - Handball-Bundesliga : Gummersbach 🇩🇪 vs Fuchse Berlin 🇩🇪 (19:00)" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/Gummersbach_vs_Fuchse_Berlin.png" group-title="Eventi Live DLHD",Bundesliga Handball 🤾 | 🤾 Germany - Handball-Bundesliga : Gummersbach 🇩🇪 vs Fuchse Berlin 🇩🇪 (19:00)
-https://dlstreams.pk/watch.php?id=809
-
-#EXTINF:-1 tvg-id="germanyhandballbundesligagummersbachvsfuchseberlin" x-event-date="2026-12-22" tvg-name="Bundesliga Handball 🤾 | 🤾 Germany - Handball-Bundesliga : Gummersbach 🇩🇪 vs Fuchse Berlin 🇩🇪 (19:00)" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/Gummersbach_vs_Fuchse_Berlin.png" group-title="Eventi Live DLHD",Bundesliga Handball 🤾 | 🤾 Germany - Handball-Bundesliga : Gummersbach 🇩🇪 vs Fuchse Berlin 🇩🇪 (19:00)
-https://dlstreams.pk/watch.php?id=1025
-
-#EXTINF:-1 tvg-id="germanyhandballbundesligagummersbachvsfuchseberlin" x-event-date="2026-12-22" tvg-name="Bundesliga Handball 🤾 | 🤾 Germany - Handball-Bundesliga : Gummersbach 🇩🇪 vs Fuchse Berlin 🇩🇪 (19:00)" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/Gummersbach_vs_Fuchse_Berlin.png" group-title="Eventi Live DLHD",Bundesliga Handball 🤾 | 🤾 Germany - Handball-Bundesliga : Gummersbach 🇩🇪 vs Fuchse Berlin 🇩🇪 (19:00)
-https://dlstreams.pk/watch.php?id=25
-
-#EXTINF:-1 tvg-id="germanyhandballbundesligagummersbachvsfuchseberlin" x-event-date="2026-12-22" tvg-name="Bundesliga Handball 🤾 | 🤾 Germany - Handball-Bundesliga : Gummersbach 🇩🇪 vs Fuchse Berlin 🇩🇪 (19:00)" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/Gummersbach_vs_Fuchse_Berlin.png" group-title="Eventi Live DLHD",Bundesliga Handball 🤾 | 🤾 Germany - Handball-Bundesliga : Gummersbach 🇩🇪 vs Fuchse Berlin 🇩🇪 (19:00)
-https://dlstreams.pk/watch.php?id=143
-
-#EXTINF:-1 tvg-id="pwhltorontowvsnewyorkw" x-event-date="2026-12-23" tvg-name="PWHL Ice Hockey 🏒 | 🏒 PWHL : Toronto W 🇨🇦 vs New York W 🇺🇸 (00:00)" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/Toronto_W_vs_New_York_W.png" group-title="Eventi Live DLHD",PWHL Ice Hockey 🏒 | 🏒 PWHL : Toronto W 🇨🇦 vs New York W 🇺🇸 (00:00)
-https://dlstreams.pk/watch.php?id=1026
-
-#EXTINF:-1 tvg-id="pwhlvancouvergoldeneyeswvsbostonw" x-event-date="2026-12-23" tvg-name="PWHL Ice Hockey 🏒 | 🏒 PWHL : Vancouver Goldeneyes W 🇨🇦 vs Boston W 🇺🇸 (03:30)" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/Vancouver_Goldeneyes_W_vs_Boston_W.png" group-title="Eventi Live DLHD",PWHL Ice Hockey 🏒 | 🏒 PWHL : Vancouver Goldeneyes W 🇨🇦 vs Boston W 🇺🇸 (03:30)
-https://dlstreams.pk/watch.php?id=762
 
 #EXTINF:-1 tvg-id="waterpolofriendlymatchcroatiavshungary" x-event-date="2026-12-22" tvg-name="Water polo 🤽 | 🤽 Water polo - Friendly match : Croatia 🇭🇷 vs Hungary 🇭🇺 (17:00)" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/Croatia_vs_Hungary.png" group-title="Eventi Live DLHD",Water polo 🤽 | 🤽 Water polo - Friendly match : Croatia 🇭🇷 vs Hungary 🇭🇺 (17:00)
 https://dlstreams.pk/watch.php?id=103
