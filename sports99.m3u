@@ -1,67 +1,21 @@
 #EXTM3U url-tvg="https://epgshare01.online/epgshare01/epg_ripper_IT1.xml.gz,https://github.com/leanhhu061206/LIVETV/raw/refs/heads/main/epg.xml.gz"
-#EXTINF:-1 tvg-id="Sky.Sports.Football.UK" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/Sheffield_United_vs_Middlesbrough.png",[Soccer] 2026-12-26 12:30 - England - Championship - Sheffield United 󠁧󠁢󠁥󠁮󠁧󠁿 vs Middlesbrough 󠁧󠁢󠁥󠁮󠁧󠁿 (Sky Sports Football UK)
-https://cdnlivetv.tv/api/v1/channels/player/?name=Sky%20Sports%20Football%20UK&code=gb&user=cdnlivetv&plan=free
-#EXTINF:-1 tvg-id="Diema.sport.3.HD.BG" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/Sheffield_United_vs_Middlesbrough.png",[Soccer] 2026-12-26 12:30 - England - Championship - Sheffield United 󠁧󠁢󠁥󠁮󠁧󠁿 vs Middlesbrough 󠁧󠁢󠁥󠁮󠁧󠁿 (Diema sport 3 HD BG)
-https://cdnlivetv.tv/api/v1/channels/player/?name=Diema%20sport%203%20HD%20BG&code=bg&user=cdnlivetv&plan=free
-#EXTINF:-1 tvg-id="Sport.2.[THAI]" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/Sheffield_United_vs_Middlesbrough.png",[Soccer] 2026-12-26 12:30 - England - Championship - Sheffield United 󠁧󠁢󠁥󠁮󠁧󠁿 vs Middlesbrough 󠁧󠁢󠁥󠁮󠁧󠁿 (Sport 2 [THAI])
-https://cdnlivetv.tv/api/v1/channels/player/?name=Sport%202%20%5BTHAI%5D&code=il&user=cdnlivetv&plan=free
-#EXTINF:-1 tvg-id="Diema.sport.3.HD.BG" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/Fulham_vs_Brighton_amp_Hove_Albion.png",[Soccer] 2026-12-26 15:00 - England - Premier League - Fulham 󠁧󠁢󠁥󠁮󠁧󠁿 vs Brighton &amp; Hove Albion 󠁧󠁢󠁥󠁮󠁧󠁿 (Diema sport 3 HD BG)
-https://cdnlivetv.tv/api/v1/channels/player/?name=Diema%20sport%203%20HD%20BG&code=bg&user=cdnlivetv&plan=free
-#EXTINF:-1 tvg-id="ESPN.HD.BR" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/Fulham_vs_Brighton_amp_Hove_Albion.png",[Soccer] 2026-12-26 15:00 - England - Premier League - Fulham 󠁧󠁢󠁥󠁮󠁧󠁿 vs Brighton &amp; Hove Albion 󠁧󠁢󠁥󠁮󠁧󠁿 (ESPN HD BR)
-https://cdnlivetv.tv/api/v1/channels/player/?name=ESPN%20HD%20BR&code=br&user=cdnlivetv&plan=free
-#EXTINF:-1 tvg-id="beIN.SPORTS.4.HD" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/Ipswich_Town_vs_Brentford.png",[Soccer] 2026-12-26 15:00 - England - Premier League - Ipswich Town 󠁧󠁢󠁥󠁮󠁧󠁿 vs Brentford 󠁧󠁢󠁥󠁮󠁧󠁿 (beIN SPORTS 4 HD)
-https://cdnlivetv.tv/api/v1/channels/player/?name=beIN%20SPORTS%204%20HD&code=&user=cdnlivetv&plan=free
-#EXTINF:-1 tvg-id="Sport.2.[THAI]" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/Tottenham_Hotspur_vs_AFC_Bournemouth.png",[Soccer] 2026-12-26 15:00 - England - Premier League - Tottenham Hotspur 󠁧󠁢󠁥󠁮󠁧󠁿 vs AFC Bournemouth 󠁧󠁢󠁥󠁮󠁧󠁿 (Sport 2 [THAI])
-https://cdnlivetv.tv/api/v1/channels/player/?name=Sport%202%20%5BTHAI%5D&code=il&user=cdnlivetv&plan=free
-#EXTINF:-1 tvg-id="NBC.4.(WNBC).New.York.HD.US" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/Hull_City_vs_Liverpool.png",[Soccer] 2026-12-26 17:30 - England - Premier League - Hull City 󠁧󠁢󠁥󠁮󠁧󠁿 vs Liverpool 󠁧󠁢󠁥󠁮󠁧󠁿 (NBC 4 (WNBC) New York HD US)
-https://cdnlivetv.tv/api/v1/channels/player/?name=NBC%204%20(WNBC)%20New%20York%20HD%20US&code=us&user=cdnlivetv&plan=free
-#EXTINF:-1 tvg-id="ESPN.HD.BR" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/Hull_City_vs_Liverpool.png",[Soccer] 2026-12-26 17:30 - England - Premier League - Hull City 󠁧󠁢󠁥󠁮󠁧󠁿 vs Liverpool 󠁧󠁢󠁥󠁮󠁧󠁿 (ESPN HD BR)
-https://cdnlivetv.tv/api/v1/channels/player/?name=ESPN%20HD%20BR&code=br&user=cdnlivetv&plan=free
-#EXTINF:-1 tvg-id="NBC.4.(WNBC).New.York.HD.US" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/Newcastle_United_vs_Manchester_City.png",[Soccer] 2026-12-26 20:00 - England - Premier League - Newcastle United 󠁧󠁢󠁥󠁮󠁧󠁿 vs Manchester City 󠁧󠁢󠁥󠁮󠁧󠁿 (NBC 4 (WNBC) New York HD US)
-https://cdnlivetv.tv/api/v1/channels/player/?name=NBC%204%20(WNBC)%20New%20York%20HD%20US&code=us&user=cdnlivetv&plan=free
-#EXTINF:-1 tvg-id="ESPN.HD.BR" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/Newcastle_United_vs_Manchester_City.png",[Soccer] 2026-12-26 20:00 - England - Premier League - Newcastle United 󠁧󠁢󠁥󠁮󠁧󠁿 vs Manchester City 󠁧󠁢󠁥󠁮󠁧󠁿 (ESPN HD BR)
-https://cdnlivetv.tv/api/v1/channels/player/?name=ESPN%20HD%20BR&code=br&user=cdnlivetv&plan=free
-#EXTINF:-1 tvg-id="ESPN.US" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/James_Madison_vs_Pittsburgh.png",[NFL] 2026-12-26 19:00 - NCAAF - James Madison vs Pittsburgh (ESPN US)
-https://cdnlivetv.tv/api/v1/channels/player/?name=ESPN%20US&code=us&user=cdnlivetv&plan=free
-#EXTINF:-1 tvg-id="ESPN.US" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/Marshall_vs_Central_Michigan.png",[NFL] 2026-12-26 22:30 - NCAAF - Marshall vs Central Michigan (ESPN US)
-https://cdnlivetv.tv/api/v1/channels/player/?name=ESPN%20US&code=us&user=cdnlivetv&plan=free
-#EXTINF:-1 tvg-id="ESPN.US" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/Philadelphia_76ers_vs_Los_Angeles_Lakers.png",[Basketball] 2026-12-25 22:00 - NBA - Philadelphia 76ers vs Los Angeles Lakers (ESPN US)
-https://cdnlivetv.tv/api/v1/channels/player/?name=ESPN%20US&code=us&user=cdnlivetv&plan=free
-#EXTINF:-1 tvg-id="Sport.5.Live.HD.IL" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/Tasmania_JackJumpers_vs_South_East_Melbourne.png",[Basketball] 2026-12-26 08:30 - NBL - Tasmania JackJumpers vs South East Melbourne (Sport 5 Live HD IL)
-https://cdnlivetv.tv/api/v1/channels/player/?name=Sport%205%20Live%20HD%20IL&code=il&user=cdnlivetv&plan=free
-#EXTINF:-1 tvg-id="Polsat.Sport.Extra.4.FHD.PL" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/Zielona_Gora_vs_Szczecin.png",[Basketball] 2026-12-26 11:30 - Polish Basketball League - Zielona Gora vs Szczecin (Polsat Sport Extra 4 FHD PL)
-https://cdnlivetv.tv/api/v1/channels/player/?name=Polsat%20Sport%20Extra%204%20FHD%20PL&code=pl&user=cdnlivetv&plan=free
-#EXTINF:-1 tvg-id="Polsat.Sport.Extra.4.FHD.PL" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/Energa_Black_S_upsk_vs_Energa_Trefl_Sopot.png",[Basketball] 2026-12-26 14:00 - Poland  PLK - Energa Black Słupsk vs Energa Trefl Sopot (Polsat Sport Extra 4 FHD PL)
-https://cdnlivetv.tv/api/v1/channels/player/?name=Polsat%20Sport%20Extra%204%20FHD%20PL&code=pl&user=cdnlivetv&plan=free
-#EXTINF:-1 tvg-id="Polsat.Sport.Extra.4.FHD.PL" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/Twarde_Pierniki_Torun_vs_Anwil_Wroclawek.png",[Basketball] 2026-12-26 16:30 - Poland  PLK - Twarde Pierniki Torun vs Anwil Wroclawek (Polsat Sport Extra 4 FHD PL)
-https://cdnlivetv.tv/api/v1/channels/player/?name=Polsat%20Sport%20Extra%204%20FHD%20PL&code=pl&user=cdnlivetv&plan=free
-#EXTINF:-1 tvg-id="Magenta.Sport.6.HD.GR" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/Cayirova_vs_Anadolu_Efes.png",[Basketball] 2026-12-26 17:30 - Süper Ligi - Cayirova vs Anadolu Efes (Magenta Sport 6 HD GR)
-https://cdnlivetv.tv/api/v1/channels/player/?name=Magenta%20Sport%206%20HD%20GR&code=gr&user=cdnlivetv&plan=free
-#EXTINF:-1 tvg-id="Sport.2.[THAI]" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/Cayirova_vs_Anadolu_Efes.png",[Basketball] 2026-12-26 17:30 - Süper Ligi - Cayirova vs Anadolu Efes (Sport 2 [THAI])
-https://cdnlivetv.tv/api/v1/channels/player/?name=Sport%202%20%5BTHAI%5D&code=il&user=cdnlivetv&plan=free
-#EXTINF:-1 tvg-id="Diema.sport.3.HD.BG" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/Portland_Trail_Blazers_vs_Washington_Wizards.png",[Basketball] 2026-12-26 18:00 - NBA - Portland Trail Blazers vs Washington Wizards (Diema sport 3 HD BG)
-https://cdnlivetv.tv/api/v1/channels/player/?name=Diema%20sport%203%20HD%20BG&code=bg&user=cdnlivetv&plan=free
-#EXTINF:-1 tvg-id="Polsat.Sport.Extra.4.FHD.PL" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/Slask_Wroclaw_vs_Legia.png",[Basketball] 2026-12-26 19:00 - Polish Basketball League - Slask Wroclaw vs Legia (Polsat Sport Extra 4 FHD PL)
-https://cdnlivetv.tv/api/v1/channels/player/?name=Polsat%20Sport%20Extra%204%20FHD%20PL&code=pl&user=cdnlivetv&plan=free
-#EXTINF:-1 tvg-id="Sport.2.[THAI]" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/Virtus_Bologna_vs_Tortona.png",[Basketball] 2026-12-26 19:00 - Lega A - Virtus Bologna vs Tortona (Sport 2 [THAI])
-https://cdnlivetv.tv/api/v1/channels/player/?name=Sport%202%20%5BTHAI%5D&code=il&user=cdnlivetv&plan=free
-#EXTINF:-1 tvg-id="Diema.sport.3.HD.BG" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/Charlotte_Hornets_vs_Atlanta_Hawks.png",[Basketball] 2026-12-26 20:30 - NBA - Charlotte Hornets vs Atlanta Hawks (Diema sport 3 HD BG)
-https://cdnlivetv.tv/api/v1/channels/player/?name=Diema%20sport%203%20HD%20BG&code=bg&user=cdnlivetv&plan=free
-#EXTINF:-1 tvg-id="M+.Baloncesto.HD.ES" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/Rigas_Zelli_vs_CB_San_Pablo_Burgos.png",[Basketball] 2026-12-30 17:00 - EuroCup Basketball - Rīgas Zeļļi vs CB San Pablo Burgos (M+ Baloncesto HD ES)
-https://cdnlivetv.tv/api/v1/channels/player/?name=M%2B%20Baloncesto%20HD%20ES&code=&user=cdnlivetv&plan=free
-#EXTINF:-1 tvg-id="Sport.2.[THAI]" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/Langnau_Tigers_vs_Adler_Mannheim.png",[Hockey] 2026-12-26 14:00 - Spengler Cup - Langnau Tigers vs Adler Mannheim (Sport 2 [THAI])
-https://cdnlivetv.tv/api/v1/channels/player/?name=Sport%202%20%5BTHAI%5D&code=hu&user=cdnlivetv&plan=free
-#EXTINF:-1 tvg-id="TV4.Hockey.SE" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/Skelleftea_vs_Lulea.png",[Hockey] 2026-12-26 14:15 - Sweden - SHL - Skelleftea vs Lulea (TV4 Hockey SE)
-https://cdnlivetv.tv/api/v1/channels/player/?name=TV4%20Hockey%20SE&code=se&user=cdnlivetv&plan=free
-#EXTINF:-1 tvg-id="Sport.2.[THAI]" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/Skelleftea_vs_Lulea.png",[Hockey] 2026-12-26 14:15 - Sweden - SHL - Skelleftea vs Lulea (Sport 2 [THAI])
-https://cdnlivetv.tv/api/v1/channels/player/?name=Sport%202%20%5BTHAI%5D&code=cz&user=cdnlivetv&plan=free
-#EXTINF:-1 tvg-id="Sport.2.[THAI]" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/Nove_Zamky_vs_Topolcany.png",[Hockey] 2026-12-26 17:00 - Slovakia - Tipos SHL - Nove Zamky vs Topolcany (Sport 2 [THAI])
-https://cdnlivetv.tv/api/v1/channels/player/?name=Sport%202%20%5BTHAI%5D&code=cz&user=cdnlivetv&plan=free
-#EXTINF:-1 tvg-id="TV4.Hockey.SE" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/HV_71_vs_Rogle.png",[Hockey] 2026-12-26 17:00 - Sweden - SHL - HV 71 vs Rogle (TV4 Hockey SE)
-https://cdnlivetv.tv/api/v1/channels/player/?name=TV4%20Hockey%20SE&code=se&user=cdnlivetv&plan=free
-#EXTINF:-1 tvg-id="Sport.2.[THAI]" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/Frolunda_vs_Collegiate_Selects.png",[Hockey] 2026-12-26 19:15 - Spengler Cup - Frolunda vs Collegiate Selects (Sport 2 [THAI])
-https://cdnlivetv.tv/api/v1/channels/player/?name=Sport%202%20%5BTHAI%5D&code=hu&user=cdnlivetv&plan=free
-#EXTINF:-1 tvg-id="Max.Sport.2.HD.BG" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/Tampa_Bay_Lightning_vs_Florida_Panthers.png",[Hockey] 2026-12-26 23:00 - NHL - Tampa Bay Lightning vs Florida Panthers (Max Sport 2 HD BG)
-https://cdnlivetv.tv/api/v1/channels/player/?name=Max%20Sport%202%20HD%20BG&code=bg&user=cdnlivetv&plan=free
-#EXTINF:-1 tvg-id="Max.Sport.2.HD.BG" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/Lube_Civitanova_vs_Verona.png",[Volleyball] 2026-12-26 17:30 - Serie A1 - Lube Civitanova vs Verona (Max Sport 2 HD BG)
-https://cdnlivetv.tv/api/v1/channels/player/?name=Max%20Sport%202%20HD%20BG&code=bg&user=cdnlivetv&plan=free
+#EXTINF:-1 tvg-id="Cytavision.Sports.5.HD.CY" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/Everton_vs_Sunderland.png",[Soccer] 2026-12-26 15:00 - England - Premier League - Everton 󠁧󠁢󠁥󠁮󠁧󠁿 vs Sunderland 󠁧󠁢󠁥󠁮󠁧󠁿 (Cytavision Sports 5 HD CY)
+https://cdnlivetv.tv/api/v1/channels/player/?name=Cytavision%20Sports%205%20HD%20CY&code=cy&user=cdnlivetv&plan=free
+#EXTINF:-1 tvg-id="Cytavision.Sports.3.HD.CY" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/Tottenham_Hotspur_vs_AFC_Bournemouth.png",[Soccer] 2026-12-26 15:00 - England - Premier League - Tottenham Hotspur 󠁧󠁢󠁥󠁮󠁧󠁿 vs AFC Bournemouth 󠁧󠁢󠁥󠁮󠁧󠁿 (Cytavision Sports 3 HD CY)
+https://cdnlivetv.tv/api/v1/channels/player/?name=Cytavision%20Sports%203%20HD%20CY&code=cy&user=cdnlivetv&plan=free
+#EXTINF:-1 tvg-id="Cytavision.Sports.3.HD.CY" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/Hull_City_vs_Liverpool.png",[Soccer] 2026-12-26 17:30 - England - Premier League - Hull City 󠁧󠁢󠁥󠁮󠁧󠁿 vs Liverpool 󠁧󠁢󠁥󠁮󠁧󠁿 (Cytavision Sports 3 HD CY)
+https://cdnlivetv.tv/api/v1/channels/player/?name=Cytavision%20Sports%203%20HD%20CY&code=cy&user=cdnlivetv&plan=free
+#EXTINF:-1 tvg-id="Cytavision.Sports.3.HD.CY" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/Newcastle_United_vs_Manchester_City.png",[Soccer] 2026-12-26 20:00 - England - Premier League - Newcastle United 󠁧󠁢󠁥󠁮󠁧󠁿 vs Manchester City 󠁧󠁢󠁥󠁮󠁧󠁿 (Cytavision Sports 3 HD CY)
+https://cdnlivetv.tv/api/v1/channels/player/?name=Cytavision%20Sports%203%20HD%20CY&code=cy&user=cdnlivetv&plan=free
+#EXTINF:-1 tvg-id="Sportsnet.360.FHD.CA" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/Vancouver_Canucks_vs_Calgary_Flames.png",[Hockey] 2026-12-26 03:00 - NHL - Vancouver Canucks vs Calgary Flames (Sportsnet 360 FHD CA)
+https://cdnlivetv.tv/api/v1/channels/player/?name=Sportsnet%20360%20FHD%20CA&code=&user=cdnlivetv&plan=free
+#EXTINF:-1 tvg-id="Polsat.Sport.Extra.2.FHD.PL" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/Trefl_Gdansk_vs_Olsztyn.png",[Volleyball] 2026-12-26 14:00 - Poland - PlusLiga - Trefl Gdansk vs Olsztyn (Polsat Sport Extra 2 FHD PL)
+https://cdnlivetv.tv/api/v1/channels/player/?name=Polsat%20Sport%20Extra%202%20FHD%20PL&code=pl&user=cdnlivetv&plan=free
+#EXTINF:-1 tvg-id="Polsat.Sport.Extra.2.FHD.PL" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/Politechnika_Lublin_vs_Aluron_Warta.png",[Volleyball] 2026-12-26 17:00 - Poland - PlusLiga - Politechnika Lublin vs Aluron Warta (Polsat Sport Extra 2 FHD PL)
+https://cdnlivetv.tv/api/v1/channels/player/?name=Polsat%20Sport%20Extra%202%20FHD%20PL&code=pl&user=cdnlivetv&plan=free
+#EXTINF:-1 tvg-id="Polsat.Sport.Extra.2.FHD.PL" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/ONICO_Warszawa_vs_Rzeszow.png",[Volleyball] 2026-12-26 19:30 - Poland - PlusLiga - ONICO Warszawa vs Rzeszow (Polsat Sport Extra 2 FHD PL)
+https://cdnlivetv.tv/api/v1/channels/player/?name=Polsat%20Sport%20Extra%202%20FHD%20PL&code=pl&user=cdnlivetv&plan=free
+#EXTINF:-1 tvg-id="Racing.TV.FHD.UK" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://cdnlivetv.tv/api/v1/channels/images6318/united-kingdom/racing-tv-fhd-uk.webp",[Horse Racing] 2026-12-26 11:15 - Horse Racing -  vs  (Racing TV FHD UK)
+https://cdnlivetv.tv/api/v1/channels/player/?name=Racing%20TV%20FHD%20UK&code=gb&user=cdnlivetv&plan=free
+#EXTINF:-1 tvg-id="Racing.TV.FHD.UK" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://cdnlivetv.tv/api/v1/channels/images6318/united-kingdom/racing-tv-fhd-uk.webp",[Horse Racing] 2026-12-26 12:00 - Horse Racing -  vs  (Racing TV FHD UK)
+https://cdnlivetv.tv/api/v1/channels/player/?name=Racing%20TV%20FHD%20UK&code=gb&user=cdnlivetv&plan=free
