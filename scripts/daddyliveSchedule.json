@@ -2230,6 +2230,20 @@
                     {
                         "channel_name": "5Sport Israel",
                         "channel_id": "144"
+                    },
+                    {
+                        "channel_name": "Event SD Stream",
+                        "channel_id": "1213"
+                    }
+                ]
+            },
+            {
+                "time": "17:00",
+                "event": "\u26bd Algeria Ligue 1 : CR Belouizdad vs Olympique Akbou",
+                "channels": [
+                    {
+                        "channel_name": "Event SD Stream",
+                        "channel_id": "1202"
                     }
                 ]
             },
@@ -2240,6 +2254,10 @@
                     {
                         "channel_name": "DAZN Belgium",
                         "channel_id": "105"
+                    },
+                    {
+                        "channel_name": "Event SD Stream",
+                        "channel_id": "1207"
                     },
                     {
                         "channel_name": "DAZN Belgium",
@@ -2254,6 +2272,10 @@
                     {
                         "channel_name": "Hub Premier 1",
                         "channel_id": "2"
+                    },
+                    {
+                        "channel_name": "Event SD Stream",
+                        "channel_id": "1208"
                     },
                     {
                         "channel_name": "Peacock USA",
@@ -2406,6 +2428,22 @@
                     {
                         "channel_name": "Backup Stream",
                         "channel_id": "4005"
+                    },
+                    {
+                        "channel_name": "Backup Stream",
+                        "channel_id": "5011"
+                    },
+                    {
+                        "channel_name": "Backup Stream",
+                        "channel_id": "5040"
+                    },
+                    {
+                        "channel_name": "Backup Stream 4K",
+                        "channel_id": "5041"
+                    },
+                    {
+                        "channel_name": "Backup Stream",
+                        "channel_id": "2001"
                     }
                 ]
             },
@@ -2416,6 +2454,10 @@
                     {
                         "channel_name": "CBS Sports Network",
                         "channel_id": "308"
+                    },
+                    {
+                        "channel_name": "Event SD Stream",
+                        "channel_id": "1211"
                     },
                     {
                         "channel_name": "Viaplay Sports 1 UK",
@@ -2496,6 +2538,10 @@
                     {
                         "channel_name": "Arryadia",
                         "channel_id": "13"
+                    },
+                    {
+                        "channel_name": "Event SD Stream",
+                        "channel_id": "1214"
                     }
                 ]
             },
@@ -2506,6 +2552,10 @@
                     {
                         "channel_name": "DAZN Belgium",
                         "channel_id": "106"
+                    },
+                    {
+                        "channel_name": "Event SD Stream",
+                        "channel_id": "1218"
                     }
                 ]
             },
@@ -2516,6 +2566,10 @@
                     {
                         "channel_name": "DAZN Belgium",
                         "channel_id": "107"
+                    },
+                    {
+                        "channel_name": "Event SD Stream",
+                        "channel_id": "1217"
                     }
                 ]
             },
@@ -2526,6 +2580,10 @@
                     {
                         "channel_name": "Hub Premier 1",
                         "channel_id": "2"
+                    },
+                    {
+                        "channel_name": "Event SD Stream",
+                        "channel_id": "1220"
                     },
                     {
                         "channel_name": "Peacock USA",
@@ -2674,6 +2732,14 @@
                     {
                         "channel_name": "Backup Stream",
                         "channel_id": "4006"
+                    },
+                    {
+                        "channel_name": "Backup Stream",
+                        "channel_id": "2002"
+                    },
+                    {
+                        "channel_name": "Backup Stream",
+                        "channel_id": "4006"
                     }
                 ]
             },
@@ -2684,6 +2750,10 @@
                     {
                         "channel_name": "Arryadia",
                         "channel_id": "13"
+                    },
+                    {
+                        "channel_name": "Event SD Stream",
+                        "channel_id": "1221"
                     }
                 ]
             },
@@ -2978,6 +3048,16 @@
         ],
         "Boxing \ud83e\udd4a": [
             {
+                "time": "18:30",
+                "event": "\ud83e\udd4a Boxing on Boxing Day 2026",
+                "channels": [
+                    {
+                        "channel_name": "Event SD Stream",
+                        "channel_id": "1216"
+                    }
+                ]
+            },
+            {
                 "time": "00:00",
                 "event": "\ud83e\udd4a Boxing : Chrisean Rock \ud83c\uddfa\ud83c\uddf8 vs Morgan Victory \ud83c\uddfa\ud83c\uddf8",
                 "channels": [
@@ -3022,6 +3102,10 @@
                         "channel_id": "51"
                     },
                     {
+                        "channel_name": "Event SD Stream",
+                        "channel_id": "1203"
+                    },
+                    {
                         "channel_name": "ABC NY USA",
                         "channel_id": "766"
                     },
@@ -3040,6 +3124,10 @@
                         "channel_id": "44"
                     },
                     {
+                        "channel_name": "Event SD Stream",
+                        "channel_id": "1219"
+                    },
+                    {
                         "channel_name": "ESPN4 Brazil",
                         "channel_id": "85"
                     }
@@ -3052,6 +3140,10 @@
                     {
                         "channel_name": "ABC USA",
                         "channel_id": "51"
+                    },
+                    {
+                        "channel_name": "Event SD Stream",
+                        "channel_id": "1223"
                     },
                     {
                         "channel_name": "ABC NY USA",
@@ -3100,6 +3192,10 @@
                     {
                         "channel_name": "NFL Sunday Ticket",
                         "channel_id": "4"
+                    },
+                    {
+                        "channel_name": "Event SD Stream",
+                        "channel_id": "1225"
                     },
                     {
                         "channel_name": "Sky Sports NFL UK",
@@ -3516,6 +3612,10 @@
                         "channel_id": "15"
                     },
                     {
+                        "channel_name": "Event SD Stream",
+                        "channel_id": "1212"
+                    },
+                    {
                         "channel_name": "Monumental Sports Network",
                         "channel_id": "778"
                     },
@@ -3534,6 +3634,18 @@
                     {
                         "channel_name": "5 PLUS Israel",
                         "channel_id": "145"
+                    },
+                    {
+                        "channel_name": "Backup Stream",
+                        "channel_id": "5014"
+                    },
+                    {
+                        "channel_name": "Backup Stream",
+                        "channel_id": "5044"
+                    },
+                    {
+                        "channel_name": "Backup Stream",
+                        "channel_id": "4065"
                     }
                 ]
             },
@@ -3544,6 +3656,10 @@
                     {
                         "channel_name": "NBA League Pass",
                         "channel_id": "12"
+                    },
+                    {
+                        "channel_name": "Event SD Stream",
+                        "channel_id": "1222"
                     },
                     {
                         "channel_name": "beIN Sports 1 France",
@@ -3568,6 +3684,10 @@
                     {
                         "channel_name": "Diema Sport 3 Bulgaria",
                         "channel_id": "467"
+                    },
+                    {
+                        "channel_name": "S Sport 1 Turkey",
+                        "channel_id": "1071"
                     },
                     {
                         "channel_name": "Sky Sport Mix DE",
@@ -3858,7 +3978,7 @@
         ],
         "KHL/MHL Ice Hockey \ud83c\udfd2": [
             {
-                "time": "15:59",
+                "time": "20:13",
                 "event": "Russia KHL/MHL",
                 "channels": [
                     {
@@ -3868,7 +3988,7 @@
                 ]
             },
             {
-                "time": "15:59",
+                "time": "20:13",
                 "event": "Russia KHL/MHL",
                 "channels": [
                     {
@@ -4094,6 +4214,10 @@
                         "channel_id": "700"
                     },
                     {
+                        "channel_name": "Event SD Stream",
+                        "channel_id": "1205"
+                    },
+                    {
                         "channel_name": "TV4 Hockey Sweden",
                         "channel_id": "3065"
                     }
@@ -4108,6 +4232,10 @@
                         "channel_id": "705"
                     },
                     {
+                        "channel_name": "Event SD Stream",
+                        "channel_id": "1206"
+                    },
+                    {
                         "channel_name": "TV4 Sport Live 3 Sweden",
                         "channel_id": "3063"
                     }
@@ -4120,6 +4248,10 @@
                     {
                         "channel_name": "TV4 Sport Live 4 Sweden",
                         "channel_id": "706"
+                    },
+                    {
+                        "channel_name": "Event SD Stream",
+                        "channel_id": "1204"
                     },
                     {
                         "channel_name": "TV4 Sport Live 4 Sweden",
@@ -4206,6 +4338,10 @@
                         "channel_id": "663"
                     },
                     {
+                        "channel_name": "Event SD Stream",
+                        "channel_id": "1215"
+                    },
+                    {
                         "channel_name": "TSN1",
                         "channel_id": "111"
                     },
@@ -4234,6 +4370,10 @@
                     {
                         "channel_name": "SVT1 Sweden",
                         "channel_id": "5"
+                    },
+                    {
+                        "channel_name": "Event SD Stream",
+                        "channel_id": "1224"
                     },
                     {
                         "channel_name": "NHL Network USA",
@@ -4802,6 +4942,10 @@
                         "channel_id": "31"
                     },
                     {
+                        "channel_name": "Event SD Stream",
+                        "channel_id": "1209"
+                    },
+                    {
                         "channel_name": "Sportsnet World",
                         "channel_id": "410"
                     },
@@ -4826,6 +4970,10 @@
                     {
                         "channel_name": "Viaplay Sports 2 UK",
                         "channel_id": "550"
+                    },
+                    {
+                        "channel_name": "Event SD Stream",
+                        "channel_id": "1210"
                     },
                     {
                         "channel_name": "S4C UK",
