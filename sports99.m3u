@@ -1,36 +1,8 @@
 #EXTM3U url-tvg="https://epgshare01.online/epgshare01/epg_ripper_IT1.xml.gz,https://github.com/leanhhu061206/LIVETV/raw/refs/heads/main/epg.xml.gz"
-#EXTINF:-1 tvg-id="Sky.Sports.Main.Event.UK" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/Manchester_United_vs_Nottingham_Forest.png",[Soccer] 2026-12-27 16:30 - England - Premier League - Manchester United 󠁧󠁢󠁥󠁮󠁧󠁿 vs Nottingham Forest 󠁧󠁢󠁥󠁮󠁧󠁿 (Sky Sports Main Event UK)
-https://cdnlivetv.tv/api/v1/channels/player/?name=Sky%20Sports%20Main%20Event%20UK&code=&user=cdnlivetv&plan=free
-#EXTINF:-1 tvg-id="Canal+.Foot.SD.FR" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/Manchester_United_vs_Nottingham_Forest.png",[Soccer] 2026-12-27 16:30 - England - Premier League - Manchester United 󠁧󠁢󠁥󠁮󠁧󠁿 vs Nottingham Forest 󠁧󠁢󠁥󠁮󠁧󠁿 (Canal+ Foot SD FR)
-https://cdnlivetv.tv/api/v1/channels/player/?name=Canal%2B%20Foot%20SD%20FR&code=&user=cdnlivetv&plan=free
-#EXTINF:-1 tvg-id="ESPN.HD.BR" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/Manchester_United_vs_Nottingham_Forest.png",[Soccer] 2026-12-27 16:30 - England - Premier League - Manchester United 󠁧󠁢󠁥󠁮󠁧󠁿 vs Nottingham Forest 󠁧󠁢󠁥󠁮󠁧󠁿 (ESPN HD BR)
-https://cdnlivetv.tv/api/v1/channels/player/?name=ESPN%20HD%20BR&code=br&user=cdnlivetv&plan=free
-#EXTINF:-1 tvg-id="beIN.SPORTS.1.FHD.TR" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/Manchester_United_vs_Nottingham_Forest.png",[Soccer] 2026-12-27 16:30 - England - Premier League - Manchester United 󠁧󠁢󠁥󠁮󠁧󠁿 vs Nottingham Forest 󠁧󠁢󠁥󠁮󠁧󠁿 (beIN SPORTS 1 FHD TR)
-https://cdnlivetv.tv/api/v1/channels/player/?name=beIN%20SPORTS%201%20FHD%20TR&code=&user=cdnlivetv&plan=free
-#EXTINF:-1 tvg-id="Tamazight.TV" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/Widad_Temara_vs_Ittihad_Tanger.png",[Soccer] 2026-12-27 18:00 - Morocco - Botola Pro - Widad Témara vs Ittihad Tanger (Tamazight TV)
-https://cdnlivetv.tv/api/v1/channels/player/?name=Tamazight%20TV&code=&user=cdnlivetv&plan=free
-#EXTINF:-1 tvg-id="Sky.Sports.Main.Event.UK" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/Crystal_Palace_vs_Arsenal.png",[Soccer] 2026-12-27 19:00 - England - Premier League - Crystal Palace 󠁧󠁢󠁥󠁮󠁧󠁿 vs Arsenal 󠁧󠁢󠁥󠁮󠁧󠁿 (Sky Sports Main Event UK)
-https://cdnlivetv.tv/api/v1/channels/player/?name=Sky%20Sports%20Main%20Event%20UK&code=&user=cdnlivetv&plan=free
-#EXTINF:-1 tvg-id="Canal+.Foot.SD.FR" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/Crystal_Palace_vs_Arsenal.png",[Soccer] 2026-12-27 19:00 - England - Premier League - Crystal Palace 󠁧󠁢󠁥󠁮󠁧󠁿 vs Arsenal 󠁧󠁢󠁥󠁮󠁧󠁿 (Canal+ Foot SD FR)
-https://cdnlivetv.tv/api/v1/channels/player/?name=Canal%2B%20Foot%20SD%20FR&code=&user=cdnlivetv&plan=free
-#EXTINF:-1 tvg-id="beIN.SPORTS.1.FHD.TR" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/Crystal_Palace_vs_Arsenal.png",[Soccer] 2026-12-27 19:00 - England - Premier League - Crystal Palace 󠁧󠁢󠁥󠁮󠁧󠁿 vs Arsenal 󠁧󠁢󠁥󠁮󠁧󠁿 (beIN SPORTS 1 FHD TR)
-https://cdnlivetv.tv/api/v1/channels/player/?name=beIN%20SPORTS%201%20FHD%20TR&code=&user=cdnlivetv&plan=free
-#EXTINF:-1 tvg-id="FOX.5.New.York" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/Carolina_Panthers_vs_Pittsburgh_Steelers.png",[NFL] 2026-12-27 18:00 - NFL - Carolina Panthers vs Pittsburgh Steelers (FOX 5 New York)
-https://cdnlivetv.tv/api/v1/channels/player/?name=FOX%205%20New%20York&code=&user=cdnlivetv&plan=free
-#EXTINF:-1 tvg-id="ERT.2.HD.GR" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/Carolina_Panthers_vs_Pittsburgh_Steelers.png",[NFL] 2026-12-27 18:00 - NFL - Carolina Panthers vs Pittsburgh Steelers (ERT 2 HD GR)
-https://cdnlivetv.tv/api/v1/channels/player/?name=ERT%202%20HD%20GR&code=gr&user=cdnlivetv&plan=free
-#EXTINF:-1 tvg-id="ESPN.2.HD.BR" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/Baltimore_Ravens_vs_Cleveland_Browns.png",[NFL] 2026-12-27 18:00 - NFL - Baltimore Ravens vs Cleveland Browns (ESPN 2 HD BR)
-https://cdnlivetv.tv/api/v1/channels/player/?name=ESPN%202%20HD%20BR&code=br&user=cdnlivetv&plan=free
-#EXTINF:-1 tvg-id="ESPN.2.HD.BR" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/Kansas_City_Chiefs_vs_San_Francisco_49ers.png",[NFL] 2026-12-27 21:25 - NFL - Kansas City Chiefs vs San Francisco 49ers (ESPN 2 HD BR)
-https://cdnlivetv.tv/api/v1/channels/player/?name=ESPN%202%20HD%20BR&code=br&user=cdnlivetv&plan=free
-#EXTINF:-1 tvg-id="Magenta.Sport.4.HD.GR" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/Oklahoma_City_Thunder_vs_Houston_Rockets.png",[Basketball] 2026-12-27 20:30 - NBA - Oklahoma City Thunder vs Houston Rockets (Magenta Sport 4 HD GR)
-https://cdnlivetv.tv/api/v1/channels/player/?name=Magenta%20Sport%204%20HD%20GR&code=gr&user=cdnlivetv&plan=free
-#EXTINF:-1 tvg-id="beIN.SPORTS.1.FHD.TR" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/Charlotte_Hornets_vs_Miami_Heat.png",[Basketball] 2026-12-27 23:00 - NBA - Charlotte Hornets vs Miami Heat (beIN SPORTS 1 FHD TR)
-https://cdnlivetv.tv/api/v1/channels/player/?name=beIN%20SPORTS%201%20FHD%20TR&code=&user=cdnlivetv&plan=free
-#EXTINF:-1 tvg-id="NHL.Network.HD.US" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/Latvia_U20_vs_Czech_Republic_U20.png",[Hockey] 2026-12-27 18:00 - World Championship U20 - Latvia U20 vs Czech Republic U20 (NHL Network HD US)
-https://cdnlivetv.tv/api/v1/channels/player/?name=NHL%20Network%20HD%20US&code=us&user=cdnlivetv&plan=free
-#EXTINF:-1 tvg-id="Max.Sport.3.HD.BG" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/Philadelphia_Flyers_vs_Chicago_Blackhawks.png",[Hockey] 2026-12-27 20:00 - NHL - Philadelphia Flyers vs Chicago Blackhawks (Max Sport 3 HD BG)
-https://cdnlivetv.tv/api/v1/channels/player/?name=Max%20Sport%203%20HD%20BG&code=bg&user=cdnlivetv&plan=free
+#EXTINF:-1 tvg-id="RDS.2.CA" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/Kansas_City_Chiefs_vs_San_Francisco_49ers.png",[NFL] 2026-12-27 21:25 - NFL - Kansas City Chiefs vs San Francisco 49ers (RDS 2 CA)
+https://cdnlivetv.tv/api/v1/channels/player/?name=RDS%202%20CA&code=ca&user=cdnlivetv&plan=free
+#EXTINF:-1 tvg-id="beIN.Sports.1.SD.FR" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/Kansas_City_Chiefs_vs_San_Francisco_49ers.png",[NFL] 2026-12-27 21:25 - NFL - Kansas City Chiefs vs San Francisco 49ers (beIN Sports 1 SD FR)
+https://cdnlivetv.tv/api/v1/channels/player/?name=beIN%20Sports%201%20SD%20FR&code=fr&user=cdnlivetv&plan=free
 #EXTINF:-1 tvg-id="NHL.Network.HD.US" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/Slovakia_U20_vs_Sweden_U20.png",[Hockey] 2026-12-27 20:30 - World Championship U20 - Slovakia U20 vs Sweden U20 (NHL Network HD US)
 https://cdnlivetv.tv/api/v1/channels/player/?name=NHL%20Network%20HD%20US&code=us&user=cdnlivetv&plan=free
 #EXTINF:-1 tvg-id="NHL.Network.HD.US" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/Switzerland_U20_vs_Norway_U20.png",[Hockey] 2026-12-27 23:00 - World Championship U20 - Switzerland U20 vs Norway U20 (NHL Network HD US)
