@@ -1,21 +1,9 @@
 #EXTM3U url-tvg="https://epgshare01.online/epgshare01/epg_ripper_IT1.xml.gz,https://github.com/leanhhu061206/LIVETV/raw/refs/heads/main/epg.xml.gz"
-#EXTINF:-1 tvg-id="beIN.Sports.1.HD.FR" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/Porto_vs_Nacional.png",[Soccer] 2026-12-28 20:45 - Portugal - Primeira Liga - Porto vs Nacional (beIN Sports 1 HD FR)
-https://cdnlivetv.tv/api/v1/channels/player/?name=beIN%20Sports%201%20HD%20FR&code=fr&user=cdnlivetv&plan=free
-#EXTINF:-1 tvg-id="Ziggo.Sport.HD.NL" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/Porto_vs_Nacional.png",[Soccer] 2026-12-28 20:45 - Portugal - Primeira Liga - Porto vs Nacional (Ziggo Sport HD NL)
-https://cdnlivetv.tv/api/v1/channels/player/?name=Ziggo%20Sport%20HD%20NL&code=nl&user=cdnlivetv&plan=free
-#EXTINF:-1 tvg-id="Sky.Sport.Austria.1.FHD.AT" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/Vegas_Golden_Knights_vs_Minnesota_Wild.png",[Hockey] 2026-12-28 19:00 - NHL - Vegas Golden Knights vs Minnesota Wild (Sky Sport Austria 1 FHD AT)
-https://cdnlivetv.tv/api/v1/channels/player/?name=Sky%20Sport%20Austria%201%20FHD%20AT&code=at&user=cdnlivetv&plan=free
-#EXTINF:-1 tvg-id="Sky.Sport.Mix.HD.DE" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/Vegas_Golden_Knights_vs_Minnesota_Wild.png",[Hockey] 2026-12-28 19:00 - NHL - Vegas Golden Knights vs Minnesota Wild (Sky Sport Mix HD DE)
-https://cdnlivetv.tv/api/v1/channels/player/?name=Sky%20Sport%20Mix%20HD%20DE&code=de&user=cdnlivetv&plan=free
-#EXTINF:-1 tvg-id="ESPN.2.ULTRA..HD.NL" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/Vegas_Golden_Knights_vs_Minnesota_Wild.png",[Hockey] 2026-12-28 19:00 - NHL - Vegas Golden Knights vs Minnesota Wild (ESPN 2 ULTRA  HD NL)
-https://cdnlivetv.tv/api/v1/channels/player/?name=ESPN%202%20ULTRA%20%20HD%20NL&code=nl&user=cdnlivetv&plan=free
-#EXTINF:-1 tvg-id="Max.Sport.2.HD.BG" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/Vegas_Golden_Knights_vs_Minnesota_Wild.png",[Hockey] 2026-12-28 19:00 - NHL - Vegas Golden Knights vs Minnesota Wild (Max Sport 2 HD BG)
-https://cdnlivetv.tv/api/v1/channels/player/?name=Max%20Sport%202%20HD%20BG&code=bg&user=cdnlivetv&plan=free
-#EXTINF:-1 tvg-id="NHL.Network.HD.US" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/Slovakia_U20_vs_USA_U20.png",[Hockey] 2026-12-28 20:30 - World Championship U20 - Slovakia U20 vs USA U20 (NHL Network HD US)
-https://cdnlivetv.tv/api/v1/channels/player/?name=NHL%20Network%20HD%20US&code=us&user=cdnlivetv&plan=free
-#EXTINF:-1 tvg-id="NHL.Network.HD.US" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/Canada_U20_vs_Latvia_U20.png",[Hockey] 2026-12-28 23:00 - World Championship U20 - Canada U20 vs Latvia U20 (NHL Network HD US)
-https://cdnlivetv.tv/api/v1/channels/player/?name=NHL%20Network%20HD%20US&code=us&user=cdnlivetv&plan=free
-#EXTINF:-1 tvg-id="RDS.(FR).CA" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/Canada_U20_vs_Latvia_U20.png",[Hockey] 2026-12-28 23:00 - World Championship U20 - Canada U20 vs Latvia U20 (RDS (FR) CA)
-https://cdnlivetv.tv/api/v1/channels/player/?name=RDS%20(FR)%20CA&code=ca&user=cdnlivetv&plan=free
-#EXTINF:-1 tvg-id="Sky.Sports.Main.Event.UK" group-title="Eventi Live SPORTS99 ENG" tvg-logo="",[Darts] 2026-12-28 19:00 - Darts -  vs  (Sky Sports Main Event UK)
-https://cdnlivetv.tv/api/v1/channels/player/?name=Sky%20Sports%20Main%20Event%20UK&code=&user=cdnlivetv&plan=free
+#EXTINF:-1 tvg-id="Sportsnet.Ontario.FHD.CA" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/Carolina_Hurricanes_vs_Pittsburgh_Penguins.png",[Hockey] 2026-12-29 00:00 - NHL - Carolina Hurricanes vs Pittsburgh Penguins (Sportsnet Ontario FHD CA)
+https://cdnlivetv.tv/api/v1/channels/player/?name=Sportsnet%20Ontario%20FHD%20CA&code=&user=cdnlivetv&plan=free
+#EXTINF:-1 tvg-id="Sportsnet..East.FHD.CA" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/Carolina_Hurricanes_vs_Pittsburgh_Penguins.png",[Hockey] 2026-12-29 00:00 - NHL - Carolina Hurricanes vs Pittsburgh Penguins (Sportsnet  East FHD CA)
+https://cdnlivetv.tv/api/v1/channels/player/?name=Sportsnet%20%20East%20FHD%20CA&code=&user=cdnlivetv&plan=free
+#EXTINF:-1 tvg-id="Sportsnet..East.FHD.CA" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/Toronto_Maple_Leafs_vs_Anaheim_Ducks.png",[Hockey] 2026-12-29 03:00 - NHL - Toronto Maple Leafs vs Anaheim Ducks (Sportsnet  East FHD CA)
+https://cdnlivetv.tv/api/v1/channels/player/?name=Sportsnet%20%20East%20FHD%20CA&code=&user=cdnlivetv&plan=free
+#EXTINF:-1 tvg-id="Sportsnet.Ontario.FHD.CA" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/Toronto_Maple_Leafs_vs_Anaheim_Ducks.png",[Hockey] 2026-12-29 03:00 - NHL - Toronto Maple Leafs vs Anaheim Ducks (Sportsnet Ontario FHD CA)
+https://cdnlivetv.tv/api/v1/channels/player/?name=Sportsnet%20Ontario%20FHD%20CA&code=&user=cdnlivetv&plan=free
