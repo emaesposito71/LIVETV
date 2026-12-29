@@ -1,9 +1,5 @@
 #EXTM3U url-tvg="https://epgshare01.online/epgshare01/epg_ripper_IT1.xml.gz,https://github.com/leanhhu061206/LIVETV/raw/refs/heads/main/epg.xml.gz"
-#EXTINF:-1 tvg-id="Sport.3.HD.IL" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/Hull_City_vs_Leeds_United.png",[Soccer] 2026-12-29 19:30 - England - Premier League - Hull City 󠁧󠁢󠁥󠁮󠁧󠁿 vs Leeds United 󠁧󠁢󠁥󠁮󠁧󠁿 (Sport 3 HD IL)
-https://cdnlivetv.tv/api/v1/channels/player/?name=Sport%203%20HD%20IL&code=il&user=cdnlivetv&plan=free
-#EXTINF:-1 tvg-id="Sport.3.HD.IL" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/Turk_Telekom_BK_vs_London_Lions.png",[Basketball] 2026-12-29 16:30 - EuroCup Basketball - Türk Telekom BK vs London Lions (Sport 3 HD IL)
-https://cdnlivetv.tv/api/v1/channels/player/?name=Sport%203%20HD%20IL&code=il&user=cdnlivetv&plan=free
-#EXTINF:-1 tvg-id="TSN.1.FHD.CA" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/Switzerland_U20_vs_Czech_Republic_U20.png",[Hockey] 2026-12-29 18:00 - World Championship U20 - Switzerland U20 vs Czech Republic U20 (TSN 1 FHD CA)
-https://cdnlivetv.tv/api/v1/channels/player/?name=TSN%201%20FHD%20CA&code=&user=cdnlivetv&plan=free
-#EXTINF:-1 tvg-id="TSN.1.FHD.CA" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/Norway_U20_vs_Canada_U20.png",[Hockey] 2026-12-29 23:00 - World Championship U20 - Norway U20 vs Canada U20 (TSN 1 FHD CA)
-https://cdnlivetv.tv/api/v1/channels/player/?name=TSN%201%20FHD%20CA&code=&user=cdnlivetv&plan=free
+#EXTINF:-1 tvg-id="Willow.Cricket.HD" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/South_Africa_W_vs_India_W.png",[Cricket] 2026-12-29 16:00 - Twenty20 International Women - South Africa W vs India W (Willow Cricket HD)
+https://cdnlivetv.tv/api/v1/channels/player/?name=Willow%20Cricket%20HD&code=&user=cdnlivetv&plan=free
+#EXTINF:-1 tvg-id="Willow.Cricket.HD" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/Australia_vs_New_Zealand.png",[Cricket] 2026-12-29 23:30 - 3rd Test | Day 5 - Australia vs New Zealand (Willow Cricket HD)
+https://cdnlivetv.tv/api/v1/channels/player/?name=Willow%20Cricket%20HD&code=&user=cdnlivetv&plan=free
