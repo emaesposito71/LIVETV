@@ -1,5 +1,5 @@
 #EXTM3U url-tvg="https://epgshare01.online/epgshare01/epg_ripper_IT1.xml.gz,https://github.com/leanhhu061206/LIVETV/raw/refs/heads/main/epg.xml.gz"
-#EXTINF:-1 tvg-id="Sportsnet.West.FHD.CA" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/New_Orleans_Pelicans_vs_Detroit_Pistons.png",[Basketball] 2026-12-30 00:00 - NBA - New Orleans Pelicans vs Detroit Pistons (Sportsnet West FHD CA)
-https://cdnlivetv.tv/api/v1/channels/player/?name=Sportsnet%20West%20FHD%20CA&code=&user=cdnlivetv&plan=free
-#EXTINF:-1 tvg-id="Sportsnet.West.FHD.CA" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/Houston_Rockets_vs_Golden_State_Warriors.png",[Basketball] 2026-12-30 03:00 - NBA - Houston Rockets vs Golden State Warriors (Sportsnet West FHD CA)
-https://cdnlivetv.tv/api/v1/channels/player/?name=Sportsnet%20West%20FHD%20CA&code=&user=cdnlivetv&plan=free
+#EXTINF:-1 tvg-id="TRT.Spor.HD.TR" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/Tofas_SK_vs_Slask_Wroc_aw.png",[Basketball] 2026-12-30 17:00 - EuroCup Basketball - Tofaş SK vs Śląsk Wrocław (TRT Spor HD TR)
+https://cdnlivetv.tv/api/v1/channels/player/?name=TRT%20Spor%20HD%20TR&code=tr&user=cdnlivetv&plan=free
+#EXTINF:-1 tvg-id="Sport.TV.3.PT" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/KK_Cedevita_Olimpija_vs_Aris_BC.png",[Basketball] 2026-12-30 17:30 - EuroCup Basketball - KK Cedevita Olimpija vs Aris BC (Sport TV 3 PT)
+https://cdnlivetv.tv/api/v1/channels/player/?name=Sport%20TV%203%20PT&code=pt&user=cdnlivetv&plan=free
