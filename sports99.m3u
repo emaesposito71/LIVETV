@@ -1,7 +1,17 @@
 #EXTM3U url-tvg="https://epgshare01.online/epgshare01/epg_ripper_IT1.xml.gz,https://github.com/leanhhu061206/LIVETV/raw/refs/heads/main/epg.xml.gz"
-#EXTINF:-1 tvg-id="Cytavision.Sports.3.HD.CY" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/Fulham_vs_Arsenal.png",[Soccer] 2026-12-30 19:30 - England - Premier League - Fulham 󠁧󠁢󠁥󠁮󠁧󠁿 vs Arsenal 󠁧󠁢󠁥󠁮󠁧󠁿 (Cytavision Sports 3 HD CY)
-https://cdnlivetv.tv/api/v1/channels/player/?name=Cytavision%20Sports%203%20HD%20CY&code=cy&user=cdnlivetv&plan=free
-#EXTINF:-1 tvg-id="Cytavision.Sports.5.HD.CY" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/Manchester_United_vs_Sunderland.png",[Soccer] 2026-12-30 19:30 - England - Premier League - Manchester United 󠁧󠁢󠁥󠁮󠁧󠁿 vs Sunderland 󠁧󠁢󠁥󠁮󠁧󠁿 (Cytavision Sports 5 HD CY)
-https://cdnlivetv.tv/api/v1/channels/player/?name=Cytavision%20Sports%205%20HD%20CY&code=cy&user=cdnlivetv&plan=free
-#EXTINF:-1 tvg-id="Teledeporte.FHD" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/Unicaja_vs_Obradoiro_CAB.png",[Basketball] 2026-12-30 20:00 - Spain - ACB - Unicaja vs Obradoiro CAB (Teledeporte FHD)
-https://cdnlivetv.tv/api/v1/channels/player/?name=Teledeporte%20FHD&code=es&user=cdnlivetv&plan=free
+#EXTINF:-1 tvg-id="Prima.Sport.1.FHD.RO" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/Al_Ittihad_vs_Al_Taawon.png",[Soccer] 2026-12-31 17:00 - Saudi Pro League - Al Ittihad vs Al Taawon (Prima Sport 1 FHD RO)
+https://cdnlivetv.tv/api/v1/channels/player/?name=Prima%20Sport%201%20FHD%20RO&code=ro&user=cdnlivetv&plan=free
+#EXTINF:-1 tvg-id="MSG.HD.US" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/New_York_Knicks_vs_Phoenix_Suns.png",[Basketball] 2026-12-31 02:00 - NBA - New York Knicks vs Phoenix Suns (MSG HD US)
+https://cdnlivetv.tv/api/v1/channels/player/?name=MSG%20HD%20US&code=us&user=cdnlivetv&plan=free
+#EXTINF:-1 tvg-id="Sport.5.HD.IL" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/New_York_Knicks_vs_Phoenix_Suns.png",[Basketball] 2026-12-31 02:00 - NBA - New York Knicks vs Phoenix Suns (Sport 5 HD IL)
+https://cdnlivetv.tv/api/v1/channels/player/?name=Sport%205%20HD%20IL&code=il&user=cdnlivetv&plan=free
+#EXTINF:-1 tvg-id="TVP.Sport.FHD.PL" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/San_Antonio_Spurs_vs_Charlotte_Hornets.png",[Basketball] 2026-12-31 18:00 - NBA - San Antonio Spurs vs Charlotte Hornets (TVP Sport FHD PL)
+https://cdnlivetv.tv/api/v1/channels/player/?name=TVP%20Sport%20FHD%20PL&code=pl&user=cdnlivetv&plan=free
+#EXTINF:-1 tvg-id="NBA:.Nets.vs.Kings.@.Dec.31.5:30.PM.:Nbc.Sports..05" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/Brooklyn_Nets_vs_Sacramento_Kings.png",[Basketball] 2026-12-31 23:00 - NBA - Brooklyn Nets vs Sacramento Kings (NBA: Nets vs Kings @ Dec 31 5:30 PM :Nbc Sports  05)
+https://cdnlivetv.tv/api/v1/channels/player/?name=NBA%3A%20Nets%20vs%20Kings%20%40%20Dec%2031%205%3A30%20PM%20%3ANbc%20Sports%20%2005&code=&user=cdnlivetv&plan=free
+#EXTINF:-1 tvg-id="SVT1.HD.(B).SE" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/USA_U20_vs_Sweden_U20.png",[Hockey] 2026-12-31 01:30 - World Championship U20 - USA U20 vs Sweden U20 (SVT1 HD (B) SE)
+https://cdnlivetv.tv/api/v1/channels/player/?name=SVT1%20HD%20(B)%20SE&code=se&user=cdnlivetv&plan=free
+#EXTINF:-1 tvg-id="Polsat.Sport.Premium.1.FHD.PL" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/Croatia_vs_Kazakhstan.png",[Tennis] 2026-12-31 02:00 - United Cup - Croatia vs Kazakhstan (Polsat Sport Premium 1 FHD PL)
+https://cdnlivetv.tv/api/v1/channels/player/?name=Polsat%20Sport%20Premium%201%20FHD%20PL&code=pl&user=cdnlivetv&plan=free
+#EXTINF:-1 tvg-id="ASTRO.CRICKET.HD" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/Adelaide_Strikers_vs_Melbourne_Stars.png",[Cricket] 2026-12-31 08:15 - Big Bash League - Adelaide Strikers vs Melbourne Stars (ASTRO CRICKET HD)
+https://cdnlivetv.tv/api/v1/channels/player/?name=ASTRO%20CRICKET%20HD&code=&user=cdnlivetv&plan=free
