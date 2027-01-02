@@ -1,5 +1,83 @@
 #EXTM3U url-tvg="https://epgshare01.online/epgshare01/epg_ripper_IT1.xml.gz,https://github.com/leanhhu061206/LIVETV/raw/refs/heads/main/epg.xml.gz"
-#EXTINF:-1 tvg-id="Diema.sport.3.HD.BG" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/Accrington_Stanley_vs_Shrewsbury_Town.png",[Soccer] 2027-01-01 15:00 - England - League Two - Accrington Stanley 󠁧󠁢󠁥󠁮󠁧󠁿 vs Shrewsbury Town 󠁧󠁢󠁥󠁮󠁧󠁿 (Diema sport 3 HD BG)
-https://cdnlivetv.tv/api/v1/channels/player/?name=Diema%20sport%203%20HD%20BG&code=bg&user=cdnlivetv&plan=free
-#EXTINF:-1 tvg-id="Diema.sport.3.HD.BG" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/Burnley_vs_Sheffield_United.png",[Soccer] 2027-01-01 17:30 - England - Championship - Burnley 󠁧󠁢󠁥󠁮󠁧󠁿 vs Sheffield United 󠁧󠁢󠁥󠁮󠁧󠁿 (Diema sport 3 HD BG)
-https://cdnlivetv.tv/api/v1/channels/player/?name=Diema%20sport%203%20HD%20BG&code=bg&user=cdnlivetv&plan=free
+#EXTINF:-1 tvg-id="Prima.Sport.1.FHD.RO" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/Cagliari_vs_Genoa.png",[Soccer] 2027-01-02 11:30 - Italy - Serie A - Cagliari vs Genoa (Prima Sport 1 FHD RO)
+https://cdnlivetv.tv/api/v1/channels/player/?name=Prima%20Sport%201%20FHD%20RO&code=ro&user=cdnlivetv&plan=free
+#EXTINF:-1 tvg-id="CANAL+.SPORT.6.FHD.PL" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/Rayo_Vallecano_vs_Atletico_Madrid.png",[Soccer] 2027-01-02 13:00 - Spain - La Liga - Rayo Vallecano vs Atlético Madrid (CANAL+ SPORT 6 FHD PL)
+https://cdnlivetv.tv/api/v1/channels/player/?name=CANAL%2B%20SPORT%206%20FHD%20PL&code=pl&user=cdnlivetv&plan=free
+#EXTINF:-1 tvg-id="Prima.Sport.1.FHD.RO" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/Fiorentina_vs_Lazio.png",[Soccer] 2027-01-02 14:00 - Italy - Serie A - Fiorentina vs Lazio (Prima Sport 1 FHD RO)
+https://cdnlivetv.tv/api/v1/channels/player/?name=Prima%20Sport%201%20FHD%20RO&code=ro&user=cdnlivetv&plan=free
+#EXTINF:-1 tvg-id="Sport.TV.4.HD.PT" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/Torino_vs_Venezia.png",[Soccer] 2027-01-02 14:00 - Italy - Serie A - Torino vs Venezia (Sport TV 4 HD PT)
+https://cdnlivetv.tv/api/v1/channels/player/?name=Sport%20TV%204%20HD%20PT&code=pt&user=cdnlivetv&plan=free
+#EXTINF:-1 tvg-id="Viaplay.Sport.News.HD.DK" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/Brentford_vs_Crystal_Palace.png",[Soccer] 2027-01-02 15:00 - England - Premier League - Brentford 󠁧󠁢󠁥󠁮󠁧󠁿 vs Crystal Palace 󠁧󠁢󠁥󠁮󠁧󠁿 (Viaplay Sport News HD DK)
+https://cdnlivetv.tv/api/v1/channels/player/?name=Viaplay%20Sport%20News%20HD%20DK&code=dk&user=cdnlivetv&plan=free
+#EXTINF:-1 tvg-id="beIN.SPORTS.MAX.1.FHD.TR" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/Brentford_vs_Crystal_Palace.png",[Soccer] 2027-01-02 15:00 - England - Premier League - Brentford 󠁧󠁢󠁥󠁮󠁧󠁿 vs Crystal Palace 󠁧󠁢󠁥󠁮󠁧󠁿 (beIN SPORTS MAX 1 FHD TR)
+https://cdnlivetv.tv/api/v1/channels/player/?name=beIN%20SPORTS%20MAX%201%20FHD%20TR&code=tr&user=cdnlivetv&plan=free
+#EXTINF:-1 tvg-id="Canal+.Live.10.FR" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/Sunderland_vs_Hull_City.png",[Soccer] 2027-01-02 15:00 - England - Premier League - Sunderland 󠁧󠁢󠁥󠁮󠁧󠁿 vs Hull City 󠁧󠁢󠁥󠁮󠁧󠁿 (Canal+ Live 10 FR)
+https://cdnlivetv.tv/api/v1/channels/player/?name=Canal%2B%20Live%2010%20FR&code=fr&user=cdnlivetv&plan=free
+#EXTINF:-1 tvg-id="Nova.Sport.Start.HD.GR" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/Nottingham_Forest_vs_Fulham.png",[Soccer] 2027-01-02 15:00 - England - Premier League - Nottingham Forest 󠁧󠁢󠁥󠁮󠁧󠁿 vs Fulham 󠁧󠁢󠁥󠁮󠁧󠁿 (Nova Sport Start HD GR)
+https://cdnlivetv.tv/api/v1/channels/player/?name=Nova%20Sport%20Start%20HD%20GR&code=gr&user=cdnlivetv&plan=free
+#EXTINF:-1 tvg-id="Diema.Sport.HD.BG" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/Nottingham_Forest_vs_Fulham.png",[Soccer] 2027-01-02 15:00 - England - Premier League - Nottingham Forest 󠁧󠁢󠁥󠁮󠁧󠁿 vs Fulham 󠁧󠁢󠁥󠁮󠁧󠁿 (Diema Sport HD BG)
+https://cdnlivetv.tv/api/v1/channels/player/?name=Diema%20Sport%20HD%20BG&code=bg&user=cdnlivetv&plan=free
+#EXTINF:-1 tvg-id="Canal+.Live.8.FR" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/Liverpool_vs_Coventry_City.png",[Soccer] 2027-01-02 15:00 - England - Premier League - Liverpool 󠁧󠁢󠁥󠁮󠁧󠁿 vs Coventry City 󠁧󠁢󠁥󠁮󠁧󠁿 (Canal+ Live 8 FR)
+https://cdnlivetv.tv/api/v1/channels/player/?name=Canal%2B%20Live%208%20FR&code=fr&user=cdnlivetv&plan=free
+#EXTINF:-1 tvg-id="DAZN.La.Liga.2.FHD" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/Levante_vs_Valencia.png",[Soccer] 2027-01-02 15:15 - Spain - La Liga - Levante vs Valencia (DAZN La Liga 2 FHD)
+https://cdnlivetv.tv/api/v1/channels/player/?name=DAZN%20La%20Liga%202%20FHD&code=&user=cdnlivetv&plan=free
+#EXTINF:-1 tvg-id="CANAL+.SPORT.6.FHD.PL" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/Levante_vs_Valencia.png",[Soccer] 2027-01-02 15:15 - Spain - La Liga - Levante vs Valencia (CANAL+ SPORT 6 FHD PL)
+https://cdnlivetv.tv/api/v1/channels/player/?name=CANAL%2B%20SPORT%206%20FHD%20PL&code=pl&user=cdnlivetv&plan=free
+#EXTINF:-1 tvg-id="Band.Sports.HD.BR" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/Al_Quadisiya_vs_Al_Khaleej.png",[Soccer] 2027-01-02 16:30 - Saudi Pro League - Al Quadisiya vs Al Khaleej (Band Sports HD BR)
+https://cdnlivetv.tv/api/v1/channels/player/?name=Band%20Sports%20HD%20BR&code=br&user=cdnlivetv&plan=free
+#EXTINF:-1 tvg-id="Esport.3.HD" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/Gimnastic_Tarragona_vs_Rayo_Majadahonda.png",[Soccer] 2027-01-02 16:30 - Spain - Primera Federación - Gimnàstic Tarragona vs Rayo Majadahonda (Esport 3 HD)
+https://cdnlivetv.tv/api/v1/channels/player/?name=Esport%203%20HD&code=es&user=cdnlivetv&plan=free
+#EXTINF:-1 tvg-id="Prima.Sport.1.FHD.RO" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/Roma_vs_Frosinone.png",[Soccer] 2027-01-02 17:00 - Italy - Serie A - Roma vs Frosinone (Prima Sport 1 FHD RO)
+https://cdnlivetv.tv/api/v1/channels/player/?name=Prima%20Sport%201%20FHD%20RO&code=ro&user=cdnlivetv&plan=free
+#EXTINF:-1 tvg-id="CANAL+.SPORT.6.FHD.PL" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/Real_Sociedad_vs_Osasuna.png",[Soccer] 2027-01-02 17:30 - Spain - La Liga - Real Sociedad vs Osasuna (CANAL+ SPORT 6 FHD PL)
+https://cdnlivetv.tv/api/v1/channels/player/?name=CANAL%2B%20SPORT%206%20FHD%20PL&code=pl&user=cdnlivetv&plan=free
+#EXTINF:-1 tvg-id="Ligue.1+.1.HD.FR" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://cdnlivetv.tv/api/v1/channels/images6318/france/ligue-1-1-hd-fr.webp",[Soccer] 2027-01-02 20:00 - France - Ligue 1 -  vs  (Ligue 1+ 1 HD FR)
+https://cdnlivetv.tv/api/v1/channels/player/?name=Ligue%201%2B%201%20HD%20FR&code=fr&user=cdnlivetv&plan=free
+#EXTINF:-1 tvg-id="beIN.SPORTS.MAX.1.FHD.TR" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/Toulouse_vs_Angers_SCO.png",[Soccer] 2027-01-02 20:00 - France - Ligue 1 - Toulouse vs Angers SCO (beIN SPORTS MAX 1 FHD TR)
+https://cdnlivetv.tv/api/v1/channels/player/?name=beIN%20SPORTS%20MAX%201%20FHD%20TR&code=tr&user=cdnlivetv&plan=free
+#EXTINF:-1 tvg-id="Sport.TV.4.HD.PT" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/Troyes_vs_Rennes.png",[Soccer] 2027-01-02 20:00 - France - Ligue 1 - Troyes vs Rennes (Sport TV 4 HD PT)
+https://cdnlivetv.tv/api/v1/channels/player/?name=Sport%20TV%204%20HD%20PT&code=pt&user=cdnlivetv&plan=free
+#EXTINF:-1 tvg-id="CANAL+.SPORT.6.FHD.PL" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/Espanyol_vs_Barcelona.png",[Soccer] 2027-01-02 20:00 - Spain - La Liga - Espanyol vs Barcelona (CANAL+ SPORT 6 FHD PL)
+https://cdnlivetv.tv/api/v1/channels/player/?name=CANAL%2B%20SPORT%206%20FHD%20PL&code=pl&user=cdnlivetv&plan=free
+#EXTINF:-1 tvg-id="Prima.Sport.1.FHD.RO" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/Espanyol_vs_Barcelona.png",[Soccer] 2027-01-02 20:00 - Spain - La Liga - Espanyol vs Barcelona (Prima Sport 1 FHD RO)
+https://cdnlivetv.tv/api/v1/channels/player/?name=Prima%20Sport%201%20FHD%20RO&code=ro&user=cdnlivetv&plan=free
+#EXTINF:-1 tvg-id="Fox.Sports.1.FHD.US" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/New_Mexico_vs_UTEP.png",[Basketball] 2027-01-02 01:00 - NCAA - New Mexico vs UTEP (Fox Sports 1 FHD US)
+https://cdnlivetv.tv/api/v1/channels/player/?name=Fox%20Sports%201%20FHD%20US&code=us&user=cdnlivetv&plan=free
+#EXTINF:-1 tvg-id="FOX.5.New.York" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/Illinois_vs_Wisconsin.png",[Basketball] 2027-01-02 01:00 - NCAA - Illinois vs Wisconsin (FOX 5 New York)
+https://cdnlivetv.tv/api/v1/channels/player/?name=FOX%205%20New%20York&code=&user=cdnlivetv&plan=free
+#EXTINF:-1 tvg-id="Diema.Sport.HD.BG" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/Obradoiro_CAB_vs_Valencia.png",[Basketball] 2027-01-02 17:00 - ACB - Obradoiro CAB vs Valencia (Diema Sport HD BG)
+https://cdnlivetv.tv/api/v1/channels/player/?name=Diema%20Sport%20HD%20BG&code=bg&user=cdnlivetv&plan=free
+#EXTINF:-1 tvg-id="Fox.Sports.1.FHD.US" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/Seton_Hall_vs_Xavier.png",[Basketball] 2027-01-02 17:00 - NCAA - Seton Hall vs Xavier (Fox Sports 1 FHD US)
+https://cdnlivetv.tv/api/v1/channels/player/?name=Fox%20Sports%201%20FHD%20US&code=us&user=cdnlivetv&plan=free
+#EXTINF:-1 tvg-id="Sport.5.Gold.IL" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/Maine_Celtics_vs_Motor_City_Cruise.png",[Basketball] 2027-01-02 18:00 - NBA G-League - Maine Celtics vs Motor City Cruise (Sport 5 Gold IL)
+https://cdnlivetv.tv/api/v1/channels/player/?name=Sport%205%20Gold%20IL&code=il&user=cdnlivetv&plan=free
+#EXTINF:-1 tvg-id="6.Eren.HD.DK" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/Cleveland_Cavaliers_vs_Charlotte_Hornets.png",[Basketball] 2027-01-02 18:00 - NBA - Cleveland Cavaliers vs Charlotte Hornets (6 Eren HD DK)
+https://cdnlivetv.tv/api/v1/channels/player/?name=6%20Eren%20HD%20DK&code=dk&user=cdnlivetv&plan=free
+#EXTINF:-1 tvg-id="MASN.US" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/Elon_vs_William_amp_Mary.png",[Basketball] 2027-01-02 19:00 - NCAA - Elon vs William &amp; Mary (MASN US)
+https://cdnlivetv.tv/api/v1/channels/player/?name=MASN%20US&code=us&user=cdnlivetv&plan=free
+#EXTINF:-1 tvg-id="Fox.Sports.1.FHD.US" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/Providence_vs_DePaul.png",[Basketball] 2027-01-02 19:00 - NCAA - Providence vs DePaul (Fox Sports 1 FHD US)
+https://cdnlivetv.tv/api/v1/channels/player/?name=Fox%20Sports%201%20FHD%20US&code=us&user=cdnlivetv&plan=free
+#EXTINF:-1 tvg-id="FOX.5.New.York" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/Washington_vs_Michigan.png",[Basketball] 2027-01-02 19:00 - NCAA - Washington vs Michigan (FOX 5 New York)
+https://cdnlivetv.tv/api/v1/channels/player/?name=FOX%205%20New%20York&code=&user=cdnlivetv&plan=free
+#EXTINF:-1 tvg-id="Diema.Sport.HD.BG" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/Real_Madrid_vs_Tenerife.png",[Basketball] 2027-01-02 20:00 - ACB - Real Madrid vs Tenerife (Diema Sport HD BG)
+https://cdnlivetv.tv/api/v1/channels/player/?name=Diema%20Sport%20HD%20BG&code=bg&user=cdnlivetv&plan=free
+#EXTINF:-1 tvg-id="Fox.Sports.1.FHD.US" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/UCLA_vs_Maryland.png",[Basketball] 2027-01-02 23:00 - NCAA - UCLA vs Maryland (Fox Sports 1 FHD US)
+https://cdnlivetv.tv/api/v1/channels/player/?name=Fox%20Sports%201%20FHD%20US&code=us&user=cdnlivetv&plan=free
+#EXTINF:-1 tvg-id="Sky.Sport.Mix.FHD.DE" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/Boston_Bruins_vs_Columbus_Blue_Jackets.png",[Hockey] 2027-01-02 00:00 - NHL - Boston Bruins vs Columbus Blue Jackets (Sky Sport Mix FHD DE)
+https://cdnlivetv.tv/api/v1/channels/player/?name=Sky%20Sport%20Mix%20FHD%20DE&code=de&user=cdnlivetv&plan=free
+#EXTINF:-1 tvg-id="Sky.Sport.Mix.FHD.DE" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/Colorado_Avalanche_vs_Vegas_Golden_Knights.png",[Hockey] 2027-01-02 03:00 - NHL - Colorado Avalanche vs Vegas Golden Knights (Sky Sport Mix FHD DE)
+https://cdnlivetv.tv/api/v1/channels/player/?name=Sky%20Sport%20Mix%20FHD%20DE&code=de&user=cdnlivetv&plan=free
+#EXTINF:-1 tvg-id="Sport.TV.6.FHD.PT" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/Montreal_Canadiens_vs_Florida_Panthers.png",[Hockey] 2027-01-02 18:00 - NHL - Montreal Canadiens vs Florida Panthers (Sport TV 6 FHD PT)
+https://cdnlivetv.tv/api/v1/channels/player/?name=Sport%20TV%206%20FHD%20PT&code=pt&user=cdnlivetv&plan=free
+#EXTINF:-1 tvg-id="Sky.Sport.Mix.FHD.DE" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/Montreal_Canadiens_vs_Florida_Panthers.png",[Hockey] 2027-01-02 18:00 - NHL - Montreal Canadiens vs Florida Panthers (Sky Sport Mix FHD DE)
+https://cdnlivetv.tv/api/v1/channels/player/?name=Sky%20Sport%20Mix%20FHD%20DE&code=de&user=cdnlivetv&plan=free
+#EXTINF:-1 tvg-id="Sky.Sport.Mix.FHD.DE" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/Edmonton_Oilers_vs_Detroit_Red_Wings.png",[Hockey] 2027-01-02 20:30 - NHL - Edmonton Oilers vs Detroit Red Wings (Sky Sport Mix FHD DE)
+https://cdnlivetv.tv/api/v1/channels/player/?name=Sky%20Sport%20Mix%20FHD%20DE&code=de&user=cdnlivetv&plan=free
+#EXTINF:-1 tvg-id="Sport.5.Gold.IL" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/Edmonton_Oilers_vs_Detroit_Red_Wings.png",[Hockey] 2027-01-02 20:30 - NHL - Edmonton Oilers vs Detroit Red Wings (Sport 5 Gold IL)
+https://cdnlivetv.tv/api/v1/channels/player/?name=Sport%205%20Gold%20IL&code=il&user=cdnlivetv&plan=free
+#EXTINF:-1 tvg-id="TyC.Sports.HD.ARG" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/France_vs_Great_Britain.png",[Tennis] 2027-01-01 23:00 - United Cup - France vs Great Britain (TyC Sports HD ARG)
+https://cdnlivetv.tv/api/v1/channels/player/?name=TyC%20Sports%20HD%20ARG&code=ar&user=cdnlivetv&plan=free
+#EXTINF:-1 tvg-id="Sky.Sports.Cricket.FHD.UK" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/emaesposito71/LIVETV/main/logos/Sydney_Thunder_vs_Perth_Scorchers.png",[Cricket] 2027-01-02 08:15 - Big Bash League - Sydney Thunder vs Perth Scorchers (Sky Sports Cricket FHD UK)
+https://cdnlivetv.tv/api/v1/channels/player/?name=Sky%20Sports%20Cricket%20FHD%20UK&code=gb&user=cdnlivetv&plan=free
+#EXTINF:-1 tvg-id="ITV.1.FHD.UK" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://cdnlivetv.tv/api/v1/channels/images6318/united-kingdom/itv-1-fhd-uk.webp",[Horse Racing] 2027-01-02 12:45 - Horse Racing -  vs  (ITV 1 FHD UK)
+https://cdnlivetv.tv/api/v1/channels/player/?name=ITV%201%20FHD%20UK&code=gb&user=cdnlivetv&plan=free
